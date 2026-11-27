@@ -27,6 +27,12 @@
 
 #if IS_FRLG || FIRE_OPAL_CHARIZARD_TITLE
 
+#if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
+#include "data/title_screen_fire_opal_animation.h"
+#else
+#define FIRE_OPAL_ANIMATED_TITLE_AVAILABLE 0
+#endif
+
 #if defined(FIRERED) || (defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE)
 #define USE_CHARIZARD_TITLE 1
 #else
@@ -52,6 +58,14 @@ enum TitleScreenScene
 #endif
 
 static EWRAM_DATA u8 sTitleScreenTimerTaskId = 0;
+#if FIRE_OPAL_ANIMATED_TITLE_AVAILABLE
+static EWRAM_DATA bool8 sFireOpalMascotActive = FALSE;
+static EWRAM_DATA u8 sFireOpalMascotIndex = 0;
+static EWRAM_DATA u16 sFireOpalMascotTick = 0;
+#define TITLE_MASCOT_PALETTE sFireOpalMascotPalette
+#else
+#define TITLE_MASCOT_PALETTE gGraphics_TitleScreen_BoxArtMonPals
+#endif
 
 static void ResetGpuRegs(void);
 static void CB2_TitleScreenRun(void);
@@ -415,14 +429,24 @@ void CB2_InitTitleScreenFrlg(void)
         InitBgsFromTemplates(0, sBgTemplates, NELEMS(sBgTemplates));
         SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJ_1D_MAP | DISPCNT_OBJ_ON);
         sTitleScreenTimerTaskId = TASK_NONE;
+#if FIRE_OPAL_ANIMATED_TITLE_AVAILABLE
+        sFireOpalMascotActive = FALSE;
+        sFireOpalMascotIndex = 0;
+        sFireOpalMascotTick = 0;
+#endif
         break;
     case 1:
         LoadPalette(gGraphics_TitleScreen_GameTitleLogoPals, BG_PLTT_ID(0), 13 * PLTT_SIZE_4BPP);
         DecompressAndCopyTileDataToVram(0, gGraphics_TitleScreen_GameTitleLogoTiles, 0, 0, 0);
         DecompressAndCopyTileDataToVram(0, gGraphics_TitleScreen_GameTitleLogoMap, 0, 0, 1);
-        LoadPalette(gGraphics_TitleScreen_BoxArtMonPals, BG_PLTT_ID(13), PLTT_SIZE_4BPP);
+        LoadPalette(TITLE_MASCOT_PALETTE, BG_PLTT_ID(13), PLTT_SIZE_4BPP);
+#if FIRE_OPAL_ANIMATED_TITLE_AVAILABLE
+        CpuCopy16(sFireOpalMascotFrames[sFireOpalMascotOrder[0]], (void *)BG_CHAR_ADDR(1), sizeof(sFireOpalMascotFrames[0]));
+        CpuCopy16(sFireOpalMascotMap, (void *)BG_SCREEN_ADDR(30), sizeof(sFireOpalMascotMap));
+#else
         DecompressAndCopyTileDataToVram(1, gGraphics_TitleScreen_BoxArtMonTiles, 0, 0, 0);
         DecompressAndCopyTileDataToVram(1, gGraphics_TitleScreen_BoxArtMonMap, 0, 0, 1);
+#endif
         LoadPalette(gGraphics_TitleScreen_BackgroundPals, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
         DecompressAndCopyTileDataToVram(2, gGraphics_TitleScreen_CopyrightPressStartTiles, 0, 0, 0);
         DecompressAndCopyTileDataToVram(2, gGraphics_TitleScreen_CopyrightPressStartMap, 0, 0, 1);
@@ -477,6 +501,22 @@ static void VBlankCB(void)
     TransferPlttBuffer();
     ScanlineEffect_InitHBlankDmaTransfer();
 
+#if FIRE_OPAL_ANIMATED_TITLE_AVAILABLE
+    if (sFireOpalMascotActive && gMain.callback2 == CB2_TitleScreenRun)
+    {
+        // Original GIF uses 80 ms per frame; GBA refreshes at ~59.73 Hz.
+        sFireOpalMascotTick += 1000;
+        if (sFireOpalMascotTick >= 4778)
+        {
+            u8 oldFrame = sFireOpalMascotOrder[sFireOpalMascotIndex];
+            sFireOpalMascotTick -= 4778;
+            if (++sFireOpalMascotIndex >= NELEMS(sFireOpalMascotOrder))
+                sFireOpalMascotIndex = 0;
+            if (oldFrame != sFireOpalMascotOrder[sFireOpalMascotIndex])
+                CpuCopy16(sFireOpalMascotFrames[sFireOpalMascotOrder[sFireOpalMascotIndex]], (void *)BG_CHAR_ADDR(1), sizeof(sFireOpalMascotFrames[0]));
+        }
+    }
+#endif
     if (sTitleScreenTimerTaskId != TASK_NONE)
         gTasks[sTitleScreenTimerTaskId].data[0]++;
 }
@@ -646,7 +686,7 @@ static void SetTitleScreenScene_FadeIn(s16 *data)
             BlendPalettes(palettes, 16, RGB(30, 30, 31));
             BeginNormalPaletteFade(palettes, 1, 16, 0, RGB(30, 30, 31));
             ShowBg(0);
-            CpuCopy16(gGraphics_TitleScreen_BoxArtMonPals, &gPlttBufferUnfaded[BG_PLTT_ID(13)], PLTT_SIZE_4BPP);
+            CpuCopy16(TITLE_MASCOT_PALETTE, &gPlttBufferUnfaded[BG_PLTT_ID(13)], PLTT_SIZE_4BPP);
             BlendPalettesGradually(1 << 13, 1, 15, 0, RGB(30, 30, 31), 0, 0);
             tState++;
         }
@@ -672,6 +712,9 @@ static void SetTitleScreenScene_Run(s16 *data)
         if (QUICKSTART && QUICKSTART_HUD)
             CreateQuickstartHud();
         CreateTask(Task_TitleScreen_BlinkPressStart, 0);
+#if FIRE_OPAL_ANIMATED_TITLE_AVAILABLE
+        sFireOpalMascotActive = TRUE;
+#endif
 #if USE_CHARIZARD_TITLE
         CreateTask(Task_FlameSpawner, 5);
 #elif defined(LEAFGREEN)
@@ -970,7 +1013,7 @@ static void LoadMainTitleScreenPalsAndResetBgs(void)
     DestroyBlendPalettesGraduallyTask();
     ResetPaletteFadeControl();
     LoadPalette(gGraphics_TitleScreen_GameTitleLogoPals, BG_PLTT_ID(0), 13 * PLTT_SIZE_4BPP);
-    LoadPalette(gGraphics_TitleScreen_BoxArtMonPals, BG_PLTT_ID(13), PLTT_SIZE_4BPP);
+    LoadPalette(TITLE_MASCOT_PALETTE, BG_PLTT_ID(13), PLTT_SIZE_4BPP);
     LoadPalette(gGraphics_TitleScreen_BackgroundPals, BG_PLTT_ID(15), PLTT_SIZE_4BPP);
     LoadPalette(gGraphics_TitleScreen_BackgroundPals, BG_PLTT_ID(14), PLTT_SIZE_4BPP);
     ResetBgPositions();
@@ -1088,7 +1131,7 @@ static void Task_FlameSpawner(u8 taskId)
         tState++;
         break;
     case 1:
-#if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
+#if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE && !FIRE_OPAL_ANIMATED_TITLE_AVAILABLE
         // Short flame plume, separate from the ambient ember animation.
         if (++data[6] >= 180)
             data[6] = 0;
