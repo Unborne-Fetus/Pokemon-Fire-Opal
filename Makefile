@@ -110,6 +110,16 @@ HEADLESSELF := $(ROM_NAME:.gba=-test-headless.elf)
 
 # Pick our active variables
 ROM := $(ROM_NAME)
+# Keep internal ELF/map/test names space-free; brand only the final Emerald ROM.
+ifeq ($(BUILD_NAME),emerald)
+  ifneq ($(COMPARE),1)
+    ifeq ($(RELEASE),1)
+      ROM := Fire\ Opal-release.gba
+    else
+      ROM := Fire\ Opal.gba
+    endif
+  endif
+endif
 ifeq ($(TESTELF),$(MAKECMDGOALS))
   TEST := 1
 endif
@@ -124,9 +134,9 @@ endif
 ifeq ($(RELEASE),1)
   OBJ_DIR := $(OBJ_DIR_NAME_RELEASE)
 endif
-ELF := $(ROM:.gba=.elf)
-MAP := $(ROM:.gba=.map)
-SYM := $(ROM:.gba=.sym)
+ELF := $(ELF_NAME)
+MAP := $(MAP_NAME)
+SYM := $(ROM_NAME:.gba=.sym)
 
 # Commonly used directories
 C_SUBDIR = src
@@ -388,7 +398,7 @@ clean-assets:
 tidy: tidymodern tidycheck tidydebug tidyrelease
 
 tidymodern:
-	rm -f poke*.gba poke*.elf poke*.map
+	rm -f poke*.gba poke*.elf poke*.map "Fire Opal.gba"
 	rm -rf $(OBJ_DIR_NAME)
 
 tidycheck:
@@ -399,6 +409,7 @@ tidydebug:
 	rm -rf $(OBJ_DIR_NAME_DEBUG)
 
 tidyrelease:
+	rm -f "Fire Opal-release.gba"
 ifeq ($(RELEASE),1)
 	rm -f $(ROM_NAME) $(ELF_NAME) $(MAP_NAME)
 else # Manually remove the release files on clean/tidy
@@ -583,8 +594,8 @@ endif
 
 # Builds the rom from the elf file
 $(ROM): $(ELF)
-	$(OBJCOPY) -O binary $< $@
-	$(FIX) $@ -p --silent
+	$(OBJCOPY) -O binary "$<" "$@"
+	$(FIX) "$@" -p --silent
 
 emerald: all
 firered: all
