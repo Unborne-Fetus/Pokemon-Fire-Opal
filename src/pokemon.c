@@ -21,6 +21,7 @@
 #include "field_player_avatar.h"
 #include "field_specials.h"
 #include "field_weather.h"
+#include "fire_opal_options.h"
 #include "fishing.h"
 #include "follower_npc.h"
 #include "frontier_util.h"
@@ -893,13 +894,13 @@ bool32 ComputePlayerShinyOdds(u32 personality, u32 value)
     if (gDexNavSpecies)
         totalRerolls += CalculateDexNavShinyRolls();
 
-    while (GET_SHINY_VALUE(value, personality) >= SHINY_ODDS && totalRerolls > 0)
+    while (GET_SHINY_VALUE(value, personality) >= FireOpalShinyThreshold() && totalRerolls > 0)
     {
         personality = Random32();
         totalRerolls--;
     }
 
-    return GET_SHINY_VALUE(value, personality) < SHINY_ODDS;
+    return GET_SHINY_VALUE(value, personality) < FireOpalShinyThreshold();
 }
 
 void SetBoxMonIVs(struct BoxPokemon *mon, u8 fixedIV)

@@ -5,6 +5,14 @@
 
 #define VARS_START 0x4000
 
+// Fire Opal settings occupy previously unused, persistent script variables.
+// 0x4091 previously stored the FAST ANIMS boolean: its old ON value (1)
+// remains a sensible overworld 2x speed, and OFF (0) remains 1x.
+#define VAR_FIRE_OPAL_OW_DISABLED    0x404E
+#define VAR_FIRE_OPAL_BATTLE_SPEED   0x408B
+#define VAR_FIRE_OPAL_WORLD_SPEED    0x4091
+#define VAR_FIRE_OPAL_SHINY_ODDS     0x40A8
+
 // temporary vars
 // The first 0x10 vars are temporary--they are cleared every time a map is loaded.
 #define TEMP_VARS_START            0x4000

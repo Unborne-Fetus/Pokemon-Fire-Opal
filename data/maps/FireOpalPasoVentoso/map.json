@@ -1,0 +1,32 @@
+{
+  "id": "MAP_FIRE_OPAL_PASO_VENTOSO",
+  "name": "FireOpalPasoVentoso",
+  "layout": "LAYOUT_FIRE_OPAL_PASO_VENTOSO",
+  "music": "MUS_LITTLEROOT",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_FIRE_OPAL_PASO_VENTOSO",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_TOWN",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_FIRE_OPAL_ROUTE206",
+      "offset": 1,
+      "direction": "left"
+    },
+    {
+      "map": "MAP_FIRE_OPAL_ROUTE207",
+      "offset": 3,
+      "direction": "up"
+    }
+  ],
+  "object_events": [],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

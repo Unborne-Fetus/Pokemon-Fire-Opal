@@ -12,6 +12,7 @@
 #include "event_scripts.h"
 #include "fieldmap.h"
 #include "field_control_avatar.h"
+#include "fire_opal_options.h"
 #include "field_message_box.h"
 #include "field_move.h"
 #include "field_effect.h"
@@ -896,6 +897,10 @@ static bool32 ShouldDisableRandomEncounters(void)
 {
     if (FlagGet(WE_FLAG_NO_ENCOUNTER))
         return TRUE;
+
+    // Turning visible Pokémon OFF restores conventional grass/water encounters.
+    if (!FireOpalOverworldEncountersEnabled())
+        return FALSE;
 
     if (!WE_VANILLA_RANDOM && WE_OW_ENCOUNTERS)
     {

@@ -1,0 +1,46 @@
+{
+  "id": "MAP_FIRE_OPAL_PUERTO_ESTELA",
+  "name": "FireOpalPuertoEstela",
+  "layout": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA",
+  "music": "MUS_ROUTE101",
+  "region": "REGION_HOENN",
+  "region_map_section": "MAPSEC_FIRE_OPAL_PUERTO_ESTELA",
+  "requires_flash": false,
+  "weather": "WEATHER_SUNNY",
+  "map_type": "MAP_TYPE_CITY",
+  "allow_cycling": true,
+  "allow_escaping": false,
+  "allow_running": true,
+  "show_map_name": true,
+  "battle_scene": "MAP_BATTLE_SCENE_NORMAL",
+  "connections": [
+    {
+      "map": "MAP_FIRE_OPAL_ROUTE207",
+      "offset": 7,
+      "direction": "down"
+    },
+    {
+      "map": "MAP_FIRE_OPAL_ROUTE211",
+      "offset": 3,
+      "direction": "right"
+    }
+  ],
+  "object_events": [
+    {
+      "graphics_id": "OBJ_EVENT_GFX_SAILOR",
+      "x": 22,
+      "y": 17,
+      "elevation": 3,
+      "movement_type": "MOVEMENT_TYPE_FACE_DOWN",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "FireOpalPuertoEstela_Ferry0",
+      "flag": "0"
+    }
+  ],
+  "warp_events": [],
+  "coord_events": [],
+  "bg_events": []
+}

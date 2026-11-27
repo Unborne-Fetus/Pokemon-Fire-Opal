@@ -27,6 +27,8 @@
 #include "evolution_scene.h"
 #include "frontier_util.h"
 #include "field_weather.h"
+#include "fire_opal_battle_retry.h"
+#include "fire_opal_options.h"
 #include "follower_npc.h"
 #include "graphics.h"
 #include "gpu_regs.h"
@@ -469,10 +471,17 @@ const u8 *const gStatusConditionStringsTable[][2] =
     {gStatusConditionString_LoveJpn, gText_Love}
 };
 
+static EWRAM_DATA bool8 sFireOpalRetryOffered = FALSE;
+static void HandleFireOpalBattleRetryInput(void);
+static void CB2_FireOpalBattleRetry(void);
+static const u8 sFireOpalRetryText[] = _("Retry with a healed party?\nA: Retry    B: Continue");
+
 void CB2_InitBattle(void)
 {
     if (!(gBattleTypeFlags & BATTLE_TYPE_RECORDED))
         MoveSaveBlocks_ResetHeap();
+    FireOpalCaptureBattleRetry();
+    sFireOpalRetryOffered = FALSE;
     AllocateBattleResources();
     AllocateBattleSpritesData();
     AllocateMonSpritesGfx();
@@ -577,6 +586,7 @@ static void CB2_InitBattleInternal(void)
     gReservedSpritePaletteCount = MAX_BATTLERS_COUNT;
     SetVBlankCallback(VBlankCB_Battle);
     SetUpBattleVarsAndBirchZigzagoon();
+    FireOpalCaptureRetryOpponents();
 
     if (gBattleTypeFlags & BATTLE_TYPE_MULTI
      && (TESTING || gBattleTypeFlags & (BATTLE_TYPE_BATTLE_TOWER | BATTLE_TYPE_INGAME_PARTNER)))
@@ -1734,6 +1744,40 @@ void BattleMainCB2(void)
     RunTextPrinters();
     UpdatePaletteFade();
     RunTasks();
+
+    // Brisk-inspired 1x/2x/3x/4x extra battle simulation ticks.
+    // Do not advance live input prompts, special battles, or fade transitions.
+    // The game's physical frame and VBlank cadence remain normal.
+    u32 speed = FireOpalBattleSpeedScale();
+    if (speed > 1 && !gTestRunnerEnabled && !JOY_HELD(L_BUTTON)
+     && !gPaletteFade.active && gBattleResults.caughtMonSpecies == SPECIES_NONE
+     && !(gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED
+                           | BATTLE_TYPE_RECORDED_LINK | BATTLE_TYPE_FRONTIER
+                           | BATTLE_TYPE_RAID | BATTLE_TYPE_INGAME_PARTNER))
+     && gBattleMainFunc != HandleTurnActionSelectionState
+     && gBattleMainFunc != HandleFireOpalBattleRetryInput
+     && gBattleMainFunc != HandleEndTurn_BattleLost)
+    {
+        for (u32 tick = 1; tick < speed; tick++)
+        {
+            // Either a new UI/input state or a transition stops the boost.
+            if (gMain.callback2 != BattleMainCB2 || gPaletteFade.active
+             || gBattleMainFunc == HandleTurnActionSelectionState
+             || gBattleMainFunc == HandleFireOpalBattleRetryInput
+             || gBattleMainFunc == HandleEndTurn_BattleLost)
+                break;
+
+            AnimateSprites();
+            RunTextPrinters();
+            if (UpdatePaletteFade() == PALETTE_FADE_STATUS_LOADING)
+                break;
+            RunTasks();
+            // Some controller effects expect a display refresh between ticks.
+            VBlankCB_Battle();
+            if (gMain.callback1 != NULL)
+                gMain.callback1();
+        }
+    }
 
     if (JOY_HELD(B_BUTTON) && gBattleTypeFlags & BATTLE_TYPE_RECORDED && RecordedBattle_CanStopPlayback())
     {
@@ -5183,8 +5227,48 @@ static void HandleEndTurn_BattleWon(void)
     gBattleMainFunc = HandleEndTurn_FinishBattle;
 }
 
+static void HandleFireOpalBattleRetryInput(void)
+{
+    if (IsTextPrinterActiveOnWindow(B_WIN_MSG))
+        return;
+
+    if (JOY_NEW(B_BUTTON))
+        gBattleMainFunc = HandleEndTurn_BattleLost;
+    else if (JOY_NEW(A_BUTTON))
+    {
+        PlaySE(SE_SELECT);
+        BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
+        gMain.callback1 = NULL;
+        SetMainCallback2(CB2_FireOpalBattleRetry);
+    }
+}
+
+static void CB2_FireOpalBattleRetry(void)
+{
+    UpdatePaletteFade();
+    if (gPaletteFade.active)
+        return;
+
+    SetVBlankCallback(NULL);
+    SetHBlankCallback(NULL);
+    // Skip whiteout, loss rewards/penalties, and post-battle event scripts.
+    gBattleOutcome = 0;
+    FreeRestoreBattleData();
+    FreeAllWindowBuffers();
+    FireOpalRestoreBattleRetry();
+    SetMainCallback2(CB2_InitBattle);
+}
+
 static void HandleEndTurn_BattleLost(void)
 {
+    if (!sFireOpalRetryOffered && !gTestRunnerEnabled
+     && FireOpalBattleRetryAvailable() && gBattleResults.caughtMonSpecies == SPECIES_NONE)
+    {
+        sFireOpalRetryOffered = TRUE;
+        BattlePutTextOnWindow(sFireOpalRetryText, B_WIN_MSG);
+        gBattleMainFunc = HandleFireOpalBattleRetryInput;
+        return;
+    }
     gCurrentActionFuncId = 0;
 
     if (gBattleTypeFlags & (BATTLE_TYPE_LINK | BATTLE_TYPE_RECORDED_LINK))

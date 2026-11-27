@@ -24,6 +24,7 @@
 #include "field_specials.h"
 #include "field_tasks.h"
 #include "field_weather.h"
+#include "fire_opal_options.h"
 #include "fieldmap.h"
 #include "fldeff.h"
 #include "follower_npc.h"
@@ -1889,6 +1890,19 @@ void CB2_Overworld(void)
     if (fading)
         SetVBlankCallback(NULL);
     OverworldBasic();
+    // Brisk-style 1x/2x/4x/8x sprite/camera updates per display frame.
+    // Do not duplicate field input, scripts, or real-time clock progression.
+    // Hold R to temporarily return to 1x for DexNav/field interactions.
+    if (!fading && !JOY_HELD(R_BUTTON))
+    {
+        u32 speed = FireOpalOverworldSpeedScale();
+        for (u32 tick = 1; tick < speed; tick++)
+        {
+            AnimateSprites();
+            CameraUpdate();
+            UpdateCameraPanning();
+        }
+    }
     if (fading)
     {
         SetFieldVBlankCallback();

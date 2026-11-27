@@ -1,0 +1,94 @@
+# Fire Opal campaign geography
+
+User-defined Baja, mainland Mexico and Caribbean progression. Morelia is the confirmed fifth gym inspiration; all inspirations follow the requested order. Location names are provisional; in-game names use ASCII pending character-map review.
+
+| Location | Inspiration | Role |
+|---|---|---|
+| Pueblo Candela | Cabo San Lucas | Start |
+| Oasis Lucero | Mulege | Gym 1 |
+| Ciudad Espiga | Guasave | Gym 2 |
+| Sierra Nival | Durango | Gym 3 |
+| Ciudad Neblina | Tepic | Gym 4 |
+| Ciudad Cantera | Morelia | Gym 5 |
+| Bahia Dorada | Acapulco | Gym 6 |
+| Paso Ventoso | Arriaga | Story detour |
+| Puerto Estela | Progreso | Evil team encounter 1 |
+| Puerto Vigia | Veracruz | Gym 7 |
+| Ciudad Obsidia | Mexico City | Gym 8 |
+| Isla Cobriza | Cuba | Final evil team encounter |
+| Isla Laurel | Jamaica | Box legendary |
+| Isla Corona | Dominican Republic | Pokemon League |
+
+## Progression
+
+Candela - Route 201 - Lucero (G1) - ferry - Espiga (G2) - Route 202 - Nival (G3) - Route 203 - Neblina (G4) - Route 204 - Cantera (G5) - Route 205 - Dorada (G6) - Route 206 - Ventoso - Route 207 - Estela (evil team 1) - ferry - Vigia (G7) - Route 208 - Obsidia (G8) - back to Vigia - ferry - Cobriza (evil team finale) - ferry - Laurel (box legendary) - ferry - Corona (League).
+
+Four optional routes are attached to the main campaign. Five ferry links use temporary reciprocal sailor NPCs with direct coordinate warps. These have no story or badge locks yet; implement locks, boat visuals, dock maps, and proper port transitions later. The starting sequence is unchanged. All geography uses placeholder stock tiles; no gyms, story, encounters, legendary, League interiors or region map art yet. REGION_HOENN in map JSON is a build-filter compatibility setting; region section IDs identify REGION_FIRE_OPAL. The Hoenn town map fallback is not a Fire Opal map.
+
+## Map inventory
+
+| Internal map | Display name | Connections | Ferries |
+|---|---|---|---|
+| FireOpalPuebloCandela | PUEBLO CANDELA | up: FireOpalRoute201, left: FireOpalRoute209 |  |
+| FireOpalRoute201 | ROUTE 201 | down: FireOpalPuebloCandela, up: FireOpalOasisLucero |  |
+| FireOpalOasisLucero | OASIS LUCERO | down: FireOpalRoute201 | FireOpalCiudadEspiga |
+| FireOpalRoute202 | ROUTE 202 | left: FireOpalCiudadEspiga, right: FireOpalSierraNival |  |
+| FireOpalCiudadEspiga | CIUDAD ESPIGA | right: FireOpalRoute202 | FireOpalOasisLucero |
+| FireOpalRoute203 | ROUTE 203 | up: FireOpalSierraNival, down: FireOpalCiudadNeblina |  |
+| FireOpalSierraNival | SIERRA NIVAL | left: FireOpalRoute202, down: FireOpalRoute203, up: FireOpalRoute210 |  |
+| FireOpalRoute204 | ROUTE 204 | up: FireOpalCiudadNeblina, down: FireOpalCiudadCantera |  |
+| FireOpalCiudadNeblina | CIUDAD NEBLINA | up: FireOpalRoute203, down: FireOpalRoute204 |  |
+| FireOpalRoute205 | ROUTE 205 | left: FireOpalCiudadCantera, right: FireOpalBahiaDorada |  |
+| FireOpalCiudadCantera | CIUDAD CANTERA | up: FireOpalRoute204, right: FireOpalRoute205 |  |
+| FireOpalRoute206 | ROUTE 206 | left: FireOpalBahiaDorada, right: FireOpalPasoVentoso |  |
+| FireOpalBahiaDorada | BAHIA DORADA | left: FireOpalRoute205, right: FireOpalRoute206 |  |
+| FireOpalRoute207 | ROUTE 207 | down: FireOpalPasoVentoso, up: FireOpalPuertoEstela |  |
+| FireOpalPasoVentoso | PASO VENTOSO | left: FireOpalRoute206, up: FireOpalRoute207 |  |
+| FireOpalRoute208 | ROUTE 208 | right: FireOpalPuertoVigia, up: FireOpalCiudadObsidia |  |
+| FireOpalPuertoEstela | PUERTO ESTELA | down: FireOpalRoute207, right: FireOpalRoute211 | FireOpalPuertoVigia |
+| FireOpalRoute209 | ROUTE 209 | right: FireOpalPuebloCandela |  |
+| FireOpalRoute210 | ROUTE 210 | down: FireOpalSierraNival |  |
+| FireOpalRoute211 | ROUTE 211 | left: FireOpalPuertoEstela |  |
+| FireOpalIslaCorona | ISLA CORONA |  | FireOpalIslaLaurel |
+| FireOpalPuertoVigia | PUERTO VIGIA | left: FireOpalRoute208 | FireOpalPuertoEstela, FireOpalIslaCobriza |
+| FireOpalCiudadObsidia | CIUDAD OBSIDIA | down: FireOpalRoute208, up: FireOpalRoute212 |  |
+| FireOpalIslaCobriza | ISLA COBRIZA |  | FireOpalPuertoVigia, FireOpalIslaLaurel |
+| FireOpalIslaLaurel | ISLA LAUREL |  | FireOpalIslaCobriza, FireOpalIslaCorona |
+| FireOpalRoute212 | ROUTE 212 | down: FireOpalCiudadObsidia |  |
+
+## Fifth gym: Ciudad Cantera
+
+Inspired by Morelia: inland highland city with pink cantera-stone architecture, historic plazas and aqueducts. Route 204 leads inland from Ciudad Neblina; Route 205 descends toward Bahia Dorada. The fifth gym remains in the same campaign slot, not on the coast. Custom architecture and gym interiors remain pending.
+
+## Outdoor layout polish
+
+Variable-size maps now use native stock-compatible architectural facades, distinct terrain styles, winding routes, side loops, public plazas and individually selected secondary tilesets. All building doors are deliberately sealed until interiors are implemented. Snow and custom Mexico-inspired tiles remain future art passes because the local checkout lacks the registered custom assets. Ferry NPCs remain temporary and use coordinate warps, with landings updated for new dimensions.
+
+| Map | Size | Tileset | Outdoor features |
+|---|---|---|---|
+| FireOpalPuebloCandela | 40x34 | petalburg | research lab facade, Pokemon Center facade, house, flower courts |
+| FireOpalRoute201 | 32x54 | petalburg | bending trail, connected side loops, natural terrain pockets |
+| FireOpalOasisLucero | 42x36 | lavaridge | gym facade, Pokemon Center facade, shop facade, house, oasis pool |
+| FireOpalRoute202 | 54x30 | mauville | bending trail, connected side loops, natural terrain pockets |
+| FireOpalCiudadEspiga | 46x36 | mauville | gym facade, Pokemon Center facade, shop facade, house, crop rows |
+| FireOpalRoute203 | 34x58 | fallarbor | bending trail, connected side loops, natural terrain pockets |
+| FireOpalSierraNival | 44x40 | fallarbor | gym facade, Pokemon Center facade, shop facade, house |
+| FireOpalRoute204 | 34x52 | fortree | bending trail, connected side loops, natural terrain pockets |
+| FireOpalCiudadNeblina | 44x40 | mauville | gym facade, Pokemon Center facade, shop facade, house, flower courts |
+| FireOpalRoute205 | 56x32 | rustboro | bending trail, connected side loops, natural terrain pockets |
+| FireOpalCiudadCantera | 50x42 | rustboro | gym facade, Pokemon Center facade, shop facade, house, flower courts |
+| FireOpalRoute206 | 58x32 | slateport | bending trail, connected side loops, natural terrain pockets |
+| FireOpalBahiaDorada | 48x38 | lilycove | gym facade, Pokemon Center facade, shop facade, house |
+| FireOpalRoute207 | 34x56 | fortree | bending trail, connected side loops, natural terrain pockets |
+| FireOpalPasoVentoso | 40x34 | petalburg | Pokemon Center facade, house, flower courts |
+| FireOpalRoute208 | 42x42 | rustboro | bending trail, connected side loops, natural terrain pockets |
+| FireOpalPuertoEstela | 48x38 | slateport | harbor headquarters facade, Pokemon Center facade, shop facade, house |
+| FireOpalRoute209 | 44x32 | petalburg | bending trail, connected side loops, natural terrain pockets |
+| FireOpalRoute210 | 32x48 | fallarbor | bending trail, connected side loops, natural terrain pockets |
+| FireOpalRoute211 | 48x32 | fortree | bending trail, connected side loops, natural terrain pockets |
+| FireOpalIslaCorona | 48x44 | ever_grande | league facade, Pokemon Center facade, house |
+| FireOpalPuertoVigia | 50x40 | slateport | harbor headquarters facade, gym facade, Pokemon Center facade, shop facade, house |
+| FireOpalCiudadObsidia | 56x46 | rustboro | gym facade, Pokemon Center facade, shop facade, house, flower courts |
+| FireOpalIslaCobriza | 48x40 | lilycove | harbor headquarters facade, Pokemon Center facade, shop facade, house |
+| FireOpalIslaLaurel | 46x44 | fortree | legendary clearing |
+| FireOpalRoute212 | 34x46 | lavaridge | bending trail, connected side loops, natural terrain pockets |

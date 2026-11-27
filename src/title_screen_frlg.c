@@ -43,7 +43,9 @@ enum TitleScreenScene
     TITLESCREENSCENE_CRY
 };
 
-#if USE_CHARIZARD_TITLE
+#if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
+#define TITLE_SPECIES SPECIES_SKELEDIRGE
+#elif USE_CHARIZARD_TITLE
 #define TITLE_SPECIES SPECIES_CHARIZARD
 #elif defined(LEAFGREEN)
 #define TITLE_SPECIES SPECIES_VENUSAUR
@@ -114,9 +116,15 @@ static const u32 sStreak_Gfx[] = INCGFX_U32("graphics/title_screen_frlg/leafgree
 const u16 gGraphics_TitleScreen_GameTitleLogoPals[] = INCGFX_U16("graphics/title_screen_frlg/firered/game_title_logo.pal", ".gbapal");
 const u8 gGraphics_TitleScreen_GameTitleLogoTiles[] = INCGFX_U8("graphics/title_screen_frlg/firered/game_title_logo.png", ".8bpp.smol");
 const u8 gGraphics_TitleScreen_GameTitleLogoMap[] = INCBIN_U8("graphics/title_screen_frlg/firered/game_title_logo.bin.smolTM");
+#if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
+const u16 gGraphics_TitleScreen_BoxArtMonPals[] = INCGFX_U16("graphics/title_screen_frlg/fire_opal/box_art_mon.pal", ".gbapal");
+const u8 gGraphics_TitleScreen_BoxArtMonTiles[] = INCGFX_U8("graphics/title_screen_frlg/fire_opal/box_art_mon.png", ".4bpp.smol");
+const u8 gGraphics_TitleScreen_BoxArtMonMap[] = INCBIN_U8("graphics/title_screen_frlg/fire_opal/box_art_mon.bin.smolTM");
+#else
 const u16 gGraphics_TitleScreen_BoxArtMonPals[] = INCGFX_U16("graphics/title_screen_frlg/firered/box_art_mon.pal", ".gbapal");
 const u8 gGraphics_TitleScreen_BoxArtMonTiles[] = INCGFX_U8("graphics/title_screen_frlg/firered/box_art_mon.png", ".4bpp.smol");
 const u8 gGraphics_TitleScreen_BoxArtMonMap[] = INCBIN_U8("graphics/title_screen_frlg/firered/box_art_mon.bin.smolTM");
+#endif
 const u16 gGraphics_TitleScreen_BackgroundPals[] = INCGFX_U16("graphics/title_screen_frlg/firered/background.pal", ".gbapal");
 const u8 gGraphics_TitleScreen_CopyrightPressStartTiles[] = INCGFX_U8("graphics/title_screen_frlg/copyright_press_start.png", ".4bpp.smol");
 const u8 gGraphics_TitleScreen_CopyrightPressStartMap[] = INCBIN_U8("graphics/title_screen_frlg/copyright_press_start.bin.smolTM");
@@ -1080,6 +1088,13 @@ static void Task_FlameSpawner(u8 taskId)
         tState++;
         break;
     case 1:
+#if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
+        // Short flame plume, separate from the ambient ember animation.
+        if (++data[6] >= 180)
+            data[6] = 0;
+        if (data[6] >= 150 && data[6] % 5 == 0)
+            CreateFlameSprite(108, 95, 24, -6, TRUE);
+#endif
         tTimer++;
         if (tTimer >= tDelay)
         {

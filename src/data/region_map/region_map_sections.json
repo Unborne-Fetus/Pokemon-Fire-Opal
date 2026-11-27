@@ -1072,7 +1072,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_MANSION",
-      "name": "POKéMON MANSION",
+      "name": "POK\u00e9MON MANSION",
       "x": 4,
       "y": 14,
       "width": 1,
@@ -1088,7 +1088,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_LEAGUE",
-      "name": "POKéMON LEAGUE",
+      "name": "POK\u00e9MON LEAGUE",
       "x": 2,
       "y": 3,
       "width": 1,
@@ -1112,7 +1112,7 @@
     },
     {
       "id": "MAPSEC_POKEMON_TOWER",
-      "name": "POKéMON TOWER",
+      "name": "POK\u00e9MON TOWER",
       "x": 18,
       "y": 6,
       "width": 1,
@@ -1627,6 +1627,214 @@
       "id": "MAPSEC_TRAINER_HILL",
       "name": "TRAINER HILL",
       "x": 8,
+      "y": 4,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_PUEBLO_CANDELA",
+      "name": "PUEBLO CANDELA",
+      "x": 2,
+      "y": 6,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE201",
+      "name": "ROUTE 201",
+      "x": 2,
+      "y": 5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_OASIS_LUCERO",
+      "name": "OASIS LUCERO",
+      "x": 2,
+      "y": 4,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE202",
+      "name": "ROUTE 202",
+      "x": 7,
+      "y": 4,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_CIUDAD_ESPIGA",
+      "name": "CIUDAD ESPIGA",
+      "x": 6,
+      "y": 4,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE203",
+      "name": "ROUTE 203",
+      "x": 8,
+      "y": 5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_SIERRA_NIVAL",
+      "name": "SIERRA NIVAL",
+      "x": 8,
+      "y": 4,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE204",
+      "name": "ROUTE 204",
+      "x": 8,
+      "y": 7,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_CIUDAD_NEBLINA",
+      "name": "CIUDAD NEBLINA",
+      "x": 8,
+      "y": 6,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE205",
+      "name": "ROUTE 205",
+      "x": 9,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_CIUDAD_CANTERA",
+      "name": "CIUDAD CANTERA",
+      "x": 8,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE206",
+      "name": "ROUTE 206",
+      "x": 11,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_BAHIA_DORADA",
+      "name": "BAHIA DORADA",
+      "x": 10,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE207",
+      "name": "ROUTE 207",
+      "x": 12,
+      "y": 7,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_PASO_VENTOSO",
+      "name": "PASO VENTOSO",
+      "x": 12,
+      "y": 8,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE208",
+      "name": "ROUTE 208",
+      "x": 9,
+      "y": 6,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_PUERTO_ESTELA",
+      "name": "PUERTO ESTELA",
+      "x": 12,
+      "y": 6,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE209",
+      "name": "ROUTE 209",
+      "x": 1,
+      "y": 6,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE210",
+      "name": "ROUTE 210",
+      "x": 8,
+      "y": 3,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE211",
+      "name": "ROUTE 211",
+      "x": 13,
+      "y": 6,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ISLA_CORONA",
+      "name": "ISLA CORONA",
+      "x": 20,
+      "y": 5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_PUERTO_VIGIA",
+      "name": "PUERTO VIGIA",
+      "x": 10,
+      "y": 6,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_CIUDAD_OBSIDIA",
+      "name": "CIUDAD OBSIDIA",
+      "x": 9,
+      "y": 5,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ISLA_COBRIZA",
+      "name": "ISLA COBRIZA",
+      "x": 17,
+      "y": 4,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ISLA_LAUREL",
+      "name": "ISLA LAUREL",
+      "x": 18,
+      "y": 6,
+      "width": 1,
+      "height": 1
+    },
+    {
+      "id": "MAPSEC_FIRE_OPAL_ROUTE212",
+      "name": "ROUTE 212",
+      "x": 9,
       "y": 4,
       "width": 1,
       "height": 1

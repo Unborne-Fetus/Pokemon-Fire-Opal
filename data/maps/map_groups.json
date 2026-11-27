@@ -74,7 +74,8 @@
     "gMapGroup_IndoorFiveIslandRoute_Frlg",
     "gMapGroup_IndoorTwoIslandRoute_Frlg",
     "gMapGroup_IndoorSixIslandRoute_Frlg",
-    "gMapGroup_IndoorSevenIslandRoute_Frlg"
+    "gMapGroup_IndoorSevenIslandRoute_Frlg",
+    "gMapGroup_FireOpal"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -1160,5 +1161,33 @@
   ],
   "gMapGroup_IndoorSevenIslandRoute_Frlg": [
     "SevenIsland_SevaultCanyon_House_Frlg"
+  ],
+  "gMapGroup_FireOpal": [
+    "FireOpalPuebloCandela",
+    "FireOpalRoute201",
+    "FireOpalOasisLucero",
+    "FireOpalRoute202",
+    "FireOpalCiudadEspiga",
+    "FireOpalRoute203",
+    "FireOpalSierraNival",
+    "FireOpalRoute204",
+    "FireOpalCiudadNeblina",
+    "FireOpalRoute205",
+    "FireOpalCiudadCantera",
+    "FireOpalRoute206",
+    "FireOpalBahiaDorada",
+    "FireOpalRoute207",
+    "FireOpalPasoVentoso",
+    "FireOpalRoute208",
+    "FireOpalPuertoEstela",
+    "FireOpalRoute209",
+    "FireOpalRoute210",
+    "FireOpalRoute211",
+    "FireOpalIslaCorona",
+    "FireOpalPuertoVigia",
+    "FireOpalCiudadObsidia",
+    "FireOpalIslaCobriza",
+    "FireOpalIslaLaurel",
+    "FireOpalRoute212"
   ]
 }

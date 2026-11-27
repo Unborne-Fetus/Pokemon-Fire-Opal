@@ -8,6 +8,8 @@ enum KantoSubRegion GetKantoSubregion(u32 mapSecId);
 
 static inline enum Region GetRegionForSectionId(u32 sectionId)
 {
+    if (sectionId >= MAPSEC_FIRE_OPAL_PUEBLO_CANDELA && sectionId <= MAPSEC_FIRE_OPAL_ROUTE212)
+        return REGION_FIRE_OPAL;
     if (sectionId >= KANTO_MAPSEC_START && sectionId < MAPSEC_SPECIAL_AREA)
         return REGION_KANTO;
     return REGION_HOENN;

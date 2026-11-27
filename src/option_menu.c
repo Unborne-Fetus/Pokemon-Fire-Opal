@@ -1,5 +1,7 @@
 #include "global.h"
 #include "option_menu.h"
+#include "event_data.h"
+#include "fire_opal_options.h"
 #include "bg.h"
 #include "gpu_regs.h"
 #include "international_string_util.h"
@@ -23,6 +25,11 @@
 #define tSound data[4]
 #define tButtonMode data[5]
 #define tWindowFrameType data[6]
+#define tFireOpalShinyOdds data[7]
+#define tFireOpalOwDisabled data[8]
+#define tFireOpalWorldSpeed data[9]
+#define tFireOpalPage data[10]
+#define tFireOpalBattleSpeed data[11]
 
 enum
 {
@@ -67,12 +74,40 @@ static void FrameType_DrawChoices(u8 selection);
 static u8 ButtonMode_ProcessInput(u8 selection);
 static void ButtonMode_DrawChoices(u8 selection);
 static void DrawHeaderText(void);
+static void DrawFireOpalAdvancedPage(u8 taskId);
 static void DrawOptionMenuTexts(void);
 static void DrawBgWindowFrames(void);
 
 EWRAM_DATA static bool8 sArrowPressed = FALSE;
 
 static const u8 gText_Option[]             = _("OPTION");
+static const u8 *const sFireOpalShinyText[10] =
+{
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}DEFAULT"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/8192"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/4096"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/2048"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/1024"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/512"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/256"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/128"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/100"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1/50"),
+};
+static const u8 *const sFireOpalBattleSpeedText[4] =
+{
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1X"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}2X"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}3X"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}4X"),
+};
+static const u8 *const sFireOpalWorldSpeedText[4] =
+{
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}1X"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}2X"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}4X"),
+    COMPOUND_STRING("{COLOR GREEN}{SHADOW LIGHT_GREEN}8X"),
+};
 static const u8 gText_TextSpeedSlow[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}SLOW");
 static const u8 gText_TextSpeedMid[]       = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}MID");
 static const u8 gText_TextSpeedFast[]      = _("{COLOR GREEN}{SHADOW LIGHT_GREEN}FAST");
@@ -250,6 +285,17 @@ void CB2_InitOptionMenu(void)
         gTasks[taskId].tSound = gSaveBlock2Ptr->optionsSound;
         gTasks[taskId].tButtonMode = gSaveBlock2Ptr->optionsButtonMode;
         gTasks[taskId].tWindowFrameType = gSaveBlock2Ptr->optionsWindowFrameType;
+        gTasks[taskId].tFireOpalPage = 0;
+        gTasks[taskId].tFireOpalShinyOdds = VarGet(VAR_FIRE_OPAL_SHINY_ODDS);
+        if (gTasks[taskId].tFireOpalShinyOdds > FIRE_OPAL_SHINY_CHOICES)
+            gTasks[taskId].tFireOpalShinyOdds = 0;
+        gTasks[taskId].tFireOpalOwDisabled = VarGet(VAR_FIRE_OPAL_OW_DISABLED) != 0;
+        gTasks[taskId].tFireOpalBattleSpeed = VarGet(VAR_FIRE_OPAL_BATTLE_SPEED);
+        if (gTasks[taskId].tFireOpalBattleSpeed > 3)
+            gTasks[taskId].tFireOpalBattleSpeed = 0;
+        gTasks[taskId].tFireOpalWorldSpeed = VarGet(VAR_FIRE_OPAL_WORLD_SPEED);
+        if (gTasks[taskId].tFireOpalWorldSpeed > 3)
+            gTasks[taskId].tFireOpalWorldSpeed = 0;
 
         TextSpeed_DrawChoices(gTasks[taskId].tTextSpeed);
         BattleScene_DrawChoices(gTasks[taskId].tBattleSceneOff);
@@ -279,9 +325,30 @@ static void Task_OptionMenuFadeIn(u8 taskId)
 
 static void Task_OptionMenuProcessInput(u8 taskId)
 {
+    if (JOY_NEW(L_BUTTON | R_BUTTON))
+    {
+        gTasks[taskId].tFireOpalPage ^= 1;
+        gTasks[taskId].tMenuSelection = 0;
+        if (gTasks[taskId].tFireOpalPage)
+            DrawFireOpalAdvancedPage(taskId);
+        else
+        {
+            DrawOptionMenuTexts();
+            TextSpeed_DrawChoices(gTasks[taskId].tTextSpeed);
+            BattleScene_DrawChoices(gTasks[taskId].tBattleSceneOff);
+            BattleStyle_DrawChoices(gTasks[taskId].tBattleStyle);
+            Sound_DrawChoices(gTasks[taskId].tSound);
+            ButtonMode_DrawChoices(gTasks[taskId].tButtonMode);
+            FrameType_DrawChoices(gTasks[taskId].tWindowFrameType);
+        }
+        HighlightOptionMenuItem(0);
+        CopyWindowToVram(WIN_OPTIONS, COPYWIN_FULL);
+        return;
+    }
+
     if (JOY_NEW(A_BUTTON))
     {
-        if (gTasks[taskId].tMenuSelection == MENUITEM_CANCEL)
+        if (gTasks[taskId].tMenuSelection == (gTasks[taskId].tFireOpalPage ? 4 : MENUITEM_CANCEL))
             gTasks[taskId].func = Task_OptionMenuSave;
     }
     else if (JOY_NEW(B_BUTTON))
@@ -293,12 +360,12 @@ static void Task_OptionMenuProcessInput(u8 taskId)
         if (gTasks[taskId].tMenuSelection > 0)
             gTasks[taskId].tMenuSelection--;
         else
-            gTasks[taskId].tMenuSelection = MENUITEM_CANCEL;
+            gTasks[taskId].tMenuSelection = gTasks[taskId].tFireOpalPage ? 4 : MENUITEM_CANCEL;
         HighlightOptionMenuItem(gTasks[taskId].tMenuSelection);
     }
     else if (JOY_NEW(DPAD_DOWN))
     {
-        if (gTasks[taskId].tMenuSelection < MENUITEM_CANCEL)
+        if (gTasks[taskId].tMenuSelection < (gTasks[taskId].tFireOpalPage ? 4 : MENUITEM_CANCEL))
             gTasks[taskId].tMenuSelection++;
         else
             gTasks[taskId].tMenuSelection = 0;
@@ -307,6 +374,37 @@ static void Task_OptionMenuProcessInput(u8 taskId)
     else
     {
         u8 previousOption;
+
+        if (gTasks[taskId].tFireOpalPage)
+        {
+            if (!JOY_NEW(DPAD_LEFT | DPAD_RIGHT))
+                return;
+            switch (gTasks[taskId].tMenuSelection)
+            {
+            case 0:
+                if (JOY_NEW(DPAD_RIGHT))
+                    gTasks[taskId].tFireOpalShinyOdds = (gTasks[taskId].tFireOpalShinyOdds + 1) % (FIRE_OPAL_SHINY_CHOICES + 1);
+                else
+                    gTasks[taskId].tFireOpalShinyOdds = (gTasks[taskId].tFireOpalShinyOdds + FIRE_OPAL_SHINY_CHOICES) % (FIRE_OPAL_SHINY_CHOICES + 1);
+                break;
+            case 1:
+                gTasks[taskId].tFireOpalOwDisabled ^= 1;
+                break;
+            case 2:
+                gTasks[taskId].tFireOpalBattleSpeed =
+                    (gTasks[taskId].tFireOpalBattleSpeed + (JOY_NEW(DPAD_RIGHT) ? 1 : 3)) % 4;
+                break;
+            case 3:
+                gTasks[taskId].tFireOpalWorldSpeed =
+                    (gTasks[taskId].tFireOpalWorldSpeed + (JOY_NEW(DPAD_RIGHT) ? 1 : 3)) % 4;
+                break;
+            default:
+                return;
+            }
+            DrawFireOpalAdvancedPage(taskId);
+            CopyWindowToVram(WIN_OPTIONS, COPYWIN_GFX);
+            return;
+        }
 
         switch (gTasks[taskId].tMenuSelection)
         {
@@ -372,6 +470,10 @@ static void Task_OptionMenuSave(u8 taskId)
     gSaveBlock2Ptr->optionsSound = gTasks[taskId].tSound;
     gSaveBlock2Ptr->optionsButtonMode = gTasks[taskId].tButtonMode;
     gSaveBlock2Ptr->optionsWindowFrameType = gTasks[taskId].tWindowFrameType;
+    VarSet(VAR_FIRE_OPAL_SHINY_ODDS, gTasks[taskId].tFireOpalShinyOdds);
+    VarSet(VAR_FIRE_OPAL_OW_DISABLED, gTasks[taskId].tFireOpalOwDisabled);
+    VarSet(VAR_FIRE_OPAL_BATTLE_SPEED, gTasks[taskId].tFireOpalBattleSpeed);
+    VarSet(VAR_FIRE_OPAL_WORLD_SPEED, gTasks[taskId].tFireOpalWorldSpeed);
 
     BeginNormalPaletteFade(PALETTES_ALL, 0, 0, 16, RGB_BLACK);
     gTasks[taskId].func = Task_OptionMenuFadeOut;
@@ -681,4 +783,23 @@ static void DrawBgWindowFrames(void)
     FillBgTilemapBufferRect(1, TILE_BOT_CORNER_R, 28, 19,  1,  1,  7);
 
     CopyBgTilemapBufferToVram(1);
+}
+
+// Page two deliberately adds only the currently approved Fire Opal settings.
+// Keep the original six-option page intact and preserve existing save fields.
+static void DrawFireOpalAdvancedPage(u8 taskId)
+{
+    u8 odds = gTasks[taskId].tFireOpalShinyOdds;
+    FillWindowPixelBuffer(WIN_OPTIONS, PIXEL_FILL(1));
+    AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, COMPOUND_STRING("SHINY ODDS"), 8, 1, TEXT_SKIP_DRAW, NULL);
+    DrawOptionMenuChoice(sFireOpalShinyText[odds], 130, 0, 1);
+    AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, COMPOUND_STRING("OW ENCOUNTERS"), 8, 17, TEXT_SKIP_DRAW, NULL);
+    DrawOptionMenuChoice(gText_BattleSceneOn, 130, 16, !gTasks[taskId].tFireOpalOwDisabled);
+    DrawOptionMenuChoice(gText_BattleSceneOff, 176, 16, gTasks[taskId].tFireOpalOwDisabled);
+    AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, COMPOUND_STRING("BATTLE SPEED"), 8, 33, TEXT_SKIP_DRAW, NULL);
+    DrawOptionMenuChoice(sFireOpalBattleSpeedText[gTasks[taskId].tFireOpalBattleSpeed], 144, 32, 1);
+    AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, COMPOUND_STRING("WORLD SPEED"), 8, 49, TEXT_SKIP_DRAW, NULL);
+    DrawOptionMenuChoice(sFireOpalWorldSpeedText[gTasks[taskId].tFireOpalWorldSpeed], 144, 48, 1);
+    AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, COMPOUND_STRING("CANCEL"), 8, 65, TEXT_SKIP_DRAW, NULL);
+    AddTextPrinterParameterized(WIN_OPTIONS, FONT_NORMAL, COMPOUND_STRING("L/R: SWITCH PAGE  2/2"), 8, 97, TEXT_SKIP_DRAW, NULL);
 }

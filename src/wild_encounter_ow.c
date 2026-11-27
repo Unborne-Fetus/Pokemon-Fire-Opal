@@ -9,6 +9,7 @@
 #include "fieldmap.h"
 #include "field_effect.h"
 #include "field_player_avatar.h"
+#include "fire_opal_options.h"
 #include "follower_npc.h"
 #include "mass_outbreak.h"
 #include "metatile_behavior.h"
@@ -239,6 +240,7 @@ void UpdateOverworldWildEncounter(void)
         return;
 
     if (!WE_OW_ENCOUNTERS
+     || !FireOpalOverworldEncountersEnabled()
      || FlagGet(WE_OWE_FLAG_DISABLED)
      || FlagGet(WE_FLAG_NO_ENCOUNTER)
      || FlagGet(DN_FLAG_SEARCHING)
