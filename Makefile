@@ -114,9 +114,9 @@ ROM := $(ROM_NAME)
 ifeq ($(BUILD_NAME),emerald)
   ifneq ($(COMPARE),1)
     ifeq ($(RELEASE),1)
-      ROM := Fire\ Opal-release.gba
+      ROM := Pokemon\ Fire\ Opal-release.gba
     else
-      ROM := Fire\ Opal.gba
+      ROM := Pokemon\ Fire\ Opal.gba
     endif
   endif
 endif
@@ -398,7 +398,7 @@ clean-assets:
 tidy: tidymodern tidycheck tidydebug tidyrelease
 
 tidymodern:
-	rm -f poke*.gba poke*.elf poke*.map "Fire Opal.gba"
+	rm -f poke*.gba poke*.elf poke*.map "Fire Opal.gba" "Pokemon Fire Opal.gba"
 	rm -rf $(OBJ_DIR_NAME)
 
 tidycheck:
@@ -409,7 +409,7 @@ tidydebug:
 	rm -rf $(OBJ_DIR_NAME_DEBUG)
 
 tidyrelease:
-	rm -f "Fire Opal-release.gba"
+	rm -f "Fire Opal-release.gba" "Pokemon Fire Opal-release.gba"
 ifeq ($(RELEASE),1)
 	rm -f $(ROM_NAME) $(ELF_NAME) $(MAP_NAME)
 else # Manually remove the release files on clean/tidy
