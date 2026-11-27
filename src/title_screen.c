@@ -563,7 +563,7 @@ static void VBlankCB(void)
 
 void CB2_InitTitleScreen(void)
 {
-    if (IS_FRLG)
+    if (IS_FRLG || FIRE_OPAL_CHARIZARD_TITLE)
     {
         CB2_InitTitleScreenFrlg();
         return;
