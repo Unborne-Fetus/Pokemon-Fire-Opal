@@ -323,11 +323,7 @@ static const struct BgTemplate sBgTemplates[] = {
         .mapBaseIndex = 30,
         .screenSize = 0,
         .paletteMode = 0, // 4bpp
-#if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
-        .priority = 2,
-#else
         .priority = 1,
-#endif
         .baseTile = 0
     }, {
         .bg = 2,
@@ -335,11 +331,7 @@ static const struct BgTemplate sBgTemplates[] = {
         .mapBaseIndex = 29,
         .screenSize = 0,
         .paletteMode = 0, // 4bpp
-#if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
-        .priority = 1,
-#else
         .priority = 2,
-#endif
         .baseTile = 0
     }, {
         .bg = 3,
@@ -449,7 +441,7 @@ void CB2_InitTitleScreenFrlg(void)
         DecompressAndCopyTileDataToVram(0, gGraphics_TitleScreen_GameTitleLogoMap, 0, 0, 1);
         LoadPalette(TITLE_MASCOT_PALETTE, BG_PLTT_ID(13), PLTT_SIZE_4BPP);
 #if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
-        SetGpuReg(REG_OFFSET_BG1HOFS, 48);
+        SetGpuReg(REG_OFFSET_BG1HOFS, 0);
         SetGpuReg(REG_OFFSET_BG1VOFS, 8);
 #endif
 #if FIRE_OPAL_ANIMATED_TITLE_AVAILABLE
@@ -783,7 +775,7 @@ static void CB2_FadeOutTransitionToResetRtcScreen(void)
 static void SetGpuRegsForTitleScreenRun(void)
 {
 #if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
-    SetGpuReg(REG_OFFSET_BG1HOFS, 48);
+    SetGpuReg(REG_OFFSET_BG1HOFS, 0);
     SetGpuReg(REG_OFFSET_BG1VOFS, 8);
 #endif
     SetGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_OBJWIN_ON);
@@ -1034,7 +1026,7 @@ static void LoadMainTitleScreenPalsAndResetBgs(void)
     LoadPalette(gGraphics_TitleScreen_BackgroundPals, BG_PLTT_ID(14), PLTT_SIZE_4BPP);
     ResetBgPositions();
 #if defined(EMERALD) && FIRE_OPAL_CHARIZARD_TITLE
-    SetGpuReg(REG_OFFSET_BG1HOFS, 48);
+    SetGpuReg(REG_OFFSET_BG1HOFS, 0);
     SetGpuReg(REG_OFFSET_BG1VOFS, 8);
 #endif
     ClearGpuRegBits(REG_OFFSET_DISPCNT, DISPCNT_WIN0_ON | DISPCNT_WIN1_ON | DISPCNT_OBJWIN_ON);
@@ -1156,7 +1148,7 @@ static void Task_FlameSpawner(u8 taskId)
         if (++data[6] >= 180)
             data[6] = 0;
         if (data[6] >= 150 && data[6] % 5 == 0)
-            CreateFlameSprite(60, 87, 24, -6, TRUE);
+            CreateFlameSprite(108, 87, 24, -6, TRUE);
 #endif
         tTimer++;
         if (tTimer >= tDelay)
