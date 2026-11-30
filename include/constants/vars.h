@@ -277,7 +277,7 @@
 #define VAR_FIRE_OPAL_STORY                                0x40F7 // 0: no lead, 1: Estela manifest, 2: Cobriza investigation
 #define VAR_FIRE_OPAL_GYM_COUNT 0x40F8 // Independent regional gym progression, 0-8
 #define VAR_UNUSED_0x40F9                                0x40F9 // Unused Var
-#define VAR_UNUSED_0x40FA                                0x40FA // Unused Var
+#define VAR_FIRE_OPAL_LEAGUE_COUNT 0x40FA // Regional League checkpoint, 0-5
 #define VAR_UNUSED_0x40FB                                0x40FB // Unused Var
 #define VAR_UNUSED_0x40FC                                0x40FC // Unused Var
 #define VAR_UNUSED_0x40FD                                0x40FD // Unused Var

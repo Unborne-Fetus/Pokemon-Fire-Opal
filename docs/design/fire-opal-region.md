@@ -122,3 +122,7 @@ Puerto Estela has a courier battle after the six-gym briefing. Isla Cobriza has 
 ## Laurel guardian
 
 Ho-Oh is a provisional level-58 guardian pending the final box legendary selection. Capturing it hides the encounter permanently; defeating it unlocks Corona but allows another attempt. Fleeing does not unlock the ferry. Fire Opal-specific flags avoid changing the native Ho-Oh event. Greevil victory remains a prerequisite. Runtime battle and capture verification are pending.
+
+## Corona League first pass
+
+The League facade opens to a staffed lobby with healing, supplies and a registrar. Five native-layout chambers contain four Elite Four members and Champion Valeria. An independent persistent checkpoint records each victory; the registrar resumes the next challenge, and every chamber has an exit to Corona. This is a checkpoint-style League, not yet a traditional uninterrupted gauntlet. The final battle records the regional champion state and shows a victory message; native Hall of Fame registration, rematches, original art and credits remain future work. All teams and names are provisional.

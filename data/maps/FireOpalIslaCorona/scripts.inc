@@ -24,7 +24,7 @@ FireOpalIslaCorona_LocalGuide::
 	end
 
 FireOpalIslaCorona_LocalGuide_Text:
-	.string "Travelers from across the\nislands gather here. The\lLeague building is still\lclosed.$"
+	.string "The League is open!\nThe hall to the north\lwelcomes challengers who\lcompleted their journey.$"
 
 FireOpalIslaCorona_FieldMedic::
 	lock

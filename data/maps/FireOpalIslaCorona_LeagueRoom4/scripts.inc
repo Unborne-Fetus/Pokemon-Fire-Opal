@@ -1,0 +1,43 @@
+FireOpalIslaCorona_LeagueRoom4_MapScripts::
+	.byte 0
+
+FireOpalIslaCorona_LeagueRoom4_Opponent::
+	lock
+	faceplayer
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 8, FireOpalIslaCorona_LeagueRoom4_Opponent_Wait
+	goto_if_not_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalIslaCorona_LeagueRoom4_Opponent_Wait
+	goto_if_unset FLAG_FIRE_OPAL_GUARDIAN_RESOLVED, FireOpalIslaCorona_LeagueRoom4_Opponent_Wait
+	goto_if_lt VAR_FIRE_OPAL_LEAGUE_COUNT, 3, FireOpalIslaCorona_LeagueRoom4_Opponent_Wait
+	goto_if_ge VAR_FIRE_OPAL_LEAGUE_COUNT, 4, FireOpalIslaCorona_LeagueRoom4_Opponent_Done
+	trainerbattle_single TRAINER_FIRE_OPAL_LEAGUE4, FireOpalIslaCorona_LeagueRoom4_Opponent_Intro, FireOpalIslaCorona_LeagueRoom4_Opponent_Defeat, FireOpalIslaCorona_LeagueRoom4_Opponent_Award
+	goto FireOpalIslaCorona_LeagueRoom4_Opponent_Award
+
+FireOpalIslaCorona_LeagueRoom4_Opponent_Award::
+	setvar VAR_FIRE_OPAL_LEAGUE_COUNT, 4
+	goto FireOpalIslaCorona_LeagueRoom4_Opponent_Done
+
+FireOpalIslaCorona_LeagueRoom4_Opponent_Done:
+	msgbox FireOpalIslaCorona_LeagueRoom4_Opponent_Advance, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalIslaCorona_LeagueRoom4_Opponent_End
+	closemessage
+	warp MAP_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM5, 6, 11
+	waitstate
+	goto FireOpalIslaCorona_LeagueRoom4_Opponent_End
+
+FireOpalIslaCorona_LeagueRoom4_Opponent_Wait:
+	msgbox FireOpalIslaCorona_LeagueRoom4_Opponent_WaitText, MSGBOX_DEFAULT
+FireOpalIslaCorona_LeagueRoom4_Opponent_End:
+	release
+	end
+
+FireOpalIslaCorona_LeagueRoom4_Opponent_Intro:
+	.string "HECTOR: My Dragon team will\ntest everything you learned\lon your journey.$"
+
+FireOpalIslaCorona_LeagueRoom4_Opponent_Defeat:
+	.string "You have earned this\nvictory.$"
+
+FireOpalIslaCorona_LeagueRoom4_Opponent_WaitText:
+	.string "Complete the previous stages\nof the regional challenge\lfirst.$"
+
+FireOpalIslaCorona_LeagueRoom4_Opponent_Advance:
+	.string "You have passed my\nchallenge. Continue to the\lnext chamber?$"
