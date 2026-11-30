@@ -21,3 +21,10 @@ FireOpalRoute207_TrainerTomas_Defeat:
 
 FireOpalRoute207_TrainerTomas_After:
 	.string "I saw strange cargo heading to\nEstela.$"
+
+FireOpalRoute207_DirectionSign::
+	msgbox FireOpalRoute207_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute207_DirectionSign_Text:
+	.string "Route 207\nSouth: Paso Ventoso\lNorth: Puerto Estela$"

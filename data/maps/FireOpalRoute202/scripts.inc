@@ -21,3 +21,10 @@ FireOpalRoute202_TrainerLucia_Defeat:
 
 FireOpalRoute202_TrainerLucia_After:
 	.string "The highland road leads to\nSierra Nival.$"
+
+FireOpalRoute202_DirectionSign::
+	msgbox FireOpalRoute202_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute202_DirectionSign_Text:
+	.string "Route 202\nWest: Ciudad Espiga\lEast: Sierra Nival$"

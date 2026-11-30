@@ -24,3 +24,10 @@ FireOpalBahiaDorada_FieldMedic_Ask:
 
 FireOpalBahiaDorada_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalBahiaDorada_DirectionSign::
+	msgbox FireOpalBahiaDorada_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalBahiaDorada_DirectionSign_Text:
+	.string "Bahia Dorada\nWest: Route 205\lEast: Route 206$"

@@ -21,3 +21,10 @@ FireOpalRoute206_TrainerElena_Defeat:
 
 FireOpalRoute206_TrainerElena_After:
 	.string "The winds grow strong near\nPaso Ventoso.$"
+
+FireOpalRoute206_DirectionSign::
+	msgbox FireOpalRoute206_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute206_DirectionSign_Text:
+	.string "Route 206\nWest: Bahia Dorada\lEast: Paso Ventoso$"

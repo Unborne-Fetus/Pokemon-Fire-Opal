@@ -21,3 +21,10 @@ FireOpalRoute209_TrainerNico_Defeat:
 
 FireOpalRoute209_TrainerNico_After:
 	.string "This is a quiet side trail\nnear Candela.$"
+
+FireOpalRoute209_DirectionSign::
+	msgbox FireOpalRoute209_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute209_DirectionSign_Text:
+	.string "Route 209\nEast: Pueblo Candela$"

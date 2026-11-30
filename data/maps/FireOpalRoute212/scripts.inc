@@ -21,3 +21,10 @@ FireOpalRoute212_TrainerCesar_Defeat:
 
 FireOpalRoute212_TrainerCesar_After:
 	.string "Head south to Obsidia for\nsupplies.$"
+
+FireOpalRoute212_DirectionSign::
+	msgbox FireOpalRoute212_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute212_DirectionSign_Text:
+	.string "Route 212\nSouth: Ciudad Obsidia$"

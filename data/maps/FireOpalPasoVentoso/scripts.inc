@@ -63,3 +63,10 @@ FireOpalPasoVentoso_JessieMeeting_ReadyText:
 
 FireOpalPasoVentoso_JessieMeeting_AfterText:
 	.string "Jessie: The harbor is safe\nagain. Keep going toward the\lisland League. I am glad we\lmade it this far.$"
+
+FireOpalPasoVentoso_DirectionSign::
+	msgbox FireOpalPasoVentoso_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalPasoVentoso_DirectionSign_Text:
+	.string "Paso Ventoso\nWest: Route 206\lNorth: Route 207$"

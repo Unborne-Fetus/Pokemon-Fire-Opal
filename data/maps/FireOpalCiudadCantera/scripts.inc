@@ -36,3 +36,10 @@ FireOpalCiudadCantera_FieldMedic_Done:
 
 FireOpalCiudadCantera_LocalGuide_UpdatedText:
 	.string "The artisans are preparing a\ncelebration for the island\lLeague. The coast is east on\lRoute 205.$"
+
+FireOpalCiudadCantera_DirectionSign::
+	msgbox FireOpalCiudadCantera_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalCiudadCantera_DirectionSign_Text:
+	.string "Ciudad Cantera\nNorth: Route 204\lEast: Route 205$"

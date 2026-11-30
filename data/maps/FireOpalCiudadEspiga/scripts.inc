@@ -42,3 +42,10 @@ FireOpalCiudadEspiga_FieldMedic_Ask:
 
 FireOpalCiudadEspiga_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalCiudadEspiga_DirectionSign::
+	msgbox FireOpalCiudadEspiga_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalCiudadEspiga_DirectionSign_Text:
+	.string "Ciudad Espiga\nEast: Route 202\lFerry: Oasis Lucero$"

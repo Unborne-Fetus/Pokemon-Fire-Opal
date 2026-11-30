@@ -24,3 +24,10 @@ FireOpalCiudadNeblina_FieldMedic_Ask:
 
 FireOpalCiudadNeblina_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalCiudadNeblina_DirectionSign::
+	msgbox FireOpalCiudadNeblina_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalCiudadNeblina_DirectionSign_Text:
+	.string "Ciudad Neblina\nNorth: Route 203\lSouth: Route 204$"

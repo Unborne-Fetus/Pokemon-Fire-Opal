@@ -158,3 +158,7 @@ After winning the fifth League battle, the registrar offers a one-time native Ha
 ## Regional arrival briefing
 
 A one-time arrival event in Candela introduces the research station, Jessie and the eight gyms and sets a local respawn location. Existing progressed saves skip the briefing. The original starter sequence is retained. Runtime testing is pending.
+
+## Regional wayfinding signs
+
+All 26 outdoor maps now have a readable sign with the local place name and map-connection directions. Ferry notices are included where appropriate; they describe destinations rather than bypassing travel requirements. The native General tileset sign metatile was used, and all placements preserve the existing connected walking area. Runtime sign interaction remains to be tested.

@@ -120,3 +120,10 @@ FireOpalPuertoEstela_StoryJessie_Victory:
 
 FireOpalPuertoEstela_StoryJessie_VictoryText:
 	.string "Jessie: We have the records.\nI will meet you on Cobriza.\lFinish the remaining Gyms\land take the ferry.$"
+
+FireOpalPuertoEstela_DirectionSign::
+	msgbox FireOpalPuertoEstela_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalPuertoEstela_DirectionSign_Text:
+	.string "Puerto Estela\nSouth: Route 207\lEast: Route 211\lFerry: Puerto Vigia$"

@@ -21,3 +21,10 @@ FireOpalRoute201_TrainerMateo_Defeat:
 
 FireOpalRoute201_TrainerMateo_After:
 	.string "Grass patches are a good place\nto catch a new partner.$"
+
+FireOpalRoute201_DirectionSign::
+	msgbox FireOpalRoute201_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute201_DirectionSign_Text:
+	.string "Route 201\nSouth: Pueblo Candela\lNorth: Oasis Lucero$"

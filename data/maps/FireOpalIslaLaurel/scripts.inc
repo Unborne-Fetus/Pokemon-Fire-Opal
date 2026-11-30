@@ -120,3 +120,10 @@ FireOpalIslaLaurel_Ferry1_HoldText:
 	.string "Defeat or catch the island\n"
 	.string "guardian before sailing\l"
 	.string "to Corona.$"
+
+FireOpalIslaLaurel_DirectionSign::
+	msgbox FireOpalIslaLaurel_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalIslaLaurel_DirectionSign_Text:
+	.string "Isla Laurel\nFerries: Cobriza / Corona\lGuardian sanctuary$"

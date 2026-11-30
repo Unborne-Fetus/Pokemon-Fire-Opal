@@ -36,3 +36,10 @@ FireOpalCiudadObsidia_FieldMedic_Done:
 
 FireOpalCiudadObsidia_LocalGuide_UpdatedText:
 	.string "The readings have\nstabilized. Route 212\lremains a good place to\lstudy the volcanic\lfoothills.$"
+
+FireOpalCiudadObsidia_DirectionSign::
+	msgbox FireOpalCiudadObsidia_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalCiudadObsidia_DirectionSign_Text:
+	.string "Ciudad Obsidia\nSouth: Route 208\lNorth: Route 212$"

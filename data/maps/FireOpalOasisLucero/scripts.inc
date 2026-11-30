@@ -51,3 +51,10 @@ FireOpalOasisLucero_Ferry0_GymHold:
 
 FireOpalOasisLucero_Ferry0_GymHoldText:
 	.string "Earn the Dune Badge before\nsailing to Espiga.$"
+
+FireOpalOasisLucero_DirectionSign::
+	msgbox FireOpalOasisLucero_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalOasisLucero_DirectionSign_Text:
+	.string "Oasis Lucero\nSouth: Route 201\lFerry: Ciudad Espiga$"

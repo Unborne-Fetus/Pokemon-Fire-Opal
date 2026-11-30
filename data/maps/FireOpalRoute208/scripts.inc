@@ -21,3 +21,10 @@ FireOpalRoute208_TrainerBruno_Defeat:
 
 FireOpalRoute208_TrainerBruno_After:
 	.string "Obsidia is north of this\nplateau.$"
+
+FireOpalRoute208_DirectionSign::
+	msgbox FireOpalRoute208_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute208_DirectionSign_Text:
+	.string "Route 208\nEast: Puerto Vigia\lNorth: Ciudad Obsidia$"

@@ -80,3 +80,10 @@ FireOpalPuebloCandela_ReturnFerry_Text:
 
 FireOpalPuebloCandela_LocalGuide_UpdatedText:
 	.string "Jessie: I heard the League\nhas a new Champion. Averra\lis still part of my past,\lbut Fire Opal has a future\lworth protecting.$"
+
+FireOpalPuebloCandela_DirectionSign::
+	msgbox FireOpalPuebloCandela_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalPuebloCandela_DirectionSign_Text:
+	.string "Pueblo Candela\nNorth: Route 201\lWest: Route 209\lFerry: Littleroot$"

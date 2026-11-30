@@ -21,3 +21,10 @@ FireOpalRoute205_TrainerRaul_Defeat:
 
 FireOpalRoute205_TrainerRaul_After:
 	.string "The coast is east of here.$"
+
+FireOpalRoute205_DirectionSign::
+	msgbox FireOpalRoute205_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute205_DirectionSign_Text:
+	.string "Route 205\nWest: Ciudad Cantera\lEast: Bahia Dorada$"

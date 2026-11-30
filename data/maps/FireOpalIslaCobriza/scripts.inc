@@ -138,3 +138,10 @@ FireOpalIslaCobriza_StoryJessie_Victory:
 
 FireOpalIslaCobriza_StoryJessie_VictoryText:
 	.string "Jessie: Averra cannot be\nrestored, but we can protect\lthe people here. Thank you.\lThe guardian on Laurel\lawaits you.$"
+
+FireOpalIslaCobriza_DirectionSign::
+	msgbox FireOpalIslaCobriza_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalIslaCobriza_DirectionSign_Text:
+	.string "Isla Cobriza\nFerries: Vigia / Laurel\lRespect the island refuge$"

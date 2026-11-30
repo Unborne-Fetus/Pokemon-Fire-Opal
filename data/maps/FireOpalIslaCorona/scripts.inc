@@ -54,3 +54,10 @@ FireOpalIslaCorona_FieldMedic_Done:
 
 FireOpalIslaCorona_LocalGuide_UpdatedText:
 	.string "The new Champion of Fire\nOpal! The island towns are\lcelebrating. Jessie has sent\ltheir thanks.$"
+
+FireOpalIslaCorona_DirectionSign::
+	msgbox FireOpalIslaCorona_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalIslaCorona_DirectionSign_Text:
+	.string "Isla Corona\nFerry: Isla Laurel\lLeague challenge ahead$"

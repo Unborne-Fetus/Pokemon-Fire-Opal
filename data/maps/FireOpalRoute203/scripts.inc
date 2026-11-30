@@ -21,3 +21,10 @@ FireOpalRoute203_TrainerDario_Defeat:
 
 FireOpalRoute203_TrainerDario_After:
 	.string "The cold trails have some\nunusual Pokemon.$"
+
+FireOpalRoute203_DirectionSign::
+	msgbox FireOpalRoute203_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute203_DirectionSign_Text:
+	.string "Route 203\nNorth: Sierra Nival\lSouth: Ciudad Neblina$"

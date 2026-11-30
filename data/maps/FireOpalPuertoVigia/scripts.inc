@@ -78,3 +78,10 @@ FireOpalPuertoVigia_Ferry1_CipherHold:
 
 FireOpalPuertoVigia_Ferry1_CipherHoldText:
 	.string "Return to Estela and recover\nthe Cipher shipment records\lfirst.$"
+
+FireOpalPuertoVigia_DirectionSign::
+	msgbox FireOpalPuertoVigia_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalPuertoVigia_DirectionSign_Text:
+	.string "Puerto Vigia\nWest: Route 208\lFerries: Estela / Cobriza$"

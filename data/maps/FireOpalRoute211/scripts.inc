@@ -21,3 +21,10 @@ FireOpalRoute211_TrainerSofia_Defeat:
 
 FireOpalRoute211_TrainerSofia_After:
 	.string "Estela lies west. Be careful\nnear the harbor.$"
+
+FireOpalRoute211_DirectionSign::
+	msgbox FireOpalRoute211_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute211_DirectionSign_Text:
+	.string "Route 211\nWest: Puerto Estela$"

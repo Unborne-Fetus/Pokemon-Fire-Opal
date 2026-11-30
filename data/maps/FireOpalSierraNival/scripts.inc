@@ -63,3 +63,10 @@ FireOpalSierraNival_JessieMeeting_ReadyText:
 
 FireOpalSierraNival_JessieMeeting_AfterText:
 	.string "Jessie: The mountain\nreadings are quiet again.\lThank you for seeing this\lthrough.$"
+
+FireOpalSierraNival_DirectionSign::
+	msgbox FireOpalSierraNival_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalSierraNival_DirectionSign_Text:
+	.string "Sierra Nival\nWest: Route 202\lSouth: Route 203\lNorth: Route 210$"

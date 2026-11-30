@@ -21,3 +21,10 @@ FireOpalRoute210_TrainerPablo_Defeat:
 
 FireOpalRoute210_TrainerPablo_After:
 	.string "Return south to Nival when you\nare done.$"
+
+FireOpalRoute210_DirectionSign::
+	msgbox FireOpalRoute210_DirectionSign_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute210_DirectionSign_Text:
+	.string "Route 210\nSouth: Sierra Nival$"
