@@ -1301,18 +1301,18 @@
 #define FLAG_FIRE_OPAL_TRAINER_EXTRA_63 0x4DF
 #define FLAG_FIRE_OPAL_GUARDIAN_RESOLVED 0x4E0
 #define FLAG_FIRE_OPAL_GUARDIAN_CAUGHT 0x4E1
-#define FLAG_UNUSED_0x4E2                                           0x4E2 // Unused Flag
-#define FLAG_UNUSED_0x4E3                                           0x4E3 // Unused Flag
-#define FLAG_UNUSED_0x4E4                                           0x4E4 // Unused Flag
-#define FLAG_UNUSED_0x4E5                                           0x4E5 // Unused Flag
-#define FLAG_UNUSED_0x4E6                                           0x4E6 // Unused Flag
-#define FLAG_UNUSED_0x4E7                                           0x4E7 // Unused Flag
-#define FLAG_UNUSED_0x4E8                                           0x4E8 // Unused Flag
-#define FLAG_UNUSED_0x4E9                                           0x4E9 // Unused Flag
-#define FLAG_UNUSED_0x4EA                                           0x4EA // Unused Flag
-#define FLAG_UNUSED_0x4EB                                           0x4EB // Unused Flag
-#define FLAG_UNUSED_0x4EC                                           0x4EC // Unused Flag
-#define FLAG_UNUSED_0x4ED                                           0x4ED // Unused Flag
+#define FLAG_FIRE_OPAL_ROUTE201_ITEM 0x4E2
+#define FLAG_FIRE_OPAL_ROUTE202_ITEM 0x4E3
+#define FLAG_FIRE_OPAL_ROUTE203_ITEM 0x4E4
+#define FLAG_FIRE_OPAL_ROUTE204_ITEM 0x4E5
+#define FLAG_FIRE_OPAL_ROUTE205_ITEM 0x4E6
+#define FLAG_FIRE_OPAL_ROUTE206_ITEM 0x4E7
+#define FLAG_FIRE_OPAL_ROUTE207_ITEM 0x4E8
+#define FLAG_FIRE_OPAL_ROUTE208_ITEM 0x4E9
+#define FLAG_FIRE_OPAL_ROUTE209_ITEM 0x4EA
+#define FLAG_FIRE_OPAL_ROUTE210_ITEM 0x4EB
+#define FLAG_FIRE_OPAL_ROUTE211_ITEM 0x4EC
+#define FLAG_FIRE_OPAL_ROUTE212_ITEM 0x4ED
 #define FLAG_UNUSED_0x4EE                                           0x4EE // Unused Flag
 #define FLAG_UNUSED_0x4EF                                           0x4EF // Unused Flag
 

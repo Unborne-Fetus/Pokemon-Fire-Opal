@@ -9609,6 +9609,83 @@
       "border_filepath": "data/layouts/FireOpalRoute212/border.bin",
       "blockdata_filepath": "data/layouts/FireOpalRoute212/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_OASIS_LUCERO_GYM",
+      "name": "FireOpalOasisLucero_Gym_Layout",
+      "width": 11,
+      "height": 20,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_RustboroGym",
+      "border_filepath": "data/layouts/FireOpalOasisLucero_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalOasisLucero_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_CIUDAD_ESPIGA_GYM",
+      "name": "FireOpalCiudadEspiga_Gym_Layout",
+      "width": 11,
+      "height": 20,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_RustboroGym",
+      "border_filepath": "data/layouts/FireOpalCiudadEspiga_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalCiudadEspiga_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_SIERRA_NIVAL_GYM",
+      "name": "FireOpalSierraNival_Gym_Layout",
+      "width": 11,
+      "height": 20,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_RustboroGym",
+      "border_filepath": "data/layouts/FireOpalSierraNival_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalSierraNival_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_CIUDAD_NEBLINA_GYM",
+      "name": "FireOpalCiudadNeblina_Gym_Layout",
+      "width": 11,
+      "height": 20,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_RustboroGym",
+      "border_filepath": "data/layouts/FireOpalCiudadNeblina_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalCiudadNeblina_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_BAHIA_DORADA_GYM",
+      "name": "FireOpalBahiaDorada_Gym_Layout",
+      "width": 11,
+      "height": 20,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_RustboroGym",
+      "border_filepath": "data/layouts/FireOpalBahiaDorada_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalBahiaDorada_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA_GYM",
+      "name": "FireOpalPuertoVigia_Gym_Layout",
+      "width": 11,
+      "height": 20,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_RustboroGym",
+      "border_filepath": "data/layouts/FireOpalPuertoVigia_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalPuertoVigia_Gym/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_CIUDAD_OBSIDIA_GYM",
+      "name": "FireOpalCiudadObsidia_Gym_Layout",
+      "width": 11,
+      "height": 20,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_RustboroGym",
+      "border_filepath": "data/layouts/FireOpalCiudadObsidia_Gym/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalCiudadObsidia_Gym/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

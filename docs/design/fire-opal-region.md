@@ -134,3 +134,11 @@ Candela has a research lab with a local professor and researcher, explaining the
 ## First residential pass
 
 Twelve towns gain an accessible residential interior, using two native house layouts with 18 local residents and original dialogue about regional geography, crafts, Pokemon habitats and local life. Remaining sealed facades are reserved for later development. Existing map IDs and travel paths are preserved; runtime door testing is still required.
+
+## Route exploration rewards
+
+Each of Routes 201-212 has a one-time item pickup away from the main travel corridor. Native pickup scripts handle bag capacity and persistent collection. Twelve previously unused flags (0x4E2-0x4ED) are allocated independently of trainer and guardian flags. Static reachability checks ensure the item objects do not disconnect any previously reachable walking tiles. Runtime collection and save/reload testing remain pending.
+
+## Gym navigation pass
+
+Seven independent corridor layouts replace the shared Rustboro layout; Cantera retains its rocky maze. Native tiles, entrances, leader positions and map IDs are preserved. All seven paths and open corridor tiles passed static reachability checks. Runtime rendering and collision testing remain outstanding.

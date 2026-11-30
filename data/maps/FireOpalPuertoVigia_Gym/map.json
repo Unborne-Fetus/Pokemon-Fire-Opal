@@ -1,7 +1,7 @@
 {
   "id": "MAP_FIRE_OPAL_PUERTO_VIGIA_GYM",
   "name": "FireOpalPuertoVigia_Gym",
-  "layout": "LAYOUT_RUSTBORO_CITY_GYM",
+  "layout": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA_GYM",
   "music": "MUS_GYM",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_FIRE_OPAL_PUERTO_VIGIA",
