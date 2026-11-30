@@ -88,6 +88,13 @@
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUERTO_VIGIA_MART",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 34,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_PUERTO_VIGIA_GYM",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

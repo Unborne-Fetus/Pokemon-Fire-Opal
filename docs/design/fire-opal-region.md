@@ -110,3 +110,7 @@ Thirteen Pokemon Centers now have native nursing, PC access, local respawn regis
 ## Route trainers
 
 Twelve unique native trainer battles are placed along the regional routes with provisional level-scaled teams. Trainer defeat flags for IDs 864-927 use reserved persistent flags 0x4A0-0x4DF instead of shifting the original system flag block. Existing trainer IDs and save flag offsets remain unchanged; partner IDs are compiled using the updated capacity. Runtime save compatibility and battle testing are still required.
+
+## Eight-gym first pass
+
+Eight challenge halls use a native stock interior as a temporary layout, with unique named leaders, themed teams, and independent sequential progression in VAR_FIRE_OPAL_GYM_COUNT. Forward ferries require the appropriate regional badge count; returns stay open. The badge dialogue and fanfare are implemented, but the Hoenn trainer card badge display and obedience rules are not yet wired to regional progression. Custom puzzles, art, difficulty-specific teams and runtime verification remain future passes.

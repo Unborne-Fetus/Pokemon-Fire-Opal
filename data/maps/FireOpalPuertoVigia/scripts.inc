@@ -22,6 +22,7 @@ FireOpalPuertoVigia_Ferry0_Text:
 FireOpalPuertoVigia_Ferry1::
 	lock
 	faceplayer
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 8, FireOpalPuertoVigia_Ferry1_GymHold
 	msgbox FireOpalPuertoVigia_Ferry1_Text, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FireOpalPuertoVigia_Ferry1_Cancel
 	closemessage
@@ -60,3 +61,11 @@ FireOpalPuertoVigia_FieldMedic_Ask:
 
 FireOpalPuertoVigia_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalPuertoVigia_Ferry1_GymHold:
+	msgbox FireOpalPuertoVigia_Ferry1_GymHoldText, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalPuertoVigia_Ferry1_GymHoldText:
+	.string "Earn all eight regional\nbadges before sailing to\lCobriza.$"

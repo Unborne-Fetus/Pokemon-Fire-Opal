@@ -4,6 +4,7 @@ FireOpalOasisLucero_MapScripts::
 FireOpalOasisLucero_Ferry0::
 	lock
 	faceplayer
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 1, FireOpalOasisLucero_Ferry0_GymHold
 	msgbox FireOpalOasisLucero_Ferry0_Text, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FireOpalOasisLucero_Ferry0_Cancel
 	closemessage
@@ -42,3 +43,11 @@ FireOpalOasisLucero_FieldMedic_Ask:
 
 FireOpalOasisLucero_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalOasisLucero_Ferry0_GymHold:
+	msgbox FireOpalOasisLucero_Ferry0_GymHoldText, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalOasisLucero_Ferry0_GymHoldText:
+	.string "Earn the Dune Badge before\nsailing to Espiga.$"

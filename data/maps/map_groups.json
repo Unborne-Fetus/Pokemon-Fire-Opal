@@ -1224,6 +1224,14 @@
     "FireOpalCiudadObsidia_Mart",
     "FireOpalIslaCobriza_PokemonCenter_1F",
     "FireOpalIslaCobriza_PokemonCenter_2F",
-    "FireOpalIslaCobriza_Mart"
+    "FireOpalIslaCobriza_Mart",
+    "FireOpalOasisLucero_Gym",
+    "FireOpalCiudadEspiga_Gym",
+    "FireOpalSierraNival_Gym",
+    "FireOpalCiudadNeblina_Gym",
+    "FireOpalCiudadCantera_Gym",
+    "FireOpalBahiaDorada_Gym",
+    "FireOpalPuertoVigia_Gym",
+    "FireOpalCiudadObsidia_Gym"
   ]
 }

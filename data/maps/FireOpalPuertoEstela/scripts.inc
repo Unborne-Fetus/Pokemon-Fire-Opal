@@ -4,6 +4,7 @@ FireOpalPuertoEstela_MapScripts::
 FireOpalPuertoEstela_Ferry0::
 	lock
 	faceplayer
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 6, FireOpalPuertoEstela_Ferry0_GymHold
 	goto_if_lt VAR_FIRE_OPAL_STORY, 1, FireOpalPuertoEstela_Ferry0_StoryHold
 	msgbox FireOpalPuertoEstela_Ferry0_Text, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FireOpalPuertoEstela_Ferry0_Cancel
@@ -70,3 +71,11 @@ FireOpalPuertoEstela_Ferry0_StoryHold:
 
 FireOpalPuertoEstela_Ferry0_StoryHoldText:
 	.string "Before you leave, speak with\nJessie about the suspicious\lshipment.$"
+
+FireOpalPuertoEstela_Ferry0_GymHold:
+	msgbox FireOpalPuertoEstela_Ferry0_GymHoldText, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalPuertoEstela_Ferry0_GymHoldText:
+	.string "Earn the first six regional\nbadges before sailing east.$"
