@@ -97,6 +97,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "FireOpalRoute203_Landmark"
+    },
+    {
+      "type": "hidden_item",
+      "x": 9,
+      "y": 42,
+      "elevation": 3,
+      "item": "ITEM_ICE_HEAL",
+      "flag": "FLAG_HIDDEN_ITEM_FIRE_OPAL_ROUTE203"
     }
   ]
 }

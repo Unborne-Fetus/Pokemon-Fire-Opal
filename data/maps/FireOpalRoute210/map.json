@@ -92,6 +92,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "FireOpalRoute210_Landmark"
+    },
+    {
+      "type": "hidden_item",
+      "x": 15,
+      "y": 3,
+      "elevation": 3,
+      "item": "ITEM_NEVER_MELT_ICE",
+      "flag": "FLAG_HIDDEN_ITEM_FIRE_OPAL_ROUTE210"
     }
   ]
 }

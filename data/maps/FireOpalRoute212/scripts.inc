@@ -48,4 +48,4 @@ FireOpalRoute212_Landmark::
 	end
 
 FireOpalRoute212_Landmark_Text:
-	.string "Cinder Lookout\nThe foothill trail ends here.\lObsidia lies to the south.$"
+	.string "Cinder Lookout\nA glowing basin lies below.\lObsidia lies to the south.$"

@@ -97,6 +97,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "FireOpalRoute205_Landmark"
+    },
+    {
+      "type": "hidden_item",
+      "x": 48,
+      "y": 6,
+      "elevation": 3,
+      "item": "ITEM_HARD_STONE",
+      "flag": "FLAG_HIDDEN_ITEM_FIRE_OPAL_ROUTE205"
     }
   ]
 }
