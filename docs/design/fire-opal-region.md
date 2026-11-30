@@ -142,3 +142,7 @@ Each of Routes 201-212 has a one-time item pickup away from the main travel corr
 ## Gym navigation pass
 
 Seven independent corridor layouts replace the shared Rustboro layout; Cantera retains its rocky maze. Native tiles, entrances, leader positions and map IDs are preserved. All seven paths and open corridor tiles passed static reachability checks. Runtime rendering and collision testing remain outstanding.
+
+## Regional field survey
+
+The Candela researcher checks victories against the four side-route trainers (209-212), gives directions to the next undefeated trainer, and awards three Rare Candies once all four are defeated. A full bag leaves the reward available for retry. The quest is optional and does not gate the main campaign.

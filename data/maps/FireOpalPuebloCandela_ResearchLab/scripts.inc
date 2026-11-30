@@ -39,8 +39,62 @@ FireOpalPuebloCandela_ResearchLab_Professor_ChampionText:
 	.string "Professor: Champion! The\nnotes you gathered on your\ljourney will help our field\lstation protect these\lhabitats.$"
 
 FireOpalPuebloCandela_ResearchLab_Researcher::
-	msgbox FireOpalPuebloCandela_ResearchLab_ResearcherText, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_set FLAG_FIRE_OPAL_FIELD_SURVEY_REWARD, FireOpalPuebloCandela_ResearchLab_Researcher_Done
+	goto_if_not_defeated TRAINER_FIRE_OPAL_ROUTE209, FireOpalPuebloCandela_ResearchLab_Researcher_Route209
+	goto_if_not_defeated TRAINER_FIRE_OPAL_ROUTE210, FireOpalPuebloCandela_ResearchLab_Researcher_Route210
+	goto_if_not_defeated TRAINER_FIRE_OPAL_ROUTE211, FireOpalPuebloCandela_ResearchLab_Researcher_Route211
+	goto_if_not_defeated TRAINER_FIRE_OPAL_ROUTE212, FireOpalPuebloCandela_ResearchLab_Researcher_Route212
+	msgbox FireOpalPuebloCandela_ResearchLab_Researcher_RewardText, MSGBOX_DEFAULT
+	giveitem ITEM_RARE_CANDY, 3
+	goto_if_eq VAR_RESULT, FALSE, FireOpalPuebloCandela_ResearchLab_Researcher_Full
+	setflag FLAG_FIRE_OPAL_FIELD_SURVEY_REWARD
+	goto FireOpalPuebloCandela_ResearchLab_Researcher_Done
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Route209:
+	msgbox FireOpalPuebloCandela_ResearchLab_Researcher_Route209Text, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_ResearchLab_Researcher_End
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Route210:
+	msgbox FireOpalPuebloCandela_ResearchLab_Researcher_Route210Text, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_ResearchLab_Researcher_End
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Route211:
+	msgbox FireOpalPuebloCandela_ResearchLab_Researcher_Route211Text, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_ResearchLab_Researcher_End
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Route212:
+	msgbox FireOpalPuebloCandela_ResearchLab_Researcher_Route212Text, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_ResearchLab_Researcher_End
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Full:
+	msgbox FireOpalPuebloCandela_ResearchLab_Researcher_FullText, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_ResearchLab_Researcher_End
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Done:
+	msgbox FireOpalPuebloCandela_ResearchLab_Researcher_DoneText, MSGBOX_DEFAULT
+FireOpalPuebloCandela_ResearchLab_Researcher_End:
+	release
 	end
 
-FireOpalPuebloCandela_ResearchLab_ResearcherText:
-	.string "The desert, mountains and\ncoastal forests all have\ldistinct Pokemon\lpopulations. Take notes on\lthe optional routes, too.$"
+FireOpalPuebloCandela_ResearchLab_Researcher_Route209Text:
+	.string "Our field survey needs data\nfrom four side trails.\lFirst, test your team with\lNico on Route 209, west of\lCandela.$"
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Route210Text:
+	.string "Next, meet Hiker Pablo on\nRoute 210, north of Nival.$"
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Route211Text:
+	.string "Next, battle Sofia on Route\n211, east of Puerto Estela.$"
+
+FireOpalPuebloCandela_ResearchLab_Researcher_Route212Text:
+	.string "Last, battle Cesar on Route\n212, north of Obsidia.$"
+
+FireOpalPuebloCandela_ResearchLab_Researcher_RewardText:
+	.string "All four field tests are\ncomplete! Your work helps\lus understand the region.\lPlease take this reward.$"
+
+FireOpalPuebloCandela_ResearchLab_Researcher_FullText:
+	.string "Make some space in your bag.\nYour reward will be here.$"
+
+FireOpalPuebloCandela_ResearchLab_Researcher_DoneText:
+	.string "Thank you for completing the\nfield survey. Keep exploring!$"

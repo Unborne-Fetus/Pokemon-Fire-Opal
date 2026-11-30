@@ -1313,7 +1313,7 @@
 #define FLAG_FIRE_OPAL_ROUTE210_ITEM 0x4EB
 #define FLAG_FIRE_OPAL_ROUTE211_ITEM 0x4EC
 #define FLAG_FIRE_OPAL_ROUTE212_ITEM 0x4ED
-#define FLAG_UNUSED_0x4EE                                           0x4EE // Unused Flag
+#define FLAG_FIRE_OPAL_FIELD_SURVEY_REWARD 0x4EE
 #define FLAG_UNUSED_0x4EF                                           0x4EF // Unused Flag
 
 #define FLAG_DEFEATED_RUSTBORO_GYM                                  0x4F0
