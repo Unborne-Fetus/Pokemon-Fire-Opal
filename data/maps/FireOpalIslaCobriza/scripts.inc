@@ -23,6 +23,7 @@ FireOpalIslaCobriza_Ferry1::
 	lock
 	faceplayer
 	goto_if_lt VAR_FIRE_OPAL_STORY, 2, FireOpalIslaCobriza_Ferry1_StoryHold
+	goto_if_not_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalIslaCobriza_Ferry1_StoryHold
 	msgbox FireOpalIslaCobriza_Ferry1_Text, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FireOpalIslaCobriza_Ferry1_Cancel
 	closemessage
@@ -65,6 +66,7 @@ FireOpalIslaCobriza_FieldMedic_Done:
 FireOpalIslaCobriza_StoryJessie::
 	lock
 	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalIslaCobriza_StoryJessie_Victory
 	goto_if_ge VAR_FIRE_OPAL_STORY, 2, FireOpalIslaCobriza_StoryJessie_Repeat
 	goto_if_lt VAR_FIRE_OPAL_STORY, 1, FireOpalIslaCobriza_StoryJessie_Wait
 	msgbox FireOpalIslaCobriza_StoryJessie_Briefing, MSGBOX_DEFAULT
@@ -84,10 +86,10 @@ FireOpalIslaCobriza_StoryJessie_WaitText:
 	.string "We need to investigate the\nshipment at Puerto Estela\lfirst.$"
 
 FireOpalIslaCobriza_StoryJessie_Briefing:
-	.string "Jessie: The manifest was\nright. Cipher has a facility\lhere. Greevil is still at\llarge. I will follow the\llead. Travel to Laurel and\llearn about its guardian.$"
+	.string "Jessie: The records led us\nhere. Greevil is nearby.\lI lost Averra to this same\lobsession. We must stop it\lfrom happening again.$"
 
 FireOpalIslaCobriza_StoryJessie_After:
-	.string "Jessie: Greevil is still out\nthere. I will keep\linvestigating. The ferry to\lLaurel is ready.$"
+	.string "Jessie: If Greevil is beaten,\nwe can finally put this\lchapter behind us.$"
 
 FireOpalIslaCobriza_Ferry1_StoryHold:
 	msgbox FireOpalIslaCobriza_Ferry1_StoryHoldText, MSGBOX_DEFAULT
@@ -95,4 +97,44 @@ FireOpalIslaCobriza_Ferry1_StoryHold:
 	end
 
 FireOpalIslaCobriza_Ferry1_StoryHoldText:
-	.string "Speak with Jessie at the\nharbor before sailing to\lIsla Laurel.$"
+	.string "Speak with Jessie and defeat\nGreevil before sailing to\lIsla Laurel.$"
+
+FireOpalIslaCobriza_Greevil::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalIslaCobriza_Greevil_Done
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 8, FireOpalIslaCobriza_Greevil_Wait
+	goto_if_lt VAR_FIRE_OPAL_STORY, 2, FireOpalIslaCobriza_Greevil_Wait
+	goto_if_not_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalIslaCobriza_Greevil_Wait
+	trainerbattle_single TRAINER_FIRE_OPAL_GREEVIL, FireOpalIslaCobriza_Greevil_Intro, FireOpalIslaCobriza_Greevil_Defeat
+	goto FireOpalIslaCobriza_Greevil_Done
+
+FireOpalIslaCobriza_Greevil_Done:
+	msgbox FireOpalIslaCobriza_Greevil_After, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalIslaCobriza_Greevil_Wait:
+	msgbox FireOpalIslaCobriza_Greevil_WaitText, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalIslaCobriza_Greevil_Intro:
+	.string "Greevil: You have followed\nCipher all the way here. I\lwill show you the strength I\lsought in Averra.$"
+
+FireOpalIslaCobriza_Greevil_Defeat:
+	.string "So this is the strength of a\ntrue bond.$"
+
+FireOpalIslaCobriza_Greevil_After:
+	.string "Greevil: Cipher has lost its\nhold here. I will answer for\lwhat I have done.$"
+
+FireOpalIslaCobriza_Greevil_WaitText:
+	.string "Speak with Jessie and finish\nthe required regional Gyms\lfirst.$"
+
+FireOpalIslaCobriza_StoryJessie_Victory:
+	msgbox FireOpalIslaCobriza_StoryJessie_VictoryText, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalIslaCobriza_StoryJessie_VictoryText:
+	.string "Jessie: Averra cannot be\nrestored, but we can protect\lthe people here. Thank you.\lThe guardian on Laurel\lawaits you.$"

@@ -6,6 +6,7 @@ FireOpalPuertoEstela_Ferry0::
 	faceplayer
 	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 6, FireOpalPuertoEstela_Ferry0_GymHold
 	goto_if_lt VAR_FIRE_OPAL_STORY, 1, FireOpalPuertoEstela_Ferry0_StoryHold
+	goto_if_not_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPuertoEstela_Ferry0_StoryHold
 	msgbox FireOpalPuertoEstela_Ferry0_Text, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FireOpalPuertoEstela_Ferry0_Cancel
 	closemessage
@@ -48,6 +49,7 @@ FireOpalPuertoEstela_FieldMedic_Done:
 FireOpalPuertoEstela_StoryJessie::
 	lock
 	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPuertoEstela_StoryJessie_Victory
 	goto_if_ge VAR_FIRE_OPAL_STORY, 1, FireOpalPuertoEstela_StoryJessie_Repeat
 	msgbox FireOpalPuertoEstela_StoryJessie_Briefing, MSGBOX_DEFAULT
 	setvar VAR_FIRE_OPAL_STORY, 1
@@ -59,10 +61,10 @@ FireOpalPuertoEstela_StoryJessie_Repeat:
 	end
 
 FireOpalPuertoEstela_StoryJessie_Briefing:
-	.string "Jessie: Cipher is moving\nshadow research through this\lport. I found a manifest\lheaded to Cobriza. Meet me\lthere. We need proof before\lconfronting Greevil.$"
+	.string "Jessie: Cipher is here.\nA courier has the shipment\lrecords. Stop the courier,\lthen we can follow the\ltrail to Cobriza.$"
 
 FireOpalPuertoEstela_StoryJessie_After:
-	.string "Jessie: The manifest points\nto Cobriza. The ship to\lVigia can take you closer.$"
+	.string "Jessie: Recover the records\nfrom the Cipher courier.\lThen take the ship to Vigia.$"
 
 FireOpalPuertoEstela_Ferry0_StoryHold:
 	msgbox FireOpalPuertoEstela_Ferry0_StoryHoldText, MSGBOX_DEFAULT
@@ -70,7 +72,7 @@ FireOpalPuertoEstela_Ferry0_StoryHold:
 	end
 
 FireOpalPuertoEstela_Ferry0_StoryHoldText:
-	.string "Before you leave, speak with\nJessie about the suspicious\lshipment.$"
+	.string "Speak with Jessie and defeat\nthe Cipher courier before\lsailing.$"
 
 FireOpalPuertoEstela_Ferry0_GymHold:
 	msgbox FireOpalPuertoEstela_Ferry0_GymHoldText, MSGBOX_DEFAULT
@@ -79,3 +81,42 @@ FireOpalPuertoEstela_Ferry0_GymHold:
 
 FireOpalPuertoEstela_Ferry0_GymHoldText:
 	.string "Earn the first six regional\nbadges before sailing east.$"
+
+FireOpalPuertoEstela_CipherContact::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPuertoEstela_CipherContact_Done
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 6, FireOpalPuertoEstela_CipherContact_Wait
+	goto_if_lt VAR_FIRE_OPAL_STORY, 1, FireOpalPuertoEstela_CipherContact_Wait
+	trainerbattle_single TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPuertoEstela_CipherContact_Intro, FireOpalPuertoEstela_CipherContact_Defeat
+	goto FireOpalPuertoEstela_CipherContact_Done
+
+FireOpalPuertoEstela_CipherContact_Done:
+	msgbox FireOpalPuertoEstela_CipherContact_After, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalPuertoEstela_CipherContact_Wait:
+	msgbox FireOpalPuertoEstela_CipherContact_WaitText, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalPuertoEstela_CipherContact_Intro:
+	.string "Cipher: That manifest\nbelongs to us. You will not\linterfere with our shipment!$"
+
+FireOpalPuertoEstela_CipherContact_Defeat:
+	.string "Our plans were not meant to\nbe exposed.$"
+
+FireOpalPuertoEstela_CipherContact_After:
+	.string "Cipher: The records are\nyours. Our operation has\lalready moved to Cobriza.$"
+
+FireOpalPuertoEstela_CipherContact_WaitText:
+	.string "Speak with Jessie and finish\nthe required regional Gyms\lfirst.$"
+
+FireOpalPuertoEstela_StoryJessie_Victory:
+	msgbox FireOpalPuertoEstela_StoryJessie_VictoryText, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalPuertoEstela_StoryJessie_VictoryText:
+	.string "Jessie: We have the records.\nI will meet you on Cobriza.\lFinish the remaining Gyms\land take the ferry.$"

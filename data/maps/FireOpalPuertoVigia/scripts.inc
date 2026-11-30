@@ -23,6 +23,7 @@ FireOpalPuertoVigia_Ferry1::
 	lock
 	faceplayer
 	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 8, FireOpalPuertoVigia_Ferry1_GymHold
+	goto_if_not_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPuertoVigia_Ferry1_CipherHold
 	msgbox FireOpalPuertoVigia_Ferry1_Text, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FireOpalPuertoVigia_Ferry1_Cancel
 	closemessage
@@ -69,3 +70,11 @@ FireOpalPuertoVigia_Ferry1_GymHold:
 
 FireOpalPuertoVigia_Ferry1_GymHoldText:
 	.string "Earn all eight regional\nbadges before sailing to\lCobriza.$"
+
+FireOpalPuertoVigia_Ferry1_CipherHold:
+	msgbox FireOpalPuertoVigia_Ferry1_CipherHoldText, MSGBOX_DEFAULT
+	release
+	end
+
+FireOpalPuertoVigia_Ferry1_CipherHoldText:
+	.string "Return to Estela and recover\nthe Cipher shipment records\lfirst.$"

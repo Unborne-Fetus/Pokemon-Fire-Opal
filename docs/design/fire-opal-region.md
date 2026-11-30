@@ -114,3 +114,7 @@ Twelve unique native trainer battles are placed along the regional routes with p
 ## Eight-gym first pass
 
 Eight challenge halls use a native stock interior as a temporary layout, with unique named leaders, themed teams, and independent sequential progression in VAR_FIRE_OPAL_GYM_COUNT. Forward ferries require the appropriate regional badge count; returns stay open. The badge dialogue and fanfare are implemented, but the Hoenn trainer card badge display and obedience rules are not yet wired to regional progression. Custom puzzles, art, difficulty-specific teams and runtime verification remain future passes.
+
+## Cipher confrontation pass
+
+Puerto Estela has a courier battle after the six-gym briefing. Isla Cobriza has a single-battle confrontation with Greevil after all eight gyms and the Estela victory. The existing briefing variable retains its original meaning; ferry progression independently checks native defeated-trainer flags, including on older saves. Jessie has distinct post-victory dialogue. Stock art and ordinary battle mechanics are placeholders; this pass does not implement shadow Pokemon mechanics or a full Cipher facility interior. Reverse ferries remain unrestricted.
