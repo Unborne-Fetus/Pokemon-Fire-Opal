@@ -29,4 +29,4 @@ FireOpalPuertoEstela_Mart_Visitor::
 	end
 
 FireOpalPuertoEstela_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "Cargo ships bring supplies\nfrom the east. Check with\lthe ferry crew before\lleaving the harbor.$"

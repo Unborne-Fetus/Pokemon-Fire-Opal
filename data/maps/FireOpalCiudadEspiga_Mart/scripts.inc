@@ -26,4 +26,4 @@ FireOpalCiudadEspiga_Mart_Visitor::
 	end
 
 FireOpalCiudadEspiga_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "The mountain road is east.\nTake some supplies before\lyou leave the farming\lcountry.$"

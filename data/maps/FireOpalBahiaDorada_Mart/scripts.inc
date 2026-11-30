@@ -22,6 +22,7 @@ FireOpalBahiaDorada_Mart_Stock:
 	.2byte ITEM_REVIVE
 	.2byte ITEM_SUPER_REPEL
 	.2byte ITEM_ESCAPE_ROPE
+	.2byte ITEM_NET_BALL
 	pokemartlistend
 
 FireOpalBahiaDorada_Mart_Visitor::
@@ -29,4 +30,4 @@ FireOpalBahiaDorada_Mart_Visitor::
 	end
 
 FireOpalBahiaDorada_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "Going along the coast?\nNet Balls work well on\lWater and Bug Pokemon.$"

@@ -29,4 +29,4 @@ FireOpalCiudadNeblina_Mart_Visitor::
 	end
 
 FireOpalCiudadNeblina_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "The southern route winds\nthrough the hills. Repels\lare handy if you want to\lreach Cantera quickly.$"

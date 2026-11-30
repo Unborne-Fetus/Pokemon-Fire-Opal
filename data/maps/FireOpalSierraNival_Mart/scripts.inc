@@ -22,6 +22,7 @@ FireOpalSierraNival_Mart_Stock:
 	.2byte ITEM_AWAKENING
 	.2byte ITEM_REPEL
 	.2byte ITEM_ESCAPE_ROPE
+	.2byte ITEM_ICE_HEAL
 	pokemartlistend
 
 FireOpalSierraNival_Mart_Visitor::
@@ -29,4 +30,4 @@ FireOpalSierraNival_Mart_Visitor::
 	end
 
 FireOpalSierraNival_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "Ice Heals are useful here.\nThe higher trails can be\lcold even when the sun\lis shining.$"

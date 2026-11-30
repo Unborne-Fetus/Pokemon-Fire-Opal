@@ -22,6 +22,7 @@ FireOpalCiudadCantera_Mart_Stock:
 	.2byte ITEM_AWAKENING
 	.2byte ITEM_REPEL
 	.2byte ITEM_ESCAPE_ROPE
+	.2byte ITEM_BURN_HEAL
 	pokemartlistend
 
 FireOpalCiudadCantera_Mart_Visitor::
@@ -29,4 +30,4 @@ FireOpalCiudadCantera_Mart_Visitor::
 	end
 
 FireOpalCiudadCantera_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "Stock up for Route 205.\nThe rocky hills give way\lto the coast near Dorada.$"

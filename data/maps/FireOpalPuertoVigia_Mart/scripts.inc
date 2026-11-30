@@ -29,4 +29,4 @@ FireOpalPuertoVigia_Mart_Visitor::
 	end
 
 FireOpalPuertoVigia_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "The road west leads inland\ntoward Obsidia. Take enough\lmedicine for the journey.$"

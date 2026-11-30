@@ -29,4 +29,4 @@ FireOpalIslaCobriza_Mart_Visitor::
 	end
 
 FireOpalIslaCobriza_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "Prepare before visiting\nthe sanctuary on Laurel.\lBring spare Ultra Balls and\lenough healing supplies.$"

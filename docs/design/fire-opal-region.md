@@ -170,3 +170,7 @@ Dedicated schematic navigation and Pokedex habitat graphics use the 26 existing 
 ## Returning-player dialogue
 
 Candela, Nival, Ventoso, Estela and Cobriza now acknowledge completed story milestones and direct the player toward the next objective. No battle, badge, ferry or story requirements change. Jessie still uses provisional NPC placements; the dialogue explains revisiting earlier leads.
+
+## Local shop character
+
+All ten regional Mart visitors now offer area-specific advice. Nival carries Ice Heals, Cantera carries Burn Heals, and Dorada carries Net Balls. Existing inventory, prices and unlock requirements are unchanged; the additions are standard consumables.

@@ -29,4 +29,4 @@ FireOpalCiudadObsidia_Mart_Visitor::
 	end
 
 FireOpalCiudadObsidia_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "This is a good place to\nprepare for the islands.\lBuy healing supplies before\lreturning to Vigia.$"

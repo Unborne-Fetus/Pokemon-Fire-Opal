@@ -26,4 +26,4 @@ FireOpalOasisLucero_Mart_Visitor::
 	end
 
 FireOpalOasisLucero_Mart_Visitor_Text:
-	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"
+	.string "Pack Potions for the dry\ntrails. The ferry leaves\lfor Ciudad Espiga after\lyour first Gym victory.$"
