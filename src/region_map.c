@@ -325,8 +325,23 @@ static const u16 ALIGNED(4) sRegionMapSevii67_Pal[] = INCGFX_U16("graphics/poken
 static const u32 sRegionMapSevii67_Gfx[] = INCGFX_U32("graphics/pokenav/region_map/map_sevii_67.png", ".8bpp.smol");
 static const u32 sRegionMapSevii67_Tilemap[] = INCGFX_U32("graphics/pokenav/region_map/map_sevii_67.bin", ".smolTM");
 
+static const u16 ALIGNED(4) sRegionMapFireOpal_Pal[] = INCGFX_U16("graphics/pokenav/region_map/map_fire_opal.pal", ".gbapal");
+static const u32 sRegionMapFireOpal_Gfx[] = INCGFX_U32("graphics/pokenav/region_map/map_fire_opal.png", ".8bpp.smol");
+static const u32 sRegionMapFireOpal_Tilemap[] = INCGFX_U32("graphics/pokenav/region_map/map_fire_opal.bin", ".smolTM");
+static const u32 sDexMapFireOpal_Tilemap[] = INCGFX_U32("graphics/pokedex/region_map_fire_opal.bin", ".smolTM");
+
 const struct RegionMapInfo gRegionMapInfos[] =
 {
+    [REGION_MAP_FIRE_OPAL] =
+    {
+        .dexMapPalette = sRegionMapFireOpal_Pal,
+        .dexMapGfx = sRegionMapFireOpal_Gfx,
+        .dexMapTilemap = sDexMapFireOpal_Tilemap,
+        .dexMapPaletteSize = sizeof(sRegionMapFireOpal_Pal),
+        .regionMapPalette = sRegionMapFireOpal_Pal,
+        .regionMapGfx = sRegionMapFireOpal_Gfx,
+        .regionMapTilemap = sRegionMapFireOpal_Tilemap,
+    },
     [REGION_MAP_HOENN]    =
     {
         .dexMapPalette = sPokedexAreaMap_Pal,
@@ -1164,6 +1179,8 @@ enum RegionMapType GetRegionMapType(u32 mapSecId)
 {
     switch (GetRegionForSectionId(mapSecId))
     {
+    case REGION_FIRE_OPAL:
+        return REGION_MAP_FIRE_OPAL;
     case REGION_KANTO:
         switch (GetKantoSubregion(mapSecId))
         {
@@ -1194,6 +1211,11 @@ static mapsec_u16_t GetMapSecIdAt(u16 x, u16 y)
 
     switch (GetCurrentRegion())
     {
+    case REGION_FIRE_OPAL:
+        for (u32 i = MAPSEC_FIRE_OPAL_PUEBLO_CANDELA; i <= MAPSEC_FIRE_OPAL_ROUTE212; i++)
+            if (gRegionMapEntries[i].x == x && gRegionMapEntries[i].y == y)
+                return i;
+        return MAPSEC_NONE;
     case REGION_KANTO:
         switch (GetKantoSubregion(gMapHeader.regionMapSectionId))
         {
@@ -1424,6 +1446,21 @@ static u8 GetMapsecType(mapsec_u16_t mapSecId)
 {
     switch (mapSecId)
     {
+    case MAPSEC_FIRE_OPAL_PUEBLO_CANDELA:
+    case MAPSEC_FIRE_OPAL_OASIS_LUCERO:
+    case MAPSEC_FIRE_OPAL_CIUDAD_ESPIGA:
+    case MAPSEC_FIRE_OPAL_SIERRA_NIVAL:
+    case MAPSEC_FIRE_OPAL_CIUDAD_NEBLINA:
+    case MAPSEC_FIRE_OPAL_CIUDAD_CANTERA:
+    case MAPSEC_FIRE_OPAL_BAHIA_DORADA:
+    case MAPSEC_FIRE_OPAL_PASO_VENTOSO:
+    case MAPSEC_FIRE_OPAL_PUERTO_ESTELA:
+    case MAPSEC_FIRE_OPAL_ISLA_CORONA:
+    case MAPSEC_FIRE_OPAL_PUERTO_VIGIA:
+    case MAPSEC_FIRE_OPAL_CIUDAD_OBSIDIA:
+    case MAPSEC_FIRE_OPAL_ISLA_COBRIZA:
+    case MAPSEC_FIRE_OPAL_ISLA_LAUREL:
+        return MAPSECTYPE_CITY_CANTFLY;
     case MAPSEC_NONE:
         return MAPSECTYPE_NONE;
     case MAPSEC_LITTLEROOT_TOWN:
@@ -2383,9 +2420,10 @@ static void TryCreateRedOutlineFlyDestIcons(void)
 
     for (i = 0; sRedOutlineFlyDestinations[i][1] != MAPSEC_NONE; i++)
     {
-        if (FlagGet(sRedOutlineFlyDestinations[i][0]))
+        mapSecId = sRedOutlineFlyDestinations[i][1];
+        if (GetRegionMapType(mapSecId) == GetRegionMapType(gMapHeader.regionMapSectionId)
+            && FlagGet(sRedOutlineFlyDestinations[i][0]))
         {
-            mapSecId = sRedOutlineFlyDestinations[i][1];
             GetMapSecDimensions(mapSecId, &x, &y, &width, &height);
             x = (x + MAPCURSOR_X_MIN) * 8;
             y = (y + MAPCURSOR_Y_MIN) * 8;

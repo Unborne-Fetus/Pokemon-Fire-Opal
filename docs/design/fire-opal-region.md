@@ -162,3 +162,7 @@ A one-time arrival event in Candela introduces the research station, Jessie and 
 ## Regional wayfinding signs
 
 All 26 outdoor maps now have a readable sign with the local place name and map-connection directions. Ferry notices are included where appropriate; they describe destinations rather than bypassing travel requirements. The native General tileset sign metatile was used, and all placements preserve the existing connected walking area. Runtime sign interaction remains to be tested.
+
+## Fire Opal regional map
+
+Dedicated schematic navigation and Pokedex habitat graphics use the 26 existing section coordinates and distinguish land paths from ferry links. The map displays regional town names without permitting Fly shortcuts; destination unlock rules remain a separate task. Native and runtime rendering tests are tracked separately.
