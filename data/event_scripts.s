@@ -1829,3 +1829,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/FireOpalPuertoVigia_Residence/scripts.inc"
 	.include "data/maps/FireOpalCiudadObsidia_Residence/scripts.inc"
 	.include "data/maps/FireOpalIslaCobriza_Residence/scripts.inc"
+	.include "data/maps/FireOpalPuertoEstela_CipherWarehouse/scripts.inc"
+	.include "data/maps/FireOpalIslaCobriza_CipherHeadquarters/scripts.inc"

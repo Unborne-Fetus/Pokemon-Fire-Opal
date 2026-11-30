@@ -43,7 +43,7 @@ FireOpalPuertoEstela_LocalGuide_End:
 	end
 
 FireOpalPuertoEstela_LocalGuide_Text:
-	.string "A ship carrying shadow\nresearch supplies has docked\lhere. Speak with Jessie\lbefore you sail east.$"
+	.string "The warehouse holds the\nmissing cargo records.\lSpeak with Jessie first.$"
 
 FireOpalPuertoEstela_FieldMedic::
 	lock

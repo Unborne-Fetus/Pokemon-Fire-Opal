@@ -9686,6 +9686,28 @@
       "border_filepath": "data/layouts/FireOpalCiudadObsidia_Gym/border.bin",
       "blockdata_filepath": "data/layouts/FireOpalCiudadObsidia_Gym/map.bin",
       "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA_CIPHER_WAREHOUSE",
+      "name": "FireOpalPuertoEstela_CipherWarehouse",
+      "width": 20,
+      "height": 9,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_OceanicMuseum",
+      "border_filepath": "data/layouts/SlateportCity_OceanicMuseum_1F/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalPuertoEstela_CipherWarehouse/map.bin",
+      "layout_version": "emerald"
+    },
+    {
+      "id": "LAYOUT_FIRE_OPAL_ISLA_COBRIZA_CIPHER_HEADQUARTERS",
+      "name": "FireOpalIslaCobriza_CipherHeadquarters",
+      "width": 16,
+      "height": 10,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Facility",
+      "border_filepath": "data/layouts/MossdeepCity_SpaceCenter_1F/border.bin",
+      "blockdata_filepath": "data/layouts/FireOpalIslaCobriza_CipherHeadquarters/map.bin",
+      "layout_version": "emerald"
     }
   ]
 }

@@ -1,0 +1,19 @@
+FireOpalIslaCobriza_CipherHeadquarters_MapScripts::
+	.byte 0
+
+FireOpalIslaCobriza_CipherHeadquarters_Researcher::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalIslaCobriza_CipherHeadquarters_Researcher_Safe
+	msgbox FireOpalIslaCobriza_CipherHeadquarters_Researcher_Text, MSGBOX_DEFAULT
+	goto FireOpalIslaCobriza_CipherHeadquarters_Researcher_End
+FireOpalIslaCobriza_CipherHeadquarters_Researcher_Safe:
+	msgbox FireOpalIslaCobriza_CipherHeadquarters_Researcher_SafeText, MSGBOX_DEFAULT
+FireOpalIslaCobriza_CipherHeadquarters_Researcher_End:
+	release
+	end
+
+FireOpalIslaCobriza_CipherHeadquarters_Researcher_Text:
+	.string "The equipment was brought\nhere from the mainland.\lGreevil directs the project.$"
+FireOpalIslaCobriza_CipherHeadquarters_Researcher_SafeText:
+	.string "The investigation is over.\nWe can turn these records\lover to the authorities.$"

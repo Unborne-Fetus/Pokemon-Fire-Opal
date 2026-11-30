@@ -180,3 +180,7 @@ Estela and Cobriza residential dialogue also changes after the courier and Greev
 ## Optional gym practice battles
 
 Each regional gym has one optional practice trainer with a type-matched two-Pokemon team. Players may decline the battle or go straight to the leader; later practice trainers require the previous regional badge. Placement preserves the original walking area, and existing trainer IDs remain unchanged.
+
+## Cipher facilities
+
+The Estela courier and Cobriza Greevil encounters move into dedicated accessible facilities. Existing battle IDs, briefing requirements and ferry gates remain intact; both interiors have reciprocal exits and an optional records researcher. Native facility graphics are reused with independent layouts and unused stairs sealed.

@@ -55,7 +55,7 @@ FireOpalIslaCobriza_LocalGuide_End:
 	end
 
 FireOpalIslaCobriza_LocalGuide_Text:
-	.string "The old harbor is quiet, but\nCipher has been moving\lequipment through the\lisland.$"
+	.string "Cipher headquarters is here.\nSpeak with Jessie before\lconfronting Greevil.$"
 
 FireOpalIslaCobriza_FieldMedic::
 	lock

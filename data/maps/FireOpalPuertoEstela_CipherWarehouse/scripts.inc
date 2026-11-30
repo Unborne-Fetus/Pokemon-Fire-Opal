@@ -1,0 +1,19 @@
+FireOpalPuertoEstela_CipherWarehouse_MapScripts::
+	.byte 0
+
+FireOpalPuertoEstela_CipherWarehouse_Researcher::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPuertoEstela_CipherWarehouse_Researcher_Safe
+	msgbox FireOpalPuertoEstela_CipherWarehouse_Researcher_Text, MSGBOX_DEFAULT
+	goto FireOpalPuertoEstela_CipherWarehouse_Researcher_End
+FireOpalPuertoEstela_CipherWarehouse_Researcher_Safe:
+	msgbox FireOpalPuertoEstela_CipherWarehouse_Researcher_SafeText, MSGBOX_DEFAULT
+FireOpalPuertoEstela_CipherWarehouse_Researcher_End:
+	release
+	end
+
+FireOpalPuertoEstela_CipherWarehouse_Researcher_Text:
+	.string "These records track cargo\nmoving between the islands.$"
+FireOpalPuertoEstela_CipherWarehouse_Researcher_SafeText:
+	.string "The investigation is over.\nWe can turn these records\lover to the authorities.$"

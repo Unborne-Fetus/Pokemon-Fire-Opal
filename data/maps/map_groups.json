@@ -1251,6 +1251,8 @@
     "FireOpalPuertoEstela_Residence",
     "FireOpalPuertoVigia_Residence",
     "FireOpalCiudadObsidia_Residence",
-    "FireOpalIslaCobriza_Residence"
+    "FireOpalIslaCobriza_Residence",
+    "FireOpalPuertoEstela_CipherWarehouse",
+    "FireOpalIslaCobriza_CipherHeadquarters"
   ]
 }
