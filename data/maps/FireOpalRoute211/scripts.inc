@@ -41,7 +41,7 @@ FireOpalRoute211_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute211_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "The old trees north of the\nwoodland sign hide surprises\lamong their roots.$"
 
 FireOpalRoute211_Landmark::
 	msgbox FireOpalRoute211_Landmark_Text, MSGBOX_SIGN

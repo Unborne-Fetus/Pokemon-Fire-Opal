@@ -41,7 +41,7 @@ FireOpalRoute206_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute206_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "The tide leaves little gifts\nalong the shore southwest of\lthe Golden Dunes sign.$"
 
 FireOpalRoute206_Landmark::
 	msgbox FireOpalRoute206_Landmark_Text, MSGBOX_SIGN

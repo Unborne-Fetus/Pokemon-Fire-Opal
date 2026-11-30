@@ -41,7 +41,7 @@ FireOpalRoute210_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute210_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "Cold winds scour the rocks\nnorth of the lookout. Look\lwhere the snow meets stone.$"
 
 FireOpalRoute210_Landmark::
 	msgbox FireOpalRoute210_Landmark_Text, MSGBOX_SIGN

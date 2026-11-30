@@ -41,7 +41,7 @@ FireOpalRoute212_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute212_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "Check the rocks northwest of\nCinder Lookout. Heat can\lleave unusual stones.$"
 
 FireOpalRoute212_Landmark::
 	msgbox FireOpalRoute212_Landmark_Text, MSGBOX_SIGN

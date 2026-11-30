@@ -41,7 +41,7 @@ FireOpalRoute205_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute205_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "Loose stones collect east of\nCantera Ridge, near the cliff.\lSome are worth keeping.$"
 
 FireOpalRoute205_Landmark::
 	msgbox FireOpalRoute205_Landmark_Text, MSGBOX_SIGN

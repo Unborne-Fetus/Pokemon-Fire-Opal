@@ -41,7 +41,7 @@ FireOpalRoute209_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute209_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "The beach west of the cove\nsign is a good place to look\lfor washed-up treasures.$"
 
 FireOpalRoute209_Landmark::
 	msgbox FireOpalRoute209_Landmark_Text, MSGBOX_SIGN

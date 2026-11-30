@@ -41,7 +41,7 @@ FireOpalRoute207_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute207_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "Check the roots northwest of\nWindwood Grove. Mushrooms\lsometimes grow there.$"
 
 FireOpalRoute207_Landmark::
 	msgbox FireOpalRoute207_Landmark_Text, MSGBOX_SIGN

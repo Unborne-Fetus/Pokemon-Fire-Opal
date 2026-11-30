@@ -41,11 +41,11 @@ FireOpalRoute208_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute208_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "Look southwest of the pass\nsign, beside the dark rock.\lRed fragments turn up there.$"
 
 FireOpalRoute208_Landmark::
 	msgbox FireOpalRoute208_Landmark_Text, MSGBOX_SIGN
 	end
 
 FireOpalRoute208_Landmark_Text:
-	.string "Obsidian Pass\nDark stones along the trail\lhint at the volcanic past.$"
+	.string "Obsidian Pass\nGlossy obsidian veins here\lhint at the volcanic past.$"

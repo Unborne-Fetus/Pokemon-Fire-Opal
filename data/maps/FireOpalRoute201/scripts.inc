@@ -41,7 +41,7 @@ FireOpalRoute201_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute201_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "Wind exposes interesting sand\nby the rocks northeast of\lCactus Bend.$"
 
 FireOpalRoute201_Landmark::
 	msgbox FireOpalRoute201_Landmark_Text, MSGBOX_SIGN

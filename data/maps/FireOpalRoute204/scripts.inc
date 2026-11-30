@@ -41,7 +41,7 @@ FireOpalRoute204_Explorer_Defeat:
 	.string "That was a great match!$"
 
 FireOpalRoute204_Explorer_After:
-	.string "Enjoy the rest of the trail!$"
+	.string "Mushrooms thrive in the shade\nsouth of Mistwood Clearing.\lLook near the trees.$"
 
 FireOpalRoute204_Landmark::
 	msgbox FireOpalRoute204_Landmark_Text, MSGBOX_SIGN
