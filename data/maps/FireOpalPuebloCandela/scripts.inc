@@ -34,7 +34,32 @@ FireOpalPuebloCandela_LocalGuide::
 	lock
 	faceplayer
 	goto_if_ge VAR_FIRE_OPAL_LEAGUE_COUNT, 5, FireOpalPuebloCandela_LocalGuide_Updated
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalPuebloCandela_LocalGuide_Guardian
+	goto_if_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPuebloCandela_LocalGuide_Cobriza
+	goto_if_ge VAR_FIRE_OPAL_STORY, 1, FireOpalPuebloCandela_LocalGuide_Courier
+	goto_if_ge VAR_FIRE_OPAL_GYM_COUNT, 6, FireOpalPuebloCandela_LocalGuide_Estela
+	goto_if_ge VAR_FIRE_OPAL_GYM_COUNT, 3, FireOpalPuebloCandela_LocalGuide_Mountains
 	msgbox FireOpalPuebloCandela_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_LocalGuide_End
+
+FireOpalPuebloCandela_LocalGuide_Guardian:
+	msgbox FireOpalPuebloCandela_LocalGuide_GuardianText, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_LocalGuide_End
+
+FireOpalPuebloCandela_LocalGuide_Cobriza:
+	msgbox FireOpalPuebloCandela_LocalGuide_CobrizaText, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_LocalGuide_End
+
+FireOpalPuebloCandela_LocalGuide_Courier:
+	msgbox FireOpalPuebloCandela_LocalGuide_CourierText, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_LocalGuide_End
+
+FireOpalPuebloCandela_LocalGuide_Estela:
+	msgbox FireOpalPuebloCandela_LocalGuide_EstelaText, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_LocalGuide_End
+
+FireOpalPuebloCandela_LocalGuide_Mountains:
+	msgbox FireOpalPuebloCandela_LocalGuide_MountainsText, MSGBOX_DEFAULT
 	goto FireOpalPuebloCandela_LocalGuide_End
 
 FireOpalPuebloCandela_LocalGuide_Updated:
@@ -87,3 +112,18 @@ FireOpalPuebloCandela_DirectionSign::
 
 FireOpalPuebloCandela_DirectionSign_Text:
 	.string "Pueblo Candela\nNorth: Route 201\lWest: Route 209\lFerry: Littleroot$"
+
+FireOpalPuebloCandela_LocalGuide_GuardianText:
+	.string "Jessie: Cipher is finished.\nLaurel holds the guardian.\lThe League waits beyond it.$"
+
+FireOpalPuebloCandela_LocalGuide_CobrizaText:
+	.string "Jessie: The records point\nto Cobriza. Finish the\leight Gyms, then sail\lfrom Vigia.$"
+
+FireOpalPuebloCandela_LocalGuide_CourierText:
+	.string "Jessie: We still need the\ncargo manifest in Estela.\lReturn to the harbor.$"
+
+FireOpalPuebloCandela_LocalGuide_EstelaText:
+	.string "Jessie: The trail leads\nto Estela. Follow Route\l207 north from Ventoso.$"
+
+FireOpalPuebloCandela_LocalGuide_MountainsText:
+	.string "Jessie: The readings point\ntoward the coast. Continue\lthrough Neblina and Cantera.$"

@@ -41,12 +41,22 @@ FireOpalSierraNival_JessieMeeting::
 	lock
 	faceplayer
 	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalSierraNival_JessieMeeting_After
+	goto_if_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalSierraNival_JessieMeeting_Records
+	goto_if_ge VAR_FIRE_OPAL_STORY, 1, FireOpalSierraNival_JessieMeeting_Courier
 	goto_if_ge VAR_FIRE_OPAL_GYM_COUNT, 3, FireOpalSierraNival_JessieMeeting_Ready
 	msgbox FireOpalSierraNival_JessieMeeting_EarlyText, MSGBOX_DEFAULT
 	goto FireOpalSierraNival_JessieMeeting_End
 
 FireOpalSierraNival_JessieMeeting_Ready:
 	msgbox FireOpalSierraNival_JessieMeeting_ReadyText, MSGBOX_DEFAULT
+	goto FireOpalSierraNival_JessieMeeting_End
+
+FireOpalSierraNival_JessieMeeting_Records:
+	msgbox FireOpalSierraNival_JessieMeeting_RecordsText, MSGBOX_DEFAULT
+	goto FireOpalSierraNival_JessieMeeting_End
+
+FireOpalSierraNival_JessieMeeting_Courier:
+	msgbox FireOpalSierraNival_JessieMeeting_CourierText, MSGBOX_DEFAULT
 	goto FireOpalSierraNival_JessieMeeting_End
 
 FireOpalSierraNival_JessieMeeting_After:
@@ -70,3 +80,9 @@ FireOpalSierraNival_DirectionSign::
 
 FireOpalSierraNival_DirectionSign_Text:
 	.string "Sierra Nival\nWest: Route 202\lSouth: Route 203\lNorth: Route 210$"
+
+FireOpalSierraNival_JessieMeeting_RecordsText:
+	.string "Jessie: I came back to\ncheck our old leads. The\lmanifest points to Cobriza.\lFinish the remaining Gyms.$"
+
+FireOpalSierraNival_JessieMeeting_CourierText:
+	.string "Jessie: I traced the cargo\nto Estela. Meet me there\lto recover the manifest.$"

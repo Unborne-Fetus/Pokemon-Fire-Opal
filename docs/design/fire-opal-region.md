@@ -166,3 +166,7 @@ All 26 outdoor maps now have a readable sign with the local place name and map-c
 ## Fire Opal regional map
 
 Dedicated schematic navigation and Pokedex habitat graphics use the 26 existing section coordinates and distinguish land paths from ferry links. The map displays regional town names without permitting Fly shortcuts; destination unlock rules remain a separate task. Native and runtime rendering tests are tracked separately.
+
+## Returning-player dialogue
+
+Candela, Nival, Ventoso, Estela and Cobriza now acknowledge completed story milestones and direct the player toward the next objective. No battle, badge, ferry or story requirements change. Jessie still uses provisional NPC placements; the dialogue explains revisiting earlier leads.

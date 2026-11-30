@@ -41,12 +41,22 @@ FireOpalPasoVentoso_JessieMeeting::
 	lock
 	faceplayer
 	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalPasoVentoso_JessieMeeting_After
+	goto_if_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPasoVentoso_JessieMeeting_Records
+	goto_if_ge VAR_FIRE_OPAL_STORY, 1, FireOpalPasoVentoso_JessieMeeting_Courier
 	goto_if_ge VAR_FIRE_OPAL_GYM_COUNT, 6, FireOpalPasoVentoso_JessieMeeting_Ready
 	msgbox FireOpalPasoVentoso_JessieMeeting_EarlyText, MSGBOX_DEFAULT
 	goto FireOpalPasoVentoso_JessieMeeting_End
 
 FireOpalPasoVentoso_JessieMeeting_Ready:
 	msgbox FireOpalPasoVentoso_JessieMeeting_ReadyText, MSGBOX_DEFAULT
+	goto FireOpalPasoVentoso_JessieMeeting_End
+
+FireOpalPasoVentoso_JessieMeeting_Records:
+	msgbox FireOpalPasoVentoso_JessieMeeting_RecordsText, MSGBOX_DEFAULT
+	goto FireOpalPasoVentoso_JessieMeeting_End
+
+FireOpalPasoVentoso_JessieMeeting_Courier:
+	msgbox FireOpalPasoVentoso_JessieMeeting_CourierText, MSGBOX_DEFAULT
 	goto FireOpalPasoVentoso_JessieMeeting_End
 
 FireOpalPasoVentoso_JessieMeeting_After:
@@ -70,3 +80,9 @@ FireOpalPasoVentoso_DirectionSign::
 
 FireOpalPasoVentoso_DirectionSign_Text:
 	.string "Paso Ventoso\nWest: Route 206\lNorth: Route 207$"
+
+FireOpalPasoVentoso_JessieMeeting_RecordsText:
+	.string "Jessie: I came back to\ncheck our old leads. The\lmanifest points to Cobriza.\lFinish the remaining Gyms.$"
+
+FireOpalPasoVentoso_JessieMeeting_CourierText:
+	.string "Jessie: I traced the cargo\nto Estela. Meet me there\lto recover the manifest.$"

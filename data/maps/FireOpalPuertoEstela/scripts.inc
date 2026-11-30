@@ -23,7 +23,23 @@ FireOpalPuertoEstela_Ferry0_Text:
 	.string "Sail to Puerto Vigia?$"
 
 FireOpalPuertoEstela_LocalGuide::
-	msgbox FireOpalPuertoEstela_LocalGuide_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalPuertoEstela_LocalGuide_Safe
+	goto_if_defeated TRAINER_FIRE_OPAL_CIPHER_ESTELA, FireOpalPuertoEstela_LocalGuide_Records
+	msgbox FireOpalPuertoEstela_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalPuertoEstela_LocalGuide_End
+
+FireOpalPuertoEstela_LocalGuide_Safe:
+	msgbox FireOpalPuertoEstela_LocalGuide_SafeText, MSGBOX_DEFAULT
+	goto FireOpalPuertoEstela_LocalGuide_End
+
+FireOpalPuertoEstela_LocalGuide_Records:
+	msgbox FireOpalPuertoEstela_LocalGuide_RecordsText, MSGBOX_DEFAULT
+	goto FireOpalPuertoEstela_LocalGuide_End
+
+FireOpalPuertoEstela_LocalGuide_End:
+	release
 	end
 
 FireOpalPuertoEstela_LocalGuide_Text:
@@ -127,3 +143,9 @@ FireOpalPuertoEstela_DirectionSign::
 
 FireOpalPuertoEstela_DirectionSign_Text:
 	.string "Puerto Estela\nSouth: Route 207\lEast: Route 211\lFerry: Puerto Vigia$"
+
+FireOpalPuertoEstela_LocalGuide_SafeText:
+	.string "The harbor is open again.\nThank you for helping us.$"
+
+FireOpalPuertoEstela_LocalGuide_RecordsText:
+	.string "The records have been found.\nVigia is across the water.\lThe ferries are running.$"

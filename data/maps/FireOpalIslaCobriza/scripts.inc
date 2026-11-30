@@ -40,7 +40,18 @@ FireOpalIslaCobriza_Ferry1_Text:
 	.string "Sail to Isla Laurel?$"
 
 FireOpalIslaCobriza_LocalGuide::
-	msgbox FireOpalIslaCobriza_LocalGuide_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalIslaCobriza_LocalGuide_Safe
+	msgbox FireOpalIslaCobriza_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalIslaCobriza_LocalGuide_End
+
+FireOpalIslaCobriza_LocalGuide_Safe:
+	msgbox FireOpalIslaCobriza_LocalGuide_SafeText, MSGBOX_DEFAULT
+	goto FireOpalIslaCobriza_LocalGuide_End
+
+FireOpalIslaCobriza_LocalGuide_End:
+	release
 	end
 
 FireOpalIslaCobriza_LocalGuide_Text:
@@ -145,3 +156,6 @@ FireOpalIslaCobriza_DirectionSign::
 
 FireOpalIslaCobriza_DirectionSign_Text:
 	.string "Isla Cobriza\nFerries: Vigia / Laurel\lRespect the island refuge$"
+
+FireOpalIslaCobriza_LocalGuide_SafeText:
+	.string "The harbor is open again.\nThank you for helping us.$"
