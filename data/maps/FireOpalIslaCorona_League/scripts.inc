@@ -82,6 +82,16 @@ FireOpalIslaCorona_League_Registrar_Wait:
 	goto FireOpalIslaCorona_League_Registrar_End
 
 FireOpalIslaCorona_League_Registrar_Champion:
+	goto_if_set FLAG_FIRE_OPAL_HOF_RECORDED, FireOpalIslaCorona_League_Registrar_Recorded
+	msgbox FireOpalIslaCorona_League_Registrar_RecordAsk, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalIslaCorona_League_Registrar_End
+	closemessage
+	setrespawn HEAL_LOCATION_FIRE_OPAL_ISLA_CORONA
+	fadescreen FADE_TO_BLACK
+	special GameClear
+	end
+
+FireOpalIslaCorona_League_Registrar_Recorded:
 	msgbox FireOpalIslaCorona_League_Registrar_ChampionText, MSGBOX_DEFAULT
 FireOpalIslaCorona_League_Registrar_End:
 	release
@@ -95,3 +105,6 @@ FireOpalIslaCorona_League_Registrar_WaitText:
 
 FireOpalIslaCorona_League_Registrar_ChampionText:
 	.string "Welcome back, Champion! Fire\nOpal celebrates your\lvictory.$"
+
+FireOpalIslaCorona_League_Registrar_RecordAsk:
+	.string "Champion! Shall we record\nyour team in the Hall of\lFame and close the journey?$"

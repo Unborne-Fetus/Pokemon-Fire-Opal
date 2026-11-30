@@ -744,7 +744,11 @@ static void CreatePCMultichoice(void)
         pixelWidth = DisplayTextAndGetWidth(sPCNameStrings[i], pixelWidth);
     }
 
-    if (FlagGet(FLAG_SYS_GAME_CLEAR))
+    if ((FlagGet(FLAG_SYS_GAME_CLEAR)
+#if defined(EMERALD)
+     || FlagGet(FLAG_FIRE_OPAL_HOF_RECORDED)
+#endif
+    ))
     {
         pixelWidth = DisplayTextAndGetWidth(gText_HallOfFame, pixelWidth);
     }
@@ -752,7 +756,11 @@ static void CreatePCMultichoice(void)
     width = ConvertPixelWidthToTileWidth(pixelWidth);
 
     // Include Hall of Fame option if player is champion
-    if (FlagGet(FLAG_SYS_GAME_CLEAR))
+    if ((FlagGet(FLAG_SYS_GAME_CLEAR)
+#if defined(EMERALD)
+     || FlagGet(FLAG_FIRE_OPAL_HOF_RECORDED)
+#endif
+    ))
     {
         numChoices = 4;
         windowId = CreateWindowFromRect(0, 0, width, 8);

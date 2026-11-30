@@ -1314,7 +1314,7 @@
 #define FLAG_FIRE_OPAL_ROUTE211_ITEM 0x4EC
 #define FLAG_FIRE_OPAL_ROUTE212_ITEM 0x4ED
 #define FLAG_FIRE_OPAL_FIELD_SURVEY_REWARD 0x4EE
-#define FLAG_UNUSED_0x4EF                                           0x4EF // Unused Flag
+#define FLAG_FIRE_OPAL_HOF_RECORDED 0x4EF
 
 #define FLAG_DEFEATED_RUSTBORO_GYM                                  0x4F0
 #define FLAG_DEFEATED_DEWFORD_GYM                                   0x4F1

@@ -19,15 +19,33 @@ int GameClear(void)
         u8 count;
     } ribbonCounts[6];
 
+#if defined(EMERALD)
+    bool32 isFireOpalClear = IsFireOpalRegion() && VarGet(VAR_FIRE_OPAL_LEAGUE_COUNT) >= 5;
+#endif
+
     HealPlayerParty();
 
+#if defined(EMERALD)
+    if (isFireOpalClear)
+    {
+        // The shared Hall of Fame sectors may already contain Hoenn records.
+        gHasHallOfFameRecords = GetGameStat(GAME_STAT_ENTERED_HOF) != 0;
+        FlagSet(FLAG_FIRE_OPAL_HOF_RECORDED);
+    }
+    else
+#endif
     if (FlagGet(FLAG_SYS_GAME_CLEAR) == TRUE)
     {
         gHasHallOfFameRecords = TRUE;
     }
     else
     {
+#if defined(EMERALD)
+        gHasHallOfFameRecords = FlagGet(FLAG_FIRE_OPAL_HOF_RECORDED)
+            && GetGameStat(GAME_STAT_ENTERED_HOF) != 0;
+#else
         gHasHallOfFameRecords = FALSE;
+#endif
         FlagSet(FLAG_SYS_GAME_CLEAR);
     }
 
@@ -36,6 +54,13 @@ int GameClear(void)
 
     SetContinueGameWarpStatus();
 
+#if defined(EMERALD)
+    if (isFireOpalClear)
+    {
+        SetContinueGameWarpToHealLocation(HEAL_LOCATION_FIRE_OPAL_ISLA_CORONA);
+    }
+    else
+#endif
     if (gSaveBlock2Ptr->playerGender == MALE)
         SetContinueGameWarpToHealLocation(HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F);
     else

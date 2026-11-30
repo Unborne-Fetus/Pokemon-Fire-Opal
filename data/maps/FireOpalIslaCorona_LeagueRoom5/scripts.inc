@@ -39,4 +39,4 @@ FireOpalIslaCorona_LeagueRoom5_Opponent_WaitText:
 	.string "Complete the previous stages\nof the regional challenge\lfirst.$"
 
 FireOpalIslaCorona_LeagueRoom5_Opponent_Victory:
-	.string "Congratulations! You are the\nChampion of Fire Opal. Your\ljourney has brought hope to\levery island.$"
+	.string "You are Fire Opal Champion!\nVisit the League registrar\lto record your winning team\lin the Hall of Fame.$"

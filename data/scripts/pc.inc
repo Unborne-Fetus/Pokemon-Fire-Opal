@@ -59,7 +59,11 @@ EventScript_TurnOffPC::
 	end
 
 EventScript_AccessHallOfFame::
+#ifdef EMERALD
+	goto_if_set FLAG_FIRE_OPAL_HOF_RECORDED, EventScript_AccessHallOfFame_Allowed
+#endif
 	goto_if_unset FLAG_SYS_GAME_CLEAR, EventScript_TurnOffPC
+EventScript_AccessHallOfFame_Allowed:
 	playse SE_PC_LOGIN
 	special AccessHallOfFamePC
 	goto EventScript_AccessPC

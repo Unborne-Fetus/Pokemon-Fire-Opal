@@ -150,3 +150,11 @@ The Candela researcher checks victories against the four side-route trainers (20
 ## Mid-campaign Jessie meetings
 
 Two optional meetings at Sierra Nival and Paso Ventoso connect Averra, the research lab readings and the cargo investigation before Estela. Dialogue adapts to the local badge milestone and Greevil victory. No new flags or mandatory barriers are introduced; both placements preserve walking connectivity. Existing sprites are temporary.
+
+## Regional championship recording
+
+After winning the fifth League battle, the registrar offers a one-time native Hall of Fame registration and credits. A regional flag unlocks the existing Hall of Fame PC menu without setting Hoenn game-clear or champion quest flags. The existing native record sectors are shared, and the continue warp returns to Corona. Existing credits visuals remain placeholders; runtime save, credits and reload verification are required.
+
+## Regional arrival briefing
+
+A one-time arrival event in Candela introduces the research station, Jessie and the eight gyms and sets a local respawn location. Existing progressed saves skip the briefing. The original starter sequence is retained. Runtime testing is pending.

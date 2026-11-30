@@ -1,5 +1,34 @@
 FireOpalPuebloCandela_MapScripts::
+	map_script MAP_SCRIPT_ON_FRAME_TABLE, FireOpalPuebloCandela_OnFrame
 	.byte 0
+
+FireOpalPuebloCandela_OnFrame:
+	map_script_2 VAR_FIRE_OPAL_ARRIVAL_SEEN, 0, FireOpalPuebloCandela_Arrival
+	.2byte 0
+
+FireOpalPuebloCandela_Arrival::
+	lockall
+	setrespawn HEAL_LOCATION_FIRE_OPAL_PUEBLO_CANDELA
+	@ Existing regional saves should not replay the opening.
+	goto_if_ge VAR_FIRE_OPAL_GYM_COUNT, 1, FireOpalPuebloCandela_ArrivalDone
+	goto_if_ge VAR_FIRE_OPAL_STORY, 1, FireOpalPuebloCandela_ArrivalDone
+	msgbox FireOpalPuebloCandela_ArrivalText, MSGBOX_DEFAULT
+	closemessage
+FireOpalPuebloCandela_ArrivalDone:
+	setvar VAR_FIRE_OPAL_ARRIVAL_SEEN, 1
+	releaseall
+	end
+
+FireOpalPuebloCandela_ArrivalText:
+	.string "Welcome to Fire Opal!\p"
+	.string "The field station is north\n"
+	.string "of the landing. Meet the\l"
+	.string "researchers and Jessie\l"
+	.string "before you set out.\p"
+	.string "Eight Gyms await across the\n"
+	.string "mainland and islands. Your\l"
+	.string "first stop is Oasis Lucero\l"
+	.string "on the northern trail.$"
 
 FireOpalPuebloCandela_LocalGuide::
 	lock
