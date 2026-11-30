@@ -118,3 +118,7 @@ Eight challenge halls use a native stock interior as a temporary layout, with un
 ## Cipher confrontation pass
 
 Puerto Estela has a courier battle after the six-gym briefing. Isla Cobriza has a single-battle confrontation with Greevil after all eight gyms and the Estela victory. The existing briefing variable retains its original meaning; ferry progression independently checks native defeated-trainer flags, including on older saves. Jessie has distinct post-victory dialogue. Stock art and ordinary battle mechanics are placeholders; this pass does not implement shadow Pokemon mechanics or a full Cipher facility interior. Reverse ferries remain unrestricted.
+
+## Laurel guardian
+
+Ho-Oh is a provisional level-58 guardian pending the final box legendary selection. Capturing it hides the encounter permanently; defeating it unlocks Corona but allows another attempt. Fleeing does not unlock the ferry. Fire Opal-specific flags avoid changing the native Ho-Oh event. Greevil victory remains a prerequisite. Runtime battle and capture verification are pending.

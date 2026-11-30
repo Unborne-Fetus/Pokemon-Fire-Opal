@@ -1299,8 +1299,8 @@
 #define FLAG_FIRE_OPAL_TRAINER_EXTRA_61 0x4DD
 #define FLAG_FIRE_OPAL_TRAINER_EXTRA_62 0x4DE
 #define FLAG_FIRE_OPAL_TRAINER_EXTRA_63 0x4DF
-#define FLAG_UNUSED_0x4E0                                           0x4E0 // Unused Flag
-#define FLAG_UNUSED_0x4E1                                           0x4E1 // Unused Flag
+#define FLAG_FIRE_OPAL_GUARDIAN_RESOLVED 0x4E0
+#define FLAG_FIRE_OPAL_GUARDIAN_CAUGHT 0x4E1
 #define FLAG_UNUSED_0x4E2                                           0x4E2 // Unused Flag
 #define FLAG_UNUSED_0x4E3                                           0x4E3 // Unused Flag
 #define FLAG_UNUSED_0x4E4                                           0x4E4 // Unused Flag
