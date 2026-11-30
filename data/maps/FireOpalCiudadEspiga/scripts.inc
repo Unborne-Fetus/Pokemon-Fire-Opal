@@ -18,3 +18,27 @@ FireOpalCiudadEspiga_Ferry0_Cancel:
 
 FireOpalCiudadEspiga_Ferry0_Text:
 	.string "Sail to Oasis Lucero?$"
+
+FireOpalCiudadEspiga_LocalGuide::
+	msgbox FireOpalCiudadEspiga_LocalGuide_Text, MSGBOX_NPC
+	end
+
+FireOpalCiudadEspiga_LocalGuide_Text:
+	.string "These fields feed the whole\ncoast. Head east on Route\l202 toward Sierra Nival.$"
+
+FireOpalCiudadEspiga_FieldMedic::
+	lock
+	faceplayer
+	msgbox FireOpalCiudadEspiga_FieldMedic_Ask, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalCiudadEspiga_FieldMedic_End
+	special HealPlayerParty
+	msgbox FireOpalCiudadEspiga_FieldMedic_Done, MSGBOX_DEFAULT
+FireOpalCiudadEspiga_FieldMedic_End:
+	release
+	end
+
+FireOpalCiudadEspiga_FieldMedic_Ask:
+	.string "The Center is not open yet.\nShall I heal your Pokemon\lhere?$"
+
+FireOpalCiudadEspiga_FieldMedic_Done:
+	.string "All your Pokemon are rested.\nTravel safely!$"

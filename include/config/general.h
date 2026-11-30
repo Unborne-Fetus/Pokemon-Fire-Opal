@@ -76,6 +76,7 @@
 // General settings
 #define EXPANSION_INTRO              TRUE    // If TRUE, a custom RHH intro will play after the vanilla copyright screen.
 #define FIRE_OPAL_FRLG_OPENING       TRUE    // Play FireRed's copyright/Game Freak/Gengar vs. Nidorino intro, without changing the Emerald-based gameplay.
+#define FIRE_OPAL_CAMPAIGN_ENTRY      1       // Temporary post-starter access to the custom campaign; numeric for event-script preprocessing.
 #define FIRE_OPAL_CHARIZARD_TITLE    TRUE    // Use FireRed's Charizard and flame title screen on the Emerald game base.
 #define PHONEMES_SHARED              FALSE   // If TRUE, bard phonemes all reference the same sound (sound/direct_sound_samples/phonemes/shared.bin) to save ROM space.
 

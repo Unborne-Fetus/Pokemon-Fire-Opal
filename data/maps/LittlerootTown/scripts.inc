@@ -276,9 +276,25 @@ LittlerootTown_EventScript_YouSavedBirch::
 	end
 
 LittlerootTown_EventScript_GoodLuck::
+#if FIRE_OPAL_CAMPAIGN_ENTRY
+	goto_if_unset FLAG_RECEIVED_RUNNING_SHOES, LittlerootTown_EventScript_NormalGoodLuck
+	msgbox LittlerootTown_Text_FireOpalDeparture, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, LittlerootTown_EventScript_NormalGoodLuck
+	closemessage
+	warp MAP_FIRE_OPAL_PUEBLO_CANDELA, 20, 17
+	waitstate
+	release
+	end
+LittlerootTown_EventScript_NormalGoodLuck:
+#endif
 	msgbox LittlerootTown_Text_GoodLuckCatchingPokemon, MSGBOX_DEFAULT
 	release
 	end
+#if FIRE_OPAL_CAMPAIGN_ENTRY
+LittlerootTown_Text_FireOpalDeparture:
+	.string "Ready to visit Pueblo Candela\n"
+	.string "and explore Fire Opal?$"
+#endif
 
 LittlerootTown_EventScript_NeedPokemonTriggerLeft::
 	lockall

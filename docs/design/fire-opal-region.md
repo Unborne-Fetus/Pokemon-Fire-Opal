@@ -92,3 +92,13 @@ Variable-size maps now use native stock-compatible architectural facades, distin
 | FireOpalIslaCobriza | 48x40 | lilycove | harbor headquarters facade, Pokemon Center facade, shop facade, house |
 | FireOpalIslaLaurel | 46x44 | fortree | legendary clearing |
 | FireOpalRoute212 | 34x46 | lavaridge | bending trail, connected side loops, natural terrain pockets |
+
+## Campaign atmosphere and first story pass
+
+Every outdoor map now has a local guide with geographic directions, regional flavor, or a story clue. Temporary field medics provide actual party healing while Center interiors are not implemented. Jessie appears with a stock trainer sprite pending custom art. The first Cipher investigation has two persistent checkpoints: speak to Jessie at Puerto Estela to learn about the manifest, then speak to Jessie on Isla Cobriza to investigate the facility. Forward ferries to Vigia and Laurel require the relevant briefing; reverse ferries remain unrestricted. This is a reconnaissance arc, not the final Greevil battle. The guardian encounter, gym battles, League, interiors and the full Fire Opal opening remain unfinished. No old Hoenn badge flags are reused.
+
+The placement generator checks collision/elevation, keeps ferry arrivals and borders clear, and ensures each added stationary NPC leaves every previously reachable walking tile reachable except its own occupied tile.
+
+## Transitional campaign entrance
+
+After receiving the running shoes, speak to the Littleroot town guide (the twin) to travel to Pueblo Candela. A sailor in Candela offers return travel. This preserves the original starter and Pokedex sequence until the custom opening is ready. It is a temporary access path, not the final narrative opening.

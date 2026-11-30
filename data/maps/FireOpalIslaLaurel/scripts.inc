@@ -36,3 +36,10 @@ FireOpalIslaLaurel_Ferry1_Cancel:
 
 FireOpalIslaLaurel_Ferry1_Text:
 	.string "Sail to Isla Corona?$"
+
+FireOpalIslaLaurel_LocalGuide::
+	msgbox FireOpalIslaLaurel_LocalGuide_Text, MSGBOX_NPC
+	end
+
+FireOpalIslaLaurel_LocalGuide_Text:
+	.string "The forest clearing is\nsacred. Its guardian is said\lto answer a peaceful heart.$"

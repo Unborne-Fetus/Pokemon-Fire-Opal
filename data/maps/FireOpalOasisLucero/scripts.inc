@@ -18,3 +18,27 @@ FireOpalOasisLucero_Ferry0_Cancel:
 
 FireOpalOasisLucero_Ferry0_Text:
 	.string "Sail to Ciudad Espiga?$"
+
+FireOpalOasisLucero_LocalGuide::
+	msgbox FireOpalOasisLucero_LocalGuide_Text, MSGBOX_NPC
+	end
+
+FireOpalOasisLucero_LocalGuide_Text:
+	.string "Our oasis shelters Maractus.\nThe ferry here crosses to\lCiudad Espiga on the\lmainland.$"
+
+FireOpalOasisLucero_FieldMedic::
+	lock
+	faceplayer
+	msgbox FireOpalOasisLucero_FieldMedic_Ask, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalOasisLucero_FieldMedic_End
+	special HealPlayerParty
+	msgbox FireOpalOasisLucero_FieldMedic_Done, MSGBOX_DEFAULT
+FireOpalOasisLucero_FieldMedic_End:
+	release
+	end
+
+FireOpalOasisLucero_FieldMedic_Ask:
+	.string "The Center is not open yet.\nShall I heal your Pokemon\lhere?$"
+
+FireOpalOasisLucero_FieldMedic_Done:
+	.string "All your Pokemon are rested.\nTravel safely!$"

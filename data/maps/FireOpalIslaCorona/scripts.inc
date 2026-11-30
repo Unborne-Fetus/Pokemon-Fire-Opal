@@ -18,3 +18,27 @@ FireOpalIslaCorona_Ferry0_Cancel:
 
 FireOpalIslaCorona_Ferry0_Text:
 	.string "Sail to Isla Laurel?$"
+
+FireOpalIslaCorona_LocalGuide::
+	msgbox FireOpalIslaCorona_LocalGuide_Text, MSGBOX_NPC
+	end
+
+FireOpalIslaCorona_LocalGuide_Text:
+	.string "Travelers from across the\nislands gather here. The\lLeague building is still\lclosed.$"
+
+FireOpalIslaCorona_FieldMedic::
+	lock
+	faceplayer
+	msgbox FireOpalIslaCorona_FieldMedic_Ask, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalIslaCorona_FieldMedic_End
+	special HealPlayerParty
+	msgbox FireOpalIslaCorona_FieldMedic_Done, MSGBOX_DEFAULT
+FireOpalIslaCorona_FieldMedic_End:
+	release
+	end
+
+FireOpalIslaCorona_FieldMedic_Ask:
+	.string "The Center is not open yet.\nShall I heal your Pokemon\lhere?$"
+
+FireOpalIslaCorona_FieldMedic_Done:
+	.string "All your Pokemon are rested.\nTravel safely!$"
