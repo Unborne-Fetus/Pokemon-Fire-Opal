@@ -49,3 +49,40 @@ FireOpalCiudadNeblina_Gym_Guide::
 
 FireOpalCiudadNeblina_Gym_GuideText:
 	.string "This is the Flying Gym.\nLeader LINA awaits at the far\lend.$"
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GYM_PRACTICE4, FireOpalCiudadNeblina_Gym_PracticeTrainer_Done
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 3, FireOpalCiudadNeblina_Gym_PracticeTrainer_Wait
+	msgbox FireOpalCiudadNeblina_Gym_PracticeTrainer_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalCiudadNeblina_Gym_PracticeTrainer_End
+	trainerbattle_single TRAINER_FIRE_OPAL_GYM_PRACTICE4, FireOpalCiudadNeblina_Gym_PracticeTrainer_Intro, FireOpalCiudadNeblina_Gym_PracticeTrainer_Defeat
+	goto FireOpalCiudadNeblina_Gym_PracticeTrainer_Done
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer_Done:
+	msgbox FireOpalCiudadNeblina_Gym_PracticeTrainer_Hint, MSGBOX_DEFAULT
+	goto FireOpalCiudadNeblina_Gym_PracticeTrainer_End
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer_Wait:
+	msgbox FireOpalCiudadNeblina_Gym_PracticeTrainer_WaitText, MSGBOX_DEFAULT
+	goto FireOpalCiudadNeblina_Gym_PracticeTrainer_End
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer_WaitText:
+	.string "Come back after earning\nthe previous Badge.$"
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer_End:
+	release
+	end
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer_Offer:
+	.string "Want a practice battle\nbefore the leader?$"
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer_Intro:
+	.string "Show me what your team\nhas learned!$"
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer_Defeat:
+	.string "Nice work!$"
+
+FireOpalCiudadNeblina_Gym_PracticeTrainer_Hint:
+	.string "Electric and Rock moves\nare useful against Flying.$"

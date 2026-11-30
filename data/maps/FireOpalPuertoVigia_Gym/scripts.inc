@@ -49,3 +49,40 @@ FireOpalPuertoVigia_Gym_Guide::
 
 FireOpalPuertoVigia_Gym_GuideText:
 	.string "This is the Electric Gym.\nLeader DIEGO awaits at the\lfar end.$"
+
+FireOpalPuertoVigia_Gym_PracticeTrainer::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GYM_PRACTICE7, FireOpalPuertoVigia_Gym_PracticeTrainer_Done
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 6, FireOpalPuertoVigia_Gym_PracticeTrainer_Wait
+	msgbox FireOpalPuertoVigia_Gym_PracticeTrainer_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalPuertoVigia_Gym_PracticeTrainer_End
+	trainerbattle_single TRAINER_FIRE_OPAL_GYM_PRACTICE7, FireOpalPuertoVigia_Gym_PracticeTrainer_Intro, FireOpalPuertoVigia_Gym_PracticeTrainer_Defeat
+	goto FireOpalPuertoVigia_Gym_PracticeTrainer_Done
+
+FireOpalPuertoVigia_Gym_PracticeTrainer_Done:
+	msgbox FireOpalPuertoVigia_Gym_PracticeTrainer_Hint, MSGBOX_DEFAULT
+	goto FireOpalPuertoVigia_Gym_PracticeTrainer_End
+
+FireOpalPuertoVigia_Gym_PracticeTrainer_Wait:
+	msgbox FireOpalPuertoVigia_Gym_PracticeTrainer_WaitText, MSGBOX_DEFAULT
+	goto FireOpalPuertoVigia_Gym_PracticeTrainer_End
+
+FireOpalPuertoVigia_Gym_PracticeTrainer_WaitText:
+	.string "Come back after earning\nthe previous Badge.$"
+
+FireOpalPuertoVigia_Gym_PracticeTrainer_End:
+	release
+	end
+
+FireOpalPuertoVigia_Gym_PracticeTrainer_Offer:
+	.string "Want a practice battle\nbefore the leader?$"
+
+FireOpalPuertoVigia_Gym_PracticeTrainer_Intro:
+	.string "Show me what your team\nhas learned!$"
+
+FireOpalPuertoVigia_Gym_PracticeTrainer_Defeat:
+	.string "Nice work!$"
+
+FireOpalPuertoVigia_Gym_PracticeTrainer_Hint:
+	.string "Ground moves can stop\nElectric attacks.$"

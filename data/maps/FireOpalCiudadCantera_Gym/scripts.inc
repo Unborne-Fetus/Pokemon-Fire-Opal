@@ -49,3 +49,40 @@ FireOpalCiudadCantera_Gym_Guide::
 
 FireOpalCiudadCantera_Gym_GuideText:
 	.string "This is the Rock Gym. Leader\nMARCOS awaits at the far end.$"
+
+FireOpalCiudadCantera_Gym_PracticeTrainer::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GYM_PRACTICE5, FireOpalCiudadCantera_Gym_PracticeTrainer_Done
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 4, FireOpalCiudadCantera_Gym_PracticeTrainer_Wait
+	msgbox FireOpalCiudadCantera_Gym_PracticeTrainer_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalCiudadCantera_Gym_PracticeTrainer_End
+	trainerbattle_single TRAINER_FIRE_OPAL_GYM_PRACTICE5, FireOpalCiudadCantera_Gym_PracticeTrainer_Intro, FireOpalCiudadCantera_Gym_PracticeTrainer_Defeat
+	goto FireOpalCiudadCantera_Gym_PracticeTrainer_Done
+
+FireOpalCiudadCantera_Gym_PracticeTrainer_Done:
+	msgbox FireOpalCiudadCantera_Gym_PracticeTrainer_Hint, MSGBOX_DEFAULT
+	goto FireOpalCiudadCantera_Gym_PracticeTrainer_End
+
+FireOpalCiudadCantera_Gym_PracticeTrainer_Wait:
+	msgbox FireOpalCiudadCantera_Gym_PracticeTrainer_WaitText, MSGBOX_DEFAULT
+	goto FireOpalCiudadCantera_Gym_PracticeTrainer_End
+
+FireOpalCiudadCantera_Gym_PracticeTrainer_WaitText:
+	.string "Come back after earning\nthe previous Badge.$"
+
+FireOpalCiudadCantera_Gym_PracticeTrainer_End:
+	release
+	end
+
+FireOpalCiudadCantera_Gym_PracticeTrainer_Offer:
+	.string "Want a practice battle\nbefore the leader?$"
+
+FireOpalCiudadCantera_Gym_PracticeTrainer_Intro:
+	.string "Show me what your team\nhas learned!$"
+
+FireOpalCiudadCantera_Gym_PracticeTrainer_Defeat:
+	.string "Nice work!$"
+
+FireOpalCiudadCantera_Gym_PracticeTrainer_Hint:
+	.string "Rock types fear Water\nand Ground moves.$"

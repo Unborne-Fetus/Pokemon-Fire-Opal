@@ -40,3 +40,32 @@ FireOpalOasisLucero_Gym_Guide::
 
 FireOpalOasisLucero_Gym_GuideText:
 	.string "This is the Ground Gym.\nLeader ALMA awaits at the far\lend.$"
+
+FireOpalOasisLucero_Gym_PracticeTrainer::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GYM_PRACTICE1, FireOpalOasisLucero_Gym_PracticeTrainer_Done
+	msgbox FireOpalOasisLucero_Gym_PracticeTrainer_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalOasisLucero_Gym_PracticeTrainer_End
+	trainerbattle_single TRAINER_FIRE_OPAL_GYM_PRACTICE1, FireOpalOasisLucero_Gym_PracticeTrainer_Intro, FireOpalOasisLucero_Gym_PracticeTrainer_Defeat
+	goto FireOpalOasisLucero_Gym_PracticeTrainer_Done
+
+FireOpalOasisLucero_Gym_PracticeTrainer_Done:
+	msgbox FireOpalOasisLucero_Gym_PracticeTrainer_Hint, MSGBOX_DEFAULT
+	goto FireOpalOasisLucero_Gym_PracticeTrainer_End
+
+FireOpalOasisLucero_Gym_PracticeTrainer_End:
+	release
+	end
+
+FireOpalOasisLucero_Gym_PracticeTrainer_Offer:
+	.string "Want a practice battle\nbefore the leader?$"
+
+FireOpalOasisLucero_Gym_PracticeTrainer_Intro:
+	.string "Show me what your team\nhas learned!$"
+
+FireOpalOasisLucero_Gym_PracticeTrainer_Defeat:
+	.string "Nice work!$"
+
+FireOpalOasisLucero_Gym_PracticeTrainer_Hint:
+	.string "Water and Grass moves\ncan help against Ground.$"

@@ -176,3 +176,7 @@ Candela, Nival, Ventoso, Estela and Cobriza now acknowledge completed story mile
 All ten regional Mart visitors now offer area-specific advice. Nival carries Ice Heals, Cantera carries Burn Heals, and Dorada carries Net Balls. Existing inventory, prices and unlock requirements are unchanged; the additions are standard consumables.
 
 Estela and Cobriza residential dialogue also changes after the courier and Greevil battles, with no new progression conditions.
+
+## Optional gym practice battles
+
+Each regional gym has one optional practice trainer with a type-matched two-Pokemon team. Players may decline the battle or go straight to the leader; later practice trainers require the previous regional badge. Placement preserves the original walking area, and existing trainer IDs remain unchanged.

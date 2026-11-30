@@ -49,3 +49,40 @@ FireOpalCiudadEspiga_Gym_Guide::
 
 FireOpalCiudadEspiga_Gym_GuideText:
 	.string "This is the Grass Gym. Leader\nIVAN awaits at the far end.$"
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GYM_PRACTICE2, FireOpalCiudadEspiga_Gym_PracticeTrainer_Done
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 1, FireOpalCiudadEspiga_Gym_PracticeTrainer_Wait
+	msgbox FireOpalCiudadEspiga_Gym_PracticeTrainer_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalCiudadEspiga_Gym_PracticeTrainer_End
+	trainerbattle_single TRAINER_FIRE_OPAL_GYM_PRACTICE2, FireOpalCiudadEspiga_Gym_PracticeTrainer_Intro, FireOpalCiudadEspiga_Gym_PracticeTrainer_Defeat
+	goto FireOpalCiudadEspiga_Gym_PracticeTrainer_Done
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer_Done:
+	msgbox FireOpalCiudadEspiga_Gym_PracticeTrainer_Hint, MSGBOX_DEFAULT
+	goto FireOpalCiudadEspiga_Gym_PracticeTrainer_End
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer_Wait:
+	msgbox FireOpalCiudadEspiga_Gym_PracticeTrainer_WaitText, MSGBOX_DEFAULT
+	goto FireOpalCiudadEspiga_Gym_PracticeTrainer_End
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer_WaitText:
+	.string "Come back after earning\nthe previous Badge.$"
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer_End:
+	release
+	end
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer_Offer:
+	.string "Want a practice battle\nbefore the leader?$"
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer_Intro:
+	.string "Show me what your team\nhas learned!$"
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer_Defeat:
+	.string "Nice work!$"
+
+FireOpalCiudadEspiga_Gym_PracticeTrainer_Hint:
+	.string "Grass teams dislike Fire\nand Flying moves.$"

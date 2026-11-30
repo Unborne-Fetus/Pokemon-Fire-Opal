@@ -49,3 +49,40 @@ FireOpalCiudadObsidia_Gym_Guide::
 
 FireOpalCiudadObsidia_Gym_GuideText:
 	.string "This is the Steel Gym. Leader\nSANTIAGO awaits at the far\lend.$"
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GYM_PRACTICE8, FireOpalCiudadObsidia_Gym_PracticeTrainer_Done
+	goto_if_lt VAR_FIRE_OPAL_GYM_COUNT, 7, FireOpalCiudadObsidia_Gym_PracticeTrainer_Wait
+	msgbox FireOpalCiudadObsidia_Gym_PracticeTrainer_Offer, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, FireOpalCiudadObsidia_Gym_PracticeTrainer_End
+	trainerbattle_single TRAINER_FIRE_OPAL_GYM_PRACTICE8, FireOpalCiudadObsidia_Gym_PracticeTrainer_Intro, FireOpalCiudadObsidia_Gym_PracticeTrainer_Defeat
+	goto FireOpalCiudadObsidia_Gym_PracticeTrainer_Done
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer_Done:
+	msgbox FireOpalCiudadObsidia_Gym_PracticeTrainer_Hint, MSGBOX_DEFAULT
+	goto FireOpalCiudadObsidia_Gym_PracticeTrainer_End
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer_Wait:
+	msgbox FireOpalCiudadObsidia_Gym_PracticeTrainer_WaitText, MSGBOX_DEFAULT
+	goto FireOpalCiudadObsidia_Gym_PracticeTrainer_End
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer_WaitText:
+	.string "Come back after earning\nthe previous Badge.$"
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer_End:
+	release
+	end
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer_Offer:
+	.string "Want a practice battle\nbefore the leader?$"
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer_Intro:
+	.string "Show me what your team\nhas learned!$"
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer_Defeat:
+	.string "Nice work!$"
+
+FireOpalCiudadObsidia_Gym_PracticeTrainer_Hint:
+	.string "Steel can be challenged\nwith Fire or Fighting.$"
