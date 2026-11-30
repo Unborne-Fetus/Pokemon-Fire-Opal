@@ -81,7 +81,22 @@
       "flag": "0"
     }
   ],
-  "warp_events": [],
+  "warp_events": [
+    {
+      "x": 39,
+      "y": 16,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_ISLA_COBRIZA_POKEMON_CENTER_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 39,
+      "y": 33,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_ISLA_COBRIZA_MART",
+      "dest_warp_id": "0"
+    }
+  ],
   "coord_events": [],
   "bg_events": []
 }

@@ -79,7 +79,22 @@
       "flag": "0"
     }
   ],
-  "warp_events": [],
+  "warp_events": [
+    {
+      "x": 31,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_PUERTO_ESTELA_POKEMON_CENTER_1F",
+      "dest_warp_id": "0"
+    },
+    {
+      "x": 39,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_PUERTO_ESTELA_MART",
+      "dest_warp_id": "0"
+    }
+  ],
   "coord_events": [],
   "bg_events": []
 }

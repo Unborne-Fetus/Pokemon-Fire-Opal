@@ -20,7 +20,7 @@ FireOpalCiudadCantera_FieldMedic_End:
 	end
 
 FireOpalCiudadCantera_FieldMedic_Ask:
-	.string "The Center is not open yet.\nShall I heal your Pokemon\lhere?$"
+	.string "The Pokemon Center is open.\nNeed a quick field heal\lbefore heading there?$"
 
 FireOpalCiudadCantera_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"

@@ -1,0 +1,32 @@
+FireOpalCiudadObsidia_Mart_MapScripts::
+	.byte 0
+
+FireOpalCiudadObsidia_Mart_Clerk::
+	lock
+	faceplayer
+	message gText_HowMayIServeYou
+	waitmessage
+	pokemart FireOpalCiudadObsidia_Mart_Stock
+	msgbox gText_PleaseComeAgain, MSGBOX_DEFAULT
+	release
+	end
+
+	.align 2
+FireOpalCiudadObsidia_Mart_Stock:
+	.2byte ITEM_GREAT_BALL
+	.2byte ITEM_ULTRA_BALL
+	.2byte ITEM_HYPER_POTION
+	.2byte ITEM_MAX_POTION
+	.2byte ITEM_FULL_RESTORE
+	.2byte ITEM_FULL_HEAL
+	.2byte ITEM_REVIVE
+	.2byte ITEM_MAX_REPEL
+	.2byte ITEM_ESCAPE_ROPE
+	pokemartlistend
+
+FireOpalCiudadObsidia_Mart_Visitor::
+	msgbox FireOpalCiudadObsidia_Mart_Visitor_Text, MSGBOX_NPC
+	end
+
+FireOpalCiudadObsidia_Mart_Visitor_Text:
+	.string "Stock up before leaving town.\nDifferent ports and cities\lcarry different supplies.$"

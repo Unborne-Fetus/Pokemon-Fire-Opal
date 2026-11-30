@@ -349,6 +349,110 @@
       "y": 12,
       "respawn_map": "MAP_SIX_ISLAND_POKEMON_CENTER_1F",
       "respawn_npc": "LOCALID_SIX_ISLAND_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_PUEBLO_CANDELA",
+      "map": "MAP_FIRE_OPAL_PUEBLO_CANDELA",
+      "x": 27,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_PUEBLO_CANDELA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_PUEBLO_CANDELA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_OASIS_LUCERO",
+      "map": "MAP_FIRE_OPAL_OASIS_LUCERO",
+      "x": 28,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_OASIS_LUCERO_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_OASIS_LUCERO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_CIUDAD_ESPIGA",
+      "map": "MAP_FIRE_OPAL_CIUDAD_ESPIGA",
+      "x": 30,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_CIUDAD_ESPIGA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_SIERRA_NIVAL",
+      "map": "MAP_FIRE_OPAL_SIERRA_NIVAL",
+      "x": 29,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_SIERRA_NIVAL_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_SIERRA_NIVAL_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_CIUDAD_NEBLINA",
+      "map": "MAP_FIRE_OPAL_CIUDAD_NEBLINA",
+      "x": 29,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_CIUDAD_NEBLINA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_CIUDAD_NEBLINA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_CIUDAD_CANTERA",
+      "map": "MAP_FIRE_OPAL_CIUDAD_CANTERA",
+      "x": 32,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_CIUDAD_CANTERA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_CIUDAD_CANTERA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_BAHIA_DORADA",
+      "map": "MAP_FIRE_OPAL_BAHIA_DORADA",
+      "x": 31,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_BAHIA_DORADA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_BAHIA_DORADA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_PASO_VENTOSO",
+      "map": "MAP_FIRE_OPAL_PASO_VENTOSO",
+      "x": 13,
+      "y": 7,
+      "respawn_map": "MAP_FIRE_OPAL_PASO_VENTOSO_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_PASO_VENTOSO_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_PUERTO_ESTELA",
+      "map": "MAP_FIRE_OPAL_PUERTO_ESTELA",
+      "x": 31,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_PUERTO_ESTELA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_PUERTO_ESTELA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_ISLA_CORONA",
+      "map": "MAP_FIRE_OPAL_ISLA_CORONA",
+      "x": 39,
+      "y": 19,
+      "respawn_map": "MAP_FIRE_OPAL_ISLA_CORONA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_ISLA_CORONA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_PUERTO_VIGIA",
+      "map": "MAP_FIRE_OPAL_PUERTO_VIGIA",
+      "x": 4,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_PUERTO_VIGIA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_PUERTO_VIGIA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_CIUDAD_OBSIDIA",
+      "map": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA",
+      "x": 35,
+      "y": 8,
+      "respawn_map": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_CIUDAD_OBSIDIA_NURSE"
+    },
+    {
+      "id": "HEAL_LOCATION_FIRE_OPAL_ISLA_COBRIZA",
+      "map": "MAP_FIRE_OPAL_ISLA_COBRIZA",
+      "x": 39,
+      "y": 17,
+      "respawn_map": "MAP_FIRE_OPAL_ISLA_COBRIZA_POKEMON_CENTER_1F",
+      "respawn_npc": "LOCALID_FIRE_OPAL_ISLA_COBRIZA_NURSE"
     }
   ]
 }

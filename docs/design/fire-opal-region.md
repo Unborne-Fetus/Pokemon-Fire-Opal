@@ -102,3 +102,7 @@ The placement generator checks collision/elevation, keeps ferry arrivals and bor
 ## Transitional campaign entrance
 
 After receiving the running shoes, speak to the Littleroot town guide (the twin) to travel to Pueblo Candela. A sailor in Candela offers return travel. This preserves the original starter and Pokedex sequence until the custom opening is ready. It is a temporary access path, not the final narrative opening.
+
+## Town services pass
+
+Thirteen Pokemon Centers now have native nursing, PC access, local respawn registration and an upstairs rest lounge. Ten existing shop facades now lead to stocked marts. Their inventory expands across the planned campaign. All outdoor entrances reuse the original door behavior and have verified reachable approaches and reciprocal exits. The upstairs link rooms remain closed pending dedicated testing. Field medics remain available as a transitional service. Isla Laurel remains a sanctuary without commercial buildings.
