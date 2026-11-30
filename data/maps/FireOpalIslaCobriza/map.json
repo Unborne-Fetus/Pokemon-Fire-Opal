@@ -108,6 +108,13 @@
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_ISLA_COBRIZA_MART",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 14,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_ISLA_COBRIZA_RESIDENCE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

@@ -74,6 +74,13 @@
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_GYM",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 48,
+      "y": 8,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_RESIDENCE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

@@ -106,6 +106,13 @@
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUERTO_ESTELA_MART",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_PUERTO_ESTELA_RESIDENCE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

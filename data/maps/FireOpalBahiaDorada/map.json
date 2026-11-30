@@ -74,6 +74,13 @@
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_BAHIA_DORADA_GYM",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 39,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_BAHIA_DORADA_RESIDENCE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

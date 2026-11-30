@@ -1239,6 +1239,18 @@
     "FireOpalIslaCorona_LeagueRoom3",
     "FireOpalIslaCorona_LeagueRoom4",
     "FireOpalIslaCorona_LeagueRoom5",
-    "FireOpalPuebloCandela_ResearchLab"
+    "FireOpalPuebloCandela_ResearchLab",
+    "FireOpalPuebloCandela_Residence",
+    "FireOpalOasisLucero_Residence",
+    "FireOpalCiudadEspiga_Residence",
+    "FireOpalSierraNival_Residence",
+    "FireOpalCiudadNeblina_Residence",
+    "FireOpalCiudadCantera_Residence",
+    "FireOpalBahiaDorada_Residence",
+    "FireOpalPasoVentoso_Residence",
+    "FireOpalPuertoEstela_Residence",
+    "FireOpalPuertoVigia_Residence",
+    "FireOpalCiudadObsidia_Residence",
+    "FireOpalIslaCobriza_Residence"
   ]
 }

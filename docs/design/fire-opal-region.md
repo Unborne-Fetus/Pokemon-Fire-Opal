@@ -130,3 +130,7 @@ The League facade opens to a staffed lobby with healing, supplies and a registra
 ## Research station and story continuity
 
 Candela has a research lab with a local professor and researcher, explaining the regional challenge and the unusual energy readings. Its dialogue changes after the Estela briefing, Greevil victory and championship. Six existing guides now relay evolving story clues and post-story reactions. This is still a transitional opening following the existing starter sequence, not a replacement for that sequence.
+
+## First residential pass
+
+Twelve towns gain an accessible residential interior, using two native house layouts with 18 local residents and original dialogue about regional geography, crafts, Pokemon habitats and local life. Remaining sealed facades are reserved for later development. Existing map IDs and travel paths are preserved; runtime door testing is still required.
