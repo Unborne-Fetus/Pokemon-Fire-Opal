@@ -860,12 +860,23 @@
 #define TRAINER_BRENDAN_PLACEHOLDER         853
 #define TRAINER_MAY_PLACEHOLDER             854
 
-// NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 9 additional trainers before trainer flag space overflows
-//       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
-//       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
+#define TRAINER_FIRE_OPAL_ROUTE201 855
+#define TRAINER_FIRE_OPAL_ROUTE202 856
+#define TRAINER_FIRE_OPAL_ROUTE203 857
+#define TRAINER_FIRE_OPAL_ROUTE204 858
+#define TRAINER_FIRE_OPAL_ROUTE205 859
+#define TRAINER_FIRE_OPAL_ROUTE206 860
+#define TRAINER_FIRE_OPAL_ROUTE207 861
+#define TRAINER_FIRE_OPAL_ROUTE208 862
+#define TRAINER_FIRE_OPAL_ROUTE209 863
+#define TRAINER_FIRE_OPAL_ROUTE210 864
+#define TRAINER_FIRE_OPAL_ROUTE211 865
+#define TRAINER_FIRE_OPAL_ROUTE212 866
 
-#define TRAINERS_COUNT_EMERALD     855
-#define MAX_TRAINERS_COUNT_EMERALD 864
+// Fire Opal extra trainer flags use a separate reserved persistent range.
+#define TRAINERS_COUNT_EMERALD     867
+#define LEGACY_TRAINERS_COUNT_EMERALD 864
+#define MAX_TRAINERS_COUNT_EMERALD 928
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

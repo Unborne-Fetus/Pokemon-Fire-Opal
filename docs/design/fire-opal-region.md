@@ -106,3 +106,7 @@ After receiving the running shoes, speak to the Littleroot town guide (the twin)
 ## Town services pass
 
 Thirteen Pokemon Centers now have native nursing, PC access, local respawn registration and an upstairs rest lounge. Ten existing shop facades now lead to stocked marts. Their inventory expands across the planned campaign. All outdoor entrances reuse the original door behavior and have verified reachable approaches and reciprocal exits. The upstairs link rooms remain closed pending dedicated testing. Field medics remain available as a transitional service. Isla Laurel remains a sanctuary without commercial buildings.
+
+## Route trainers
+
+Twelve unique native trainer battles are placed along the regional routes with provisional level-scaled teams. Trainer defeat flags for IDs 864-927 use reserved persistent flags 0x4A0-0x4DF instead of shifting the original system flag block. Existing trainer IDs and save flag offsets remain unchanged; partner IDs are compiled using the updated capacity. Runtime save compatibility and battle testing are still required.

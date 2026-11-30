@@ -7,3 +7,17 @@ FireOpalRoute208_LocalGuide::
 
 FireOpalRoute208_LocalGuide_Text:
 	.string "Puerto Vigia is east. Ciudad\nObsidia is north. The\lvolcanic plateau lies ahead.$"
+
+FireOpalRoute208_TrainerBruno::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE208, FireOpalRoute208_TrainerBruno_Intro, FireOpalRoute208_TrainerBruno_Defeat
+	msgbox FireOpalRoute208_TrainerBruno_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute208_TrainerBruno_Intro:
+	.string "The volcanic rock here hides\nancient secrets.$"
+
+FireOpalRoute208_TrainerBruno_Defeat:
+	.string "My research needs more work!$"
+
+FireOpalRoute208_TrainerBruno_After:
+	.string "Obsidia is north of this\nplateau.$"

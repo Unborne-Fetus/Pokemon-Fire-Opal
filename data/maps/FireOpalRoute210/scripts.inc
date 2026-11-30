@@ -7,3 +7,17 @@ FireOpalRoute210_LocalGuide::
 
 FireOpalRoute210_LocalGuide_Text:
 	.string "This highland trail ends\nhere. Return south to Sierra\lNival when you are ready.$"
+
+FireOpalRoute210_TrainerPablo::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE210, FireOpalRoute210_TrainerPablo_Intro, FireOpalRoute210_TrainerPablo_Defeat
+	msgbox FireOpalRoute210_TrainerPablo_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute210_TrainerPablo_Intro:
+	.string "The best views are earned one\nstep at a time.$"
+
+FireOpalRoute210_TrainerPablo_Defeat:
+	.string "You earned that view!$"
+
+FireOpalRoute210_TrainerPablo_After:
+	.string "Return south to Nival when you\nare done.$"

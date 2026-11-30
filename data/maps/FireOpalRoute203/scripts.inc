@@ -7,3 +7,17 @@ FireOpalRoute203_LocalGuide::
 
 FireOpalRoute203_LocalGuide_Text:
 	.string "Nival is north. Neblina is\nsouth. The mountain trails\lhave sheltered resting\lplaces.$"
+
+FireOpalRoute203_TrainerDario::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE203, FireOpalRoute203_TrainerDario_Intro, FireOpalRoute203_TrainerDario_Defeat
+	msgbox FireOpalRoute203_TrainerDario_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute203_TrainerDario_Intro:
+	.string "The mountains teach patience.\nAre you ready?$"
+
+FireOpalRoute203_TrainerDario_Defeat:
+	.string "You climbed right past us!$"
+
+FireOpalRoute203_TrainerDario_After:
+	.string "The cold trails have some\nunusual Pokemon.$"

@@ -7,3 +7,17 @@ FireOpalRoute206_LocalGuide::
 
 FireOpalRoute206_LocalGuide_Text:
 	.string "Bahia Dorada is west. Paso\nVentoso is east. The winds\lgrow stronger near the pass.$"
+
+FireOpalRoute206_TrainerElena::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE206, FireOpalRoute206_TrainerElena_Intro, FireOpalRoute206_TrainerElena_Defeat
+	msgbox FireOpalRoute206_TrainerElena_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute206_TrainerElena_Intro:
+	.string "I train with the rhythm of the\nwaves.$"
+
+FireOpalRoute206_TrainerElena_Defeat:
+	.string "You broke our rhythm!$"
+
+FireOpalRoute206_TrainerElena_After:
+	.string "The winds grow strong near\nPaso Ventoso.$"
