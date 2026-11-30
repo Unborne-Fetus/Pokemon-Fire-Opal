@@ -73,6 +73,13 @@
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUEBLO_CANDELA_POKEMON_CENTER_1F",
       "dest_warp_id": "0"
+    },
+    {
+      "x": 15,
+      "y": 7,
+      "elevation": 0,
+      "dest_map": "MAP_FIRE_OPAL_PUEBLO_CANDELA_RESEARCH_LAB",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [],

@@ -2,11 +2,20 @@ FireOpalSierraNival_MapScripts::
 	.byte 0
 
 FireOpalSierraNival_LocalGuide::
-	msgbox FireOpalSierraNival_LocalGuide_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalSierraNival_LocalGuide_Updated
+	msgbox FireOpalSierraNival_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalSierraNival_LocalGuide_End
+
+FireOpalSierraNival_LocalGuide_Updated:
+	msgbox FireOpalSierraNival_LocalGuide_UpdatedText, MSGBOX_DEFAULT
+FireOpalSierraNival_LocalGuide_End:
+	release
 	end
 
 FireOpalSierraNival_LocalGuide_Text:
-	.string "Cold winds sweep through\nNival. Route 210 is a side\ltrail. Head south to\lNeblina.$"
+	.string "The cold winds are not the\nonly strange thing here.\lJessie asked about unusual\lshipments crossing the\lmountains. Neblina lies\lsouth.$"
 
 FireOpalSierraNival_FieldMedic::
 	lock
@@ -24,3 +33,6 @@ FireOpalSierraNival_FieldMedic_Ask:
 
 FireOpalSierraNival_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalSierraNival_LocalGuide_UpdatedText:
+	.string "The mountain stations report\nnormal readings again. Thank\lyou for protecting our\lregion.$"

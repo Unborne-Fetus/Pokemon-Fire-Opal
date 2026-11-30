@@ -2,11 +2,20 @@ FireOpalPuebloCandela_MapScripts::
 	.byte 0
 
 FireOpalPuebloCandela_LocalGuide::
-	msgbox FireOpalPuebloCandela_LocalGuide_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_ge VAR_FIRE_OPAL_LEAGUE_COUNT, 5, FireOpalPuebloCandela_LocalGuide_Updated
+	msgbox FireOpalPuebloCandela_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalPuebloCandela_LocalGuide_End
+
+FireOpalPuebloCandela_LocalGuide_Updated:
+	msgbox FireOpalPuebloCandela_LocalGuide_UpdatedText, MSGBOX_DEFAULT
+FireOpalPuebloCandela_LocalGuide_End:
+	release
 	end
 
 FireOpalPuebloCandela_LocalGuide_Text:
-	.string "Jessie: I came from Averra.\nI am searching for answers.\lFollow the coast to Oasis\lLucero.$"
+	.string "Jessie: I came from Averra.\nThe unusual energy readings\lhere remind me of home.\lVisit the research lab\lbefore you head north. I\lwill follow the coast.$"
 
 FireOpalPuebloCandela_FieldMedic::
 	lock
@@ -39,3 +48,6 @@ FireOpalPuebloCandela_ReturnFerry_End:
 
 FireOpalPuebloCandela_ReturnFerry_Text:
 	.string "Return to Littleroot Town?$"
+
+FireOpalPuebloCandela_LocalGuide_UpdatedText:
+	.string "Jessie: I heard the League\nhas a new Champion. Averra\lis still part of my past,\lbut Fire Opal has a future\lworth protecting.$"

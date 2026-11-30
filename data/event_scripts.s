@@ -1816,3 +1816,4 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/FireOpalIslaCorona_LeagueRoom3/scripts.inc"
 	.include "data/maps/FireOpalIslaCorona_LeagueRoom4/scripts.inc"
 	.include "data/maps/FireOpalIslaCorona_LeagueRoom5/scripts.inc"
+	.include "data/maps/FireOpalPuebloCandela_ResearchLab/scripts.inc"

@@ -2,11 +2,20 @@ FireOpalPasoVentoso_MapScripts::
 	.byte 0
 
 FireOpalPasoVentoso_LocalGuide::
-	msgbox FireOpalPasoVentoso_LocalGuide_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalPasoVentoso_LocalGuide_Updated
+	msgbox FireOpalPasoVentoso_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalPasoVentoso_LocalGuide_End
+
+FireOpalPasoVentoso_LocalGuide_Updated:
+	msgbox FireOpalPasoVentoso_LocalGuide_UpdatedText, MSGBOX_DEFAULT
+FireOpalPasoVentoso_LocalGuide_End:
+	release
 	end
 
 FireOpalPasoVentoso_LocalGuide_Text:
-	.string "Cargo ships have been\npassing at night. I saw one\lheading north to Estela.$"
+	.string "Jessie left a message:\nfollow the cargo ship to\lEstela. The harbor is north,\lbeyond Route 207.$"
 
 FireOpalPasoVentoso_FieldMedic::
 	lock
@@ -24,3 +33,6 @@ FireOpalPasoVentoso_FieldMedic_Ask:
 
 FireOpalPasoVentoso_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalPasoVentoso_LocalGuide_UpdatedText:
+	.string "The cargo routes are open\nagain. Estela is north on\lRoute 207.$"

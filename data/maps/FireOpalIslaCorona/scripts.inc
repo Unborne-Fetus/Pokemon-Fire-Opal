@@ -20,11 +20,20 @@ FireOpalIslaCorona_Ferry0_Text:
 	.string "Sail to Isla Laurel?$"
 
 FireOpalIslaCorona_LocalGuide::
-	msgbox FireOpalIslaCorona_LocalGuide_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_ge VAR_FIRE_OPAL_LEAGUE_COUNT, 5, FireOpalIslaCorona_LocalGuide_Updated
+	msgbox FireOpalIslaCorona_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalIslaCorona_LocalGuide_End
+
+FireOpalIslaCorona_LocalGuide_Updated:
+	msgbox FireOpalIslaCorona_LocalGuide_UpdatedText, MSGBOX_DEFAULT
+FireOpalIslaCorona_LocalGuide_End:
+	release
 	end
 
 FireOpalIslaCorona_LocalGuide_Text:
-	.string "The League is open!\nThe hall to the north\lwelcomes challengers who\lcompleted their journey.$"
+	.string "The League is open. The hall\nto the north awaits\lchallengers. Jessie sent\lword that they are cheering\lfor you.$"
 
 FireOpalIslaCorona_FieldMedic::
 	lock
@@ -42,3 +51,6 @@ FireOpalIslaCorona_FieldMedic_Ask:
 
 FireOpalIslaCorona_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalIslaCorona_LocalGuide_UpdatedText:
+	.string "The new Champion of Fire\nOpal! The island towns are\lcelebrating. Jessie has sent\ltheir thanks.$"

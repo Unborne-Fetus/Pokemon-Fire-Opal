@@ -2,11 +2,20 @@ FireOpalCiudadObsidia_MapScripts::
 	.byte 0
 
 FireOpalCiudadObsidia_LocalGuide::
-	msgbox FireOpalCiudadObsidia_LocalGuide_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalCiudadObsidia_LocalGuide_Updated
+	msgbox FireOpalCiudadObsidia_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalCiudadObsidia_LocalGuide_End
+
+FireOpalCiudadObsidia_LocalGuide_Updated:
+	msgbox FireOpalCiudadObsidia_LocalGuide_UpdatedText, MSGBOX_DEFAULT
+FireOpalCiudadObsidia_LocalGuide_End:
+	release
 	end
 
 FireOpalCiudadObsidia_LocalGuide_Text:
-	.string "The volcanic stone holds\ntraces of unusual energy.\lRoute 212 is a side trail\lnorth of town.$"
+	.string "Our researchers found the\nsame energy readings in the\lCobriza shipment. Earn your\lfinal badge, then return to\lVigia for the ferry.$"
 
 FireOpalCiudadObsidia_FieldMedic::
 	lock
@@ -24,3 +33,6 @@ FireOpalCiudadObsidia_FieldMedic_Ask:
 
 FireOpalCiudadObsidia_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalCiudadObsidia_LocalGuide_UpdatedText:
+	.string "The readings have\nstabilized. Route 212\lremains a good place to\lstudy the volcanic\lfoothills.$"

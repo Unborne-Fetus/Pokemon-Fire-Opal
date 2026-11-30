@@ -126,3 +126,7 @@ Ho-Oh is a provisional level-58 guardian pending the final box legendary selecti
 ## Corona League first pass
 
 The League facade opens to a staffed lobby with healing, supplies and a registrar. Five native-layout chambers contain four Elite Four members and Champion Valeria. An independent persistent checkpoint records each victory; the registrar resumes the next challenge, and every chamber has an exit to Corona. This is a checkpoint-style League, not yet a traditional uninterrupted gauntlet. The final battle records the regional champion state and shows a victory message; native Hall of Fame registration, rematches, original art and credits remain future work. All teams and names are provisional.
+
+## Research station and story continuity
+
+Candela has a research lab with a local professor and researcher, explaining the regional challenge and the unusual energy readings. Its dialogue changes after the Estela briefing, Greevil victory and championship. Six existing guides now relay evolving story clues and post-story reactions. This is still a transitional opening following the existing starter sequence, not a replacement for that sequence.

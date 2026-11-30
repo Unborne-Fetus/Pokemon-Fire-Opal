@@ -2,11 +2,20 @@ FireOpalCiudadCantera_MapScripts::
 	.byte 0
 
 FireOpalCiudadCantera_LocalGuide::
-	msgbox FireOpalCiudadCantera_LocalGuide_Text, MSGBOX_NPC
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalCiudadCantera_LocalGuide_Updated
+	msgbox FireOpalCiudadCantera_LocalGuide_Text, MSGBOX_DEFAULT
+	goto FireOpalCiudadCantera_LocalGuide_End
+
+FireOpalCiudadCantera_LocalGuide_Updated:
+	msgbox FireOpalCiudadCantera_LocalGuide_UpdatedText, MSGBOX_DEFAULT
+FireOpalCiudadCantera_LocalGuide_End:
+	release
 	end
 
 FireOpalCiudadCantera_LocalGuide_Text:
-	.string "Our builders carve pink\nstone. The coast is east,\lbeyond Route 205.$"
+	.string "Our builders carve pink\nstone. A traveler from\lAverra was asking about\lequipment headed to the\lcoast. Follow Route 205\least.$"
 
 FireOpalCiudadCantera_FieldMedic::
 	lock
@@ -24,3 +33,6 @@ FireOpalCiudadCantera_FieldMedic_Ask:
 
 FireOpalCiudadCantera_FieldMedic_Done:
 	.string "All your Pokemon are rested.\nTravel safely!$"
+
+FireOpalCiudadCantera_LocalGuide_UpdatedText:
+	.string "The artisans are preparing a\ncelebration for the island\lLeague. The coast is east on\lRoute 205.$"
