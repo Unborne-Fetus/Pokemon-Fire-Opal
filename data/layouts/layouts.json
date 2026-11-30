@@ -9689,7 +9689,7 @@
     },
     {
       "id": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA_CIPHER_WAREHOUSE",
-      "name": "FireOpalPuertoEstela_CipherWarehouse",
+      "name": "FireOpalPuertoEstela_CipherWarehouse_Layout",
       "width": 20,
       "height": 9,
       "primary_tileset": "gTileset_Building",
@@ -9700,7 +9700,7 @@
     },
     {
       "id": "LAYOUT_FIRE_OPAL_ISLA_COBRIZA_CIPHER_HEADQUARTERS",
-      "name": "FireOpalIslaCobriza_CipherHeadquarters",
+      "name": "FireOpalIslaCobriza_CipherHeadquarters_Layout",
       "width": 16,
       "height": 10,
       "primary_tileset": "gTileset_General",

@@ -55,7 +55,7 @@ FireOpalIslaCobriza_LocalGuide_End:
 	end
 
 FireOpalIslaCobriza_LocalGuide_Text:
-	.string "Cipher headquarters is here.\nSpeak with Jessie before\lconfronting Greevil.$"
+	.string "Cipher headquarters lies\nnortheast of the pier.\lSpeak with Jessie first.$"
 
 FireOpalIslaCobriza_FieldMedic::
 	lock
@@ -97,10 +97,10 @@ FireOpalIslaCobriza_StoryJessie_WaitText:
 	.string "We need to investigate the\nshipment at Puerto Estela\lfirst.$"
 
 FireOpalIslaCobriza_StoryJessie_Briefing:
-	.string "Jessie: The records led us\nhere. Greevil is nearby.\lI lost Averra to this same\lobsession. We must stop it\lfrom happening again.$"
+	.string "Jessie: The records led us\nhere. Greevil is in the\lbase northeast of the pier.\lI lost Averra to this same\lobsession. We must stop it\lfrom happening again.$"
 
 FireOpalIslaCobriza_StoryJessie_After:
-	.string "Jessie: If Greevil is beaten,\nwe can finally put this\lchapter behind us.$"
+	.string "Jessie: The headquarters\nis northeast of the pier.\lDefeat Greevil so we can\lput this chapter behind us.$"
 
 FireOpalIslaCobriza_Ferry1_StoryHold:
 	msgbox FireOpalIslaCobriza_Ferry1_StoryHoldText, MSGBOX_DEFAULT
@@ -155,7 +155,7 @@ FireOpalIslaCobriza_DirectionSign::
 	end
 
 FireOpalIslaCobriza_DirectionSign_Text:
-	.string "Isla Cobriza\nFerries: Vigia / Laurel\lRespect the island refuge$"
+	.string "Isla Cobriza\nNortheast: Cipher HQ\lFerries: Vigia / Laurel\lRespect the island refuge$"
 
 FireOpalIslaCobriza_LocalGuide_SafeText:
 	.string "The harbor is open again.\nThank you for helping us.$"

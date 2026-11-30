@@ -43,7 +43,7 @@ FireOpalPuertoEstela_LocalGuide_End:
 	end
 
 FireOpalPuertoEstela_LocalGuide_Text:
-	.string "The warehouse holds the\nmissing cargo records.\lSpeak with Jessie first.$"
+	.string "The cargo warehouse is\nnorth of this pier.\lSpeak with Jessie first.$"
 
 FireOpalPuertoEstela_FieldMedic::
 	lock
@@ -77,10 +77,10 @@ FireOpalPuertoEstela_StoryJessie_Repeat:
 	end
 
 FireOpalPuertoEstela_StoryJessie_Briefing:
-	.string "Jessie: Cipher is here.\nA courier has the shipment\lrecords. Stop the courier,\lthen we can follow the\ltrail to Cobriza.$"
+	.string "Jessie: Cipher is here.\nThe courier is inside the\lwarehouse north of the pier.\lRecover the records so we\lcan follow them to Cobriza.$"
 
 FireOpalPuertoEstela_StoryJessie_After:
-	.string "Jessie: Recover the records\nfrom the Cipher courier.\lThen take the ship to Vigia.$"
+	.string "Jessie: The warehouse is\nnorth of the pier. Recover\lthe records, then sail\lto Vigia.$"
 
 FireOpalPuertoEstela_Ferry0_StoryHold:
 	msgbox FireOpalPuertoEstela_Ferry0_StoryHoldText, MSGBOX_DEFAULT
@@ -142,7 +142,7 @@ FireOpalPuertoEstela_DirectionSign::
 	end
 
 FireOpalPuertoEstela_DirectionSign_Text:
-	.string "Puerto Estela\nSouth: Route 207\lEast: Route 211\lFerry: Puerto Vigia$"
+	.string "Puerto Estela\nNorth: Cipher warehouse\lSouth: Route 207\lEast: Route 211\lFerry: Puerto Vigia$"
 
 FireOpalPuertoEstela_LocalGuide_SafeText:
 	.string "The harbor is open again.\nThank you for helping us.$"
