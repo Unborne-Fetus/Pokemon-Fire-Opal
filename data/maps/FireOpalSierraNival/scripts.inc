@@ -36,3 +36,30 @@ FireOpalSierraNival_FieldMedic_Done:
 
 FireOpalSierraNival_LocalGuide_UpdatedText:
 	.string "The mountain stations report\nnormal readings again. Thank\lyou for protecting our\lregion.$"
+
+FireOpalSierraNival_JessieMeeting::
+	lock
+	faceplayer
+	goto_if_defeated TRAINER_FIRE_OPAL_GREEVIL, FireOpalSierraNival_JessieMeeting_After
+	goto_if_ge VAR_FIRE_OPAL_GYM_COUNT, 3, FireOpalSierraNival_JessieMeeting_Ready
+	msgbox FireOpalSierraNival_JessieMeeting_EarlyText, MSGBOX_DEFAULT
+	goto FireOpalSierraNival_JessieMeeting_End
+
+FireOpalSierraNival_JessieMeeting_Ready:
+	msgbox FireOpalSierraNival_JessieMeeting_ReadyText, MSGBOX_DEFAULT
+	goto FireOpalSierraNival_JessieMeeting_End
+
+FireOpalSierraNival_JessieMeeting_After:
+	msgbox FireOpalSierraNival_JessieMeeting_AfterText, MSGBOX_DEFAULT
+FireOpalSierraNival_JessieMeeting_End:
+	release
+	end
+
+FireOpalSierraNival_JessieMeeting_EarlyText:
+	.string "Jessie: The field station\ntracked a signal through\lthese mountains. I\lrecognized it from Averra. I\lwant proof before we act.$"
+
+FireOpalSierraNival_JessieMeeting_ReadyText:
+	.string "Jessie: You earned the Frost\nBadge! I will investigate\lthe cargo records. Follow\lthe road south to Neblina.$"
+
+FireOpalSierraNival_JessieMeeting_AfterText:
+	.string "Jessie: The mountain\nreadings are quiet again.\lThank you for seeing this\lthrough.$"

@@ -146,3 +146,7 @@ Seven independent corridor layouts replace the shared Rustboro layout; Cantera r
 ## Regional field survey
 
 The Candela researcher checks victories against the four side-route trainers (209-212), gives directions to the next undefeated trainer, and awards three Rare Candies once all four are defeated. A full bag leaves the reward available for retry. The quest is optional and does not gate the main campaign.
+
+## Mid-campaign Jessie meetings
+
+Two optional meetings at Sierra Nival and Paso Ventoso connect Averra, the research lab readings and the cargo investigation before Estela. Dialogue adapts to the local badge milestone and Greevil victory. No new flags or mandatory barriers are introduced; both placements preserve walking connectivity. Existing sprites are temporary.
