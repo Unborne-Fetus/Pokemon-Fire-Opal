@@ -41,6 +41,28 @@ const struct Tileset gTileset_General =
     .callback = InitTilesetAnim_General,
 };
 
+const struct Tileset gTileset_FireOpalVolcanic =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_FireOpalVolcanic,
+    .palettes = gTilesetPalettes_FireOpalVolcanic,
+    .metatiles = gMetatiles_FireOpalVolcanic,
+    .metatileAttributes = gMetatileAttributes_FireOpalVolcanic,
+    .callback = InitTilesetAnim_General,
+};
+
+const struct Tileset gTileset_FireOpalCanyon =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_FireOpalCanyon,
+    .palettes = gTilesetPalettes_FireOpalCanyon,
+    .metatiles = gMetatiles_FireOpalCanyon,
+    .metatileAttributes = gMetatileAttributes_FireOpalCanyon,
+    .callback = InitTilesetAnim_General,
+};
+
 const struct Tileset gTileset_FireOpalHighland =
 {
     .isCompressed = TRUE,
