@@ -174,3 +174,5 @@ Candela, Nival, Ventoso, Estela and Cobriza now acknowledge completed story mile
 ## Local shop character
 
 All ten regional Mart visitors now offer area-specific advice. Nival carries Ice Heals, Cantera carries Burn Heals, and Dorada carries Net Balls. Existing inventory, prices and unlock requirements are unchanged; the additions are standard consumables.
+
+Estela and Cobriza residential dialogue also changes after the courier and Greevil battles, with no new progression conditions.
