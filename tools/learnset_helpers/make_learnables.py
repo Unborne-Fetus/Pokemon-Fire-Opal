@@ -16,7 +16,7 @@ import sys
 
 
 def from_single(fname: pathlib.Path) -> dict[str, set[str]]:
-    with open(fname, "r") as fp:
+    with open(fname, "r", encoding="utf-8") as fp:
         return {
             species: set([level_up["Move"] for level_up in by_method["LevelMoves"]])
             | set([move for move in by_method["TMMoves"]])
@@ -32,7 +32,7 @@ def from_batch(dir: pathlib.Path) -> dict[str, set[str]]:
             species: acc.get(species, set()) | single.get(species, set())
             for species in acc.keys() | single.keys()
         },
-        map(from_single, dir.glob("*.json")),
+        map(from_single, sorted(dir.glob("*.json"))),
         {},
     )
 
@@ -54,8 +54,9 @@ def main():
         species: list(sorted(learnables))
         for species, learnables in from_batch(INPUTS_DIR).items()
     }
-    with open(OUTPUT_FILE, "w") as fp:
-        json.dump(batch, fp, indent=2)
+    with open(OUTPUT_FILE, "w", encoding="utf-8", newline="\n") as fp:
+        json.dump(batch, fp, indent=2, sort_keys=True)
+        fp.write("\n")
 
 
 if __name__ == "__main__":

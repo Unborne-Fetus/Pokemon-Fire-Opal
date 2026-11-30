@@ -1,0 +1,44 @@
+name: Build Fire Opal GBA
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fire-opal-gba-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-gba:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install build dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3
+      - name: Verify reproducible learnables
+        run: |
+          python3 tools/learnset_helpers/make_learnables.py tools/learnset_helpers/porymoves_files "$RUNNER_TEMP/all_learnables.json"
+          cmp src/data/pokemon/all_learnables.json "$RUNNER_TEMP/all_learnables.json"
+      - name: Compile GBA
+        run: make -j"$(nproc)" -O all
+      - name: Verify ROM and record checksum
+        run: |
+          test -s "Pokemon Fire Opal.gba"
+          test "$(stat -c%s 'Pokemon Fire Opal.gba')" -le 33554432
+          sha256sum "Pokemon Fire Opal.gba" > "Pokemon Fire Opal.gba.sha256"
+      - name: Upload GBA build
+        uses: actions/upload-artifact@v4
+        with:
+          name: Pokemon-Fire-Opal-GBA
+          path: |
+            Pokemon Fire Opal.gba
+            Pokemon Fire Opal.gba.sha256
+          if-no-files-found: error
+          retention-days: 14
