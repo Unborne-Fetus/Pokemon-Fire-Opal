@@ -9,6 +9,9 @@ const u16 gMetatileAttributes_SecretBaseSecondary[] = INCBIN_U16("data/tilesets/
 const u16 gMetatiles_General[] = INCBIN_U16("data/tilesets/primary/general/metatiles.bin");
 const u16 gMetatileAttributes_General[] = INCBIN_U16("data/tilesets/primary/general/metatile_attributes.bin");
 
+const u16 gMetatiles_FireOpalCoast[] = INCBIN_U16("data/tilesets/primary/fire_opal_coast/metatiles.bin");
+const u16 gMetatileAttributes_FireOpalCoast[] = INCBIN_U16("data/tilesets/primary/fire_opal_coast/metatile_attributes.bin");
+
 const u16 gMetatiles_FireOpalVolcanic[] = INCBIN_U16("data/tilesets/primary/fire_opal_volcanic/metatiles.bin");
 const u16 gMetatileAttributes_FireOpalVolcanic[] = INCBIN_U16("data/tilesets/primary/fire_opal_volcanic/metatile_attributes.bin");
 

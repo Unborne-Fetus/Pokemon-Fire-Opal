@@ -41,6 +41,17 @@ const struct Tileset gTileset_General =
     .callback = InitTilesetAnim_General,
 };
 
+const struct Tileset gTileset_FireOpalCoast =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_FireOpalCoast,
+    .palettes = gTilesetPalettes_FireOpalCoast,
+    .metatiles = gMetatiles_FireOpalCoast,
+    .metatileAttributes = gMetatileAttributes_FireOpalCoast,
+    .callback = InitTilesetAnim_General,
+};
+
 const struct Tileset gTileset_FireOpalVolcanic =
 {
     .isCompressed = TRUE,

@@ -18,7 +18,7 @@ outdoor_names=['FireOpalBahiaDorada', 'FireOpalCiudadCantera', 'FireOpalCiudadEs
 assert set(outdoor_names)<=set(names)
 for i,n in enumerate(n for n in names if n in outdoor_names):
     m=json.loads((M/n/"map.json").read_text(encoding="utf-8"));l=ls[m["layout"]];w,h=l["width"],l["height"];sec=r/"data/tilesets/secondary"/syms[l["secondary_tileset"].removeprefix("gTileset_")]
-    pri_dir=r/"data/tilesets/primary"/{"gTileset_General":"general","gTileset_FireOpalHighland":"fire_opal_highland","gTileset_FireOpalCanyon":"fire_opal_canyon","gTileset_FireOpalVolcanic":"fire_opal_volcanic"}[l["primary_tileset"]]
+    pri_dir=r/"data/tilesets/primary"/{"gTileset_General":"general","gTileset_FireOpalHighland":"fire_opal_highland","gTileset_FireOpalCanyon":"fire_opal_canyon","gTileset_FireOpalCoast":"fire_opal_coast","gTileset_FireOpalVolcanic":"fire_opal_volcanic"}[l["primary_tileset"]]
     primary=readtiles(pri_dir);pmet=words(pri_dir/"metatiles.bin");pp=palettes(pri_dir)
     second=readtiles(sec);smet=words(sec/"metatiles.bin");pal=pp[:6]+palettes(sec)[6:];cache={}
     def render(k):
