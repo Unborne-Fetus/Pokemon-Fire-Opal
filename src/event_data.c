@@ -1,6 +1,7 @@
 #include "global.h"
 #include "event_data.h"
 #include "pokedex.h"
+#include "constants/maps.h"
 
 #define SPECIAL_FLAGS_SIZE  (NUM_SPECIAL_FLAGS / 8)  // 8 flags per byte
 #define TEMP_FLAGS_SIZE     (NUM_TEMP_FLAGS / 8)
@@ -47,6 +48,37 @@ const u16 gBadgeFlags[NUM_BADGES] =
     FLAG_BADGE07_GET,
     FLAG_BADGE08_GET,
 };
+
+// Region-local progression must never set the legacy Hoenn quest flags.
+bool32 IsFireOpalRegion(void)
+{
+#if defined(EMERALD)
+    return gSaveBlock1Ptr != NULL
+        && gSaveBlock1Ptr->location.mapGroup == MAP_GROUP(MAP_FIRE_OPAL_PUEBLO_CANDELA);
+#else
+    return FALSE;
+#endif
+}
+
+bool32 HasActiveRegionBadge(u32 badgeIndex)
+{
+    if (badgeIndex >= NUM_BADGES)
+        return FALSE;
+#if defined(EMERALD)
+    if (IsFireOpalRegion())
+        return VarGet(VAR_FIRE_OPAL_GYM_COUNT) > badgeIndex;
+#endif
+    return FlagGet(gBadgeFlags[badgeIndex]);
+}
+
+u32 GetActiveRegionBadgeCount(void)
+{
+    u32 count = 0;
+    for (u32 i = 0; i < NUM_BADGES; i++)
+        if (HasActiveRegionBadge(i))
+            count++;
+    return count;
+}
 
 void InitEventData(void)
 {

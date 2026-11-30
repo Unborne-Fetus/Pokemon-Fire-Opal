@@ -24,6 +24,16 @@ u32 GetCurrentLevelCap(void)
 
     if (B_LEVEL_CAP_TYPE == LEVEL_CAP_FLAG_LIST)
     {
+#if defined(EMERALD)
+        if (IsFireOpalRegion())
+        {
+            // Two levels above the next regional leader's ace; League ace is 68.
+            static const u8 sFireOpalCaps[NUM_BADGES + 1] = {12, 18, 25, 30, 36, 42, 47, 54, 70};
+            if (VarGet(VAR_FIRE_OPAL_LEAGUE_COUNT) >= 5)
+                return MAX_LEVEL;
+            return sFireOpalCaps[GetActiveRegionBadgeCount()];
+        }
+#endif
         for (i = 0; i < ARRAY_COUNT(sLevelCapFlagMap); i++)
         {
             if (!FlagGet(sLevelCapFlagMap[i][0]))
@@ -99,6 +109,10 @@ u32 GetCurrentEVCap(void)
 
     if (B_EV_CAP_TYPE == EV_CAP_FLAG_LIST)
     {
+#if defined(EMERALD)
+        if (IsFireOpalRegion())
+            return sEvCapFlagMap[GetActiveRegionBadgeCount()][1];
+#endif
         for (u32 evCap = 0; evCap < ARRAY_COUNT(sEvCapFlagMap); evCap++)
         {
             if (!FlagGet(sEvCapFlagMap[evCap][0]))
