@@ -28,3 +28,24 @@ FireOpalRoute208_DirectionSign::
 
 FireOpalRoute208_DirectionSign_Text:
 	.string "Route 208\nEast: Puerto Vigia\lNorth: Ciudad Obsidia$"
+
+FireOpalRoute208_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE208_EXPLORER, FireOpalRoute208_Explorer_Intro, FireOpalRoute208_Explorer_Defeat
+	msgbox FireOpalRoute208_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute208_Explorer_Intro:
+	.string "I collect unusual stones.\nMy team likes this terrain!$"
+
+FireOpalRoute208_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute208_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute208_Landmark::
+	msgbox FireOpalRoute208_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute208_Landmark_Text:
+	.string "Obsidian Pass\nDark stones along the trail\lhint at the volcanic past.$"

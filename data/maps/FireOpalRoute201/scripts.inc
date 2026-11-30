@@ -28,3 +28,24 @@ FireOpalRoute201_DirectionSign::
 
 FireOpalRoute201_DirectionSign_Text:
 	.string "Route 201\nSouth: Pueblo Candela\lNorth: Oasis Lucero$"
+
+FireOpalRoute201_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE201_EXPLORER, FireOpalRoute201_Explorer_Intro, FireOpalRoute201_Explorer_Defeat
+	msgbox FireOpalRoute201_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute201_Explorer_Intro:
+	.string "I camp beside the canyon.\nCare for a friendly match?$"
+
+FireOpalRoute201_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute201_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute201_Landmark::
+	msgbox FireOpalRoute201_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute201_Landmark_Text:
+	.string "Cactus Bend\nThe shaded bend shelters\lPokemon from the midday sun.$"

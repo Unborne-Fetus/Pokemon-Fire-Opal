@@ -28,3 +28,24 @@ FireOpalRoute207_DirectionSign::
 
 FireOpalRoute207_DirectionSign_Text:
 	.string "Route 207\nSouth: Paso Ventoso\lNorth: Puerto Estela$"
+
+FireOpalRoute207_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE207_EXPLORER, FireOpalRoute207_Explorer_Intro, FireOpalRoute207_Explorer_Defeat
+	msgbox FireOpalRoute207_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute207_Explorer_Intro:
+	.string "My partners love the woods.\nCan you match their speed?$"
+
+FireOpalRoute207_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute207_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute207_Landmark::
+	msgbox FireOpalRoute207_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute207_Landmark_Text:
+	.string "Windwood Grove\nTravelers rest here before\lcontinuing to Puerto Estela.$"

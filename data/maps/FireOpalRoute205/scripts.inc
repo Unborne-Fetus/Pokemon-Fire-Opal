@@ -28,3 +28,24 @@ FireOpalRoute205_DirectionSign::
 
 FireOpalRoute205_DirectionSign_Text:
 	.string "Route 205\nWest: Ciudad Cantera\lEast: Bahia Dorada$"
+
+FireOpalRoute205_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE205_EXPLORER, FireOpalRoute205_Explorer_Intro, FireOpalRoute205_Explorer_Defeat
+	msgbox FireOpalRoute205_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute205_Explorer_Intro:
+	.string "We train on rocky trails.\nCan you keep your footing?$"
+
+FireOpalRoute205_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute205_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute205_Landmark::
+	msgbox FireOpalRoute205_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute205_Landmark_Text:
+	.string "Cantera Ridge\nThe ridge overlooks the\lroad down to Bahia Dorada.$"

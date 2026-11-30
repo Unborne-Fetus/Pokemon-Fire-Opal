@@ -28,3 +28,24 @@ FireOpalRoute211_DirectionSign::
 
 FireOpalRoute211_DirectionSign_Text:
 	.string "Route 211\nWest: Puerto Estela$"
+
+FireOpalRoute211_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE211_EXPLORER, FireOpalRoute211_Explorer_Intro, FireOpalRoute211_Explorer_Defeat
+	msgbox FireOpalRoute211_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute211_Explorer_Intro:
+	.string "I look for unusual plants.\nMy team can teach you a lot!$"
+
+FireOpalRoute211_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute211_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute211_Landmark::
+	msgbox FireOpalRoute211_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute211_Landmark_Text:
+	.string "Estela Woodland\nThe old woodland trail\lends in a secluded clearing.$"

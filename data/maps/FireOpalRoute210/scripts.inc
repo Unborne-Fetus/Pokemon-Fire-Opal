@@ -28,3 +28,24 @@ FireOpalRoute210_DirectionSign::
 
 FireOpalRoute210_DirectionSign_Text:
 	.string "Route 210\nSouth: Sierra Nival$"
+
+FireOpalRoute210_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE210_EXPLORER, FireOpalRoute210_Explorer_Intro, FireOpalRoute210_Explorer_Defeat
+	msgbox FireOpalRoute210_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute210_Explorer_Intro:
+	.string "The air is cooler up here.\nMy team is used to it!$"
+
+FireOpalRoute210_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute210_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute210_Landmark::
+	msgbox FireOpalRoute210_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute210_Landmark_Text:
+	.string "Highland Lookout\nThis quiet path ends here.\lSierra Nival lies south.$"

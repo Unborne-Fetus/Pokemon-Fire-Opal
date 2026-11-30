@@ -28,3 +28,24 @@ FireOpalRoute206_DirectionSign::
 
 FireOpalRoute206_DirectionSign_Text:
 	.string "Route 206\nWest: Bahia Dorada\lEast: Paso Ventoso$"
+
+FireOpalRoute206_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE206_EXPLORER, FireOpalRoute206_Explorer_Intro, FireOpalRoute206_Explorer_Defeat
+	msgbox FireOpalRoute206_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute206_Explorer_Intro:
+	.string "The sea is calm today.\nTime for a battle on land!$"
+
+FireOpalRoute206_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute206_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute206_Landmark::
+	msgbox FireOpalRoute206_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute206_Landmark_Text:
+	.string "Golden Dunes\nThe grass behind the beach\lhelps hold the dunes in place.$"

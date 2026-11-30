@@ -28,3 +28,24 @@ FireOpalRoute212_DirectionSign::
 
 FireOpalRoute212_DirectionSign_Text:
 	.string "Route 212\nSouth: Ciudad Obsidia$"
+
+FireOpalRoute212_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE212_EXPLORER, FireOpalRoute212_Explorer_Intro, FireOpalRoute212_Explorer_Defeat
+	msgbox FireOpalRoute212_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute212_Explorer_Intro:
+	.string "Volcanic stones fascinate me.\nMy team has adapted to them!$"
+
+FireOpalRoute212_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute212_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute212_Landmark::
+	msgbox FireOpalRoute212_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute212_Landmark_Text:
+	.string "Cinder Lookout\nThe foothill trail ends here.\lObsidia lies to the south.$"

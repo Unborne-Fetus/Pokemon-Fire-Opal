@@ -28,3 +28,24 @@ FireOpalRoute202_DirectionSign::
 
 FireOpalRoute202_DirectionSign_Text:
 	.string "Route 202\nWest: Ciudad Espiga\lEast: Sierra Nival$"
+
+FireOpalRoute202_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE202_EXPLORER, FireOpalRoute202_Explorer_Intro, FireOpalRoute202_Explorer_Defeat
+	msgbox FireOpalRoute202_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute202_Explorer_Intro:
+	.string "My partners help on the farm.\nThey have plenty of energy!$"
+
+FireOpalRoute202_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute202_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute202_Landmark::
+	msgbox FireOpalRoute202_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute202_Landmark_Text:
+	.string "Orchard Lane\nThe fields supply Espiga\lwith food and berries.$"

@@ -28,3 +28,24 @@ FireOpalRoute203_DirectionSign::
 
 FireOpalRoute203_DirectionSign_Text:
 	.string "Route 203\nNorth: Sierra Nival\lSouth: Ciudad Neblina$"
+
+FireOpalRoute203_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE203_EXPLORER, FireOpalRoute203_Explorer_Intro, FireOpalRoute203_Explorer_Defeat
+	msgbox FireOpalRoute203_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute203_Explorer_Intro:
+	.string "We came to see the peaks.\nHow about a warm-up battle?$"
+
+FireOpalRoute203_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute203_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute203_Landmark::
+	msgbox FireOpalRoute203_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute203_Landmark_Text:
+	.string "Nival Overlook\nThe sheltered trail offers\la view of the highlands.$"

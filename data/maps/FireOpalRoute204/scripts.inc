@@ -28,3 +28,24 @@ FireOpalRoute204_DirectionSign::
 
 FireOpalRoute204_DirectionSign_Text:
 	.string "Route 204\nNorth: Ciudad Neblina\lSouth: Ciudad Cantera$"
+
+FireOpalRoute204_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE204_EXPLORER, FireOpalRoute204_Explorer_Intro, FireOpalRoute204_Explorer_Defeat
+	msgbox FireOpalRoute204_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute204_Explorer_Intro:
+	.string "I watch the forest insects.\nLet me show you my partners!$"
+
+FireOpalRoute204_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute204_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute204_Landmark::
+	msgbox FireOpalRoute204_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute204_Landmark_Text:
+	.string "Mistwood Clearing\nWildflowers grow here\lbeneath the forest canopy.$"

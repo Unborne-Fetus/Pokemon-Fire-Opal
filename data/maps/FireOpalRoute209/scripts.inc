@@ -28,3 +28,24 @@ FireOpalRoute209_DirectionSign::
 
 FireOpalRoute209_DirectionSign_Text:
 	.string "Route 209\nEast: Pueblo Candela$"
+
+FireOpalRoute209_Explorer::
+	trainerbattle_single TRAINER_FIRE_OPAL_ROUTE209_EXPLORER, FireOpalRoute209_Explorer_Intro, FireOpalRoute209_Explorer_Defeat
+	msgbox FireOpalRoute209_Explorer_After, MSGBOX_AUTOCLOSE
+	end
+
+FireOpalRoute209_Explorer_Intro:
+	.string "I came to watch the waves.\nWould you like to battle?$"
+
+FireOpalRoute209_Explorer_Defeat:
+	.string "That was a great match!$"
+
+FireOpalRoute209_Explorer_After:
+	.string "Enjoy the rest of the trail!$"
+
+FireOpalRoute209_Landmark::
+	msgbox FireOpalRoute209_Landmark_Text, MSGBOX_SIGN
+	end
+
+FireOpalRoute209_Landmark_Text:
+	.string "Candela Cove\nA sheltered beach lies\lbeyond the dunes.$"
