@@ -9,7 +9,7 @@ def palettes(d):
     return [[tuple(map(int,x.split())) for x in (d/"palettes"/f"{i:02}.pal").read_text().splitlines()[3:19]] for i in range(16)]
 def readtiles(d):
     im=Image.open(d/"tiles.png");assert im.mode=="P",(d,im.mode);w,h=im.size
-    return [list(im.crop((x,y,x+8,y+8)).getdata()) for y in range(0,h,8) for x in range(0,w,8)]
+    return [list(im.crop((x,y,x+8,y+8)).tobytes()) for y in range(0,h,8) for x in range(0,w,8)]
 general=r/"data/tilesets/primary/general";primary=readtiles(general);pmet=words(general/"metatiles.bin");pp=palettes(general)
 syms={"Petalburg":"petalburg","Lavaridge":"lavaridge","Mauville":"mauville","Fallarbor":"fallarbor","Rustboro":"rustboro","Lilycove":"lilycove","Slateport":"slateport","Fortree":"fortree","EverGrande":"ever_grande"}
 out=r/"fire-opal-map-previews";out.mkdir(exist_ok=True)

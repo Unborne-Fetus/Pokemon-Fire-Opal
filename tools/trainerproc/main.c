@@ -408,16 +408,12 @@ static bool match_eol(struct Parser *p)
     unsigned char c;
 
     skip_whitespace(&p_);
-    for (;;)
-    {
-        if (!pop_char(&p_, &c))
-            return false;
-
-        if (c == '\n')
-            break;
-        else
-            return false;
-    }
+    if (!pop_char(&p_, &c))
+        return false;
+    if (c == '\r' && !pop_char(&p_, &c))
+        return false;
+    if (c != '\n')
+        return false;
 
     *p = p_;
     return true;
