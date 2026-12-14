@@ -190,3 +190,7 @@ The Estela warehouse entrance is north of the pier at (20, 7); Cobriza headquart
 ## Route surface finish
 
 Routes 201–212 now use region-tinted surface details to break up repeated ground tiles. The desert, shoreline, farm, forest, mountain, snow, and volcanic routes use differently oriented patterns. The pass keeps changes away from map joins and event approaches and checks that each replacement has identical metatile attributes, collision, and elevation. The 12 layouts retain their original paths, encounters, events, and connections.
+
+## Route scenery pass
+
+The second environment pass composes terrain around specific landmarks instead of scattering isolated details: dry washes, sheltered forest turnouts, shaded moss around Estela Woodland, brighter snow clearings, and ash-colored volcanic ground. Coastal foam stays on contiguous water tiles rather than creating detached details on the beach. Native edge metatiles soften trail and shoreline seams. The pass leaves collision, exits, encounter patches, objects, scripts, town layouts, and progression unchanged. The Route Overview shows the actual map tile render, not an illustration.
