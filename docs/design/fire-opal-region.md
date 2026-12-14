@@ -186,3 +186,7 @@ Each regional gym has one optional practice trainer with a type-matched two-Poke
 The Estela courier and Cobriza Greevil encounters move into dedicated accessible facilities. Existing battle IDs, briefing requirements and ferry gates remain intact; both interiors have reciprocal exits and an optional records researcher. Native facility graphics are reused with independent layouts and unused stairs sealed.
 
 The Estela warehouse entrance is north of the pier at (20, 7); Cobriza headquarters is northeast of the pier at (32, 8). Local guides, Jessie and direction signs identify these destinations.
+
+## Route surface finish
+
+Routes 201–212 now use region-tinted surface details to break up repeated ground tiles. The desert, shoreline, farm, forest, mountain, snow, and volcanic routes use differently oriented patterns. The pass keeps changes away from map joins and event approaches and checks that each replacement has identical metatile attributes, collision, and elevation. The 12 layouts retain their original paths, encounters, events, and connections.
