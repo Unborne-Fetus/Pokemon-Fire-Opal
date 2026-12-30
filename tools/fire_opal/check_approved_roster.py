@@ -113,8 +113,18 @@ assert cantera.index('setvar VAR_FIRE_OPAL_GYM_COUNT, 5') < cantera.index('call 
 assert 'checkitem ITEM_HM_SURF, 1' in cantera and 'checkitemspace ITEM_HM_SURF, 1' in cantera and cantera.count('giveitem ITEM_HM_SURF')==1
 # Preserve normal native evolutionary requirements; supply all special-item evolution routes locally.
 obsidia=(ROOT/'data/maps/FireOpalCiudadObsidia_Mart/scripts.inc').read_text()
+item_config=(ROOT/'include/config/item.h').read_text()
+item_data=(ROOT/'src/data/items.h').read_text()
+assert re.search(r'#define I_USE_EVO_HELD_ITEMS_FROM_BAG\s+TRUE',item_config)
+assert re.search(r'#if I_USE_EVO_HELD_ITEMS_FROM_BAG == TRUE.*?#define EVO_HELD_ITEM_FIELD_FUNC ItemUseOutOfBattle_EvolutionStone',item_data,re.S)
 for item in manifest['evolution_items']:
     assert obsidia.count('.2byte '+item+'\n')==1 and item in sources
+    block=re.search(r'\['+item+r'\]\s*=\s*\{(.*?)\n    \},',item_data,re.S)
+    assert block and ('.fieldUseFunc = ItemUseOutOfBattle_EvolutionStone' in block[1] or '.fieldUseFunc = EVO_HELD_ITEM_FIELD_FUNC' in block[1])
+for earlier,item,result in [('SEADRA','DRAGON_SCALE','KINGDRA'),('MAGMAR','MAGMARIZER','MAGMORTAR'),('DUSCLOPS','REAPER_CLOTH','DUSKNOIR'),('LAMPENT','DUSK_STONE','CHANDELURE'),('SUNKERN','SUN_STONE','SUNFLORA')]:
+    block=re.search(r'\[SPECIES_'+earlier+r'\]\s*=\s*(.*?)(?=\n\s*\[SPECIES_|\Z)',sources,re.S)
+    assert block and f'EVO_ITEM, ITEM_{item}, SPECIES_{result}' in block[1]
+assert 'EVO_ITEM, ITEM_SHINY_STONE, SPECIES_FLORGES_ ##FORM' in sources
 learn=(ROOT/'src/data/pokemon/level_up_learnsets/gen_9.h').read_text()
 for species,move in [('Steenee','STOMP'),('Clobbopus','TAUNT')]:
     assert re.search(r's'+species+r'LevelUpLearnset\[\].*?MOVE_'+move,learn,re.S)
