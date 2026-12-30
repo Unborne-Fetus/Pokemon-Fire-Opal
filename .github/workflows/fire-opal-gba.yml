@@ -2,7 +2,7 @@ name: Build Fire Opal GBA
 
 on:
   push:
-    branches: [master, fire-opal-regional-badge-fixes, fire-opal-approved-roster]
+    branches: [master, fire-opal-regional-badge-fixes, fire-opal-approved-roster, fire-opal-roster-only]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
         run: |
           python3 tools/fire_opal/check_badge_displays.py
           python3 tools/fire_opal/check_region_progression.py
-          python3 tools/fire_opal/check_approved_roster.py
+          python3 tools/fire_opal/check_roster_only.py
       - name: Verify reproducible learnables
         run: |
           python3 tools/learnset_helpers/make_learnables.py tools/learnset_helpers/porymoves_files "$RUNNER_TEMP/all_learnables.json"

@@ -32,7 +32,7 @@ FireOpalCiudadObsidia_Gym_Leader_WaitText:
 	.string "Challenge the previous\nregional Gym before facing\lme.$"
 
 FireOpalCiudadObsidia_Gym_Leader_Intro:
-	.string "SANTIAGO: Welcome! My Steel\nteam is ready. Show me what\lyour journey has taught you.$"
+	.string "SANTIAGO: Welcome! My armored\nteam is ready. Show me what\lyour journey has taught you.$"
 
 FireOpalCiudadObsidia_Gym_Leader_Defeat:
 	.string "Your team has earned my\nrespect.$"
@@ -48,7 +48,7 @@ FireOpalCiudadObsidia_Gym_Guide::
 	end
 
 FireOpalCiudadObsidia_Gym_GuideText:
-	.string "This is the Steel Gym. Leader\nSANTIAGO awaits at the far\lend.$"
+	.string "This is the Armor Gym. Leader\nSANTIAGO awaits at the far\lend.$"
 
 FireOpalCiudadObsidia_Gym_PracticeTrainer::
 	lock
@@ -85,4 +85,4 @@ FireOpalCiudadObsidia_Gym_PracticeTrainer_Defeat:
 	.string "Nice work!$"
 
 FireOpalCiudadObsidia_Gym_PracticeTrainer_Hint:
-	.string "Steel can be challenged\nwith Fire or Fighting.$"
+	.string "Armored Pokemon can be\nchallenged with Fighting.$"

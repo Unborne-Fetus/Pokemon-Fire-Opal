@@ -1,4 +1,5 @@
 #include "global.h"
+#include "fire_opal_roster.h"
 #include "malloc.h"
 #include "apprentice.h"
 #include "battle.h"
@@ -3322,6 +3323,16 @@ const struct Evolution *GetSpeciesEvolutions(enum Species species)
     const struct Evolution *evolutions = gSpeciesInfo[SanitizeSpeciesId(species)].evolutions;
     if (evolutions == NULL)
         return gSpeciesInfo[SPECIES_NONE].evolutions;
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    // No evolution target in the current approved roster; keep the original tables for future rosters.
+    bool32 approvedTarget = FALSE;
+    if (FireOpalRosterContains(species))
+        for (u32 i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
+            if (FireOpalRosterContains(evolutions[i].targetSpecies))
+                approvedTarget = TRUE;
+    if (!approvedTarget)
+        return gSpeciesInfo[SPECIES_NONE].evolutions;
+#endif
     return evolutions;
 }
 
@@ -4431,6 +4442,10 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
         for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
         {
             bool32 conditionsMet = FALSE;
+            #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+if (!FireOpalRosterContains(evolutions[i].targetSpecies))
+                continue;
+#endif
             if (SanitizeSpeciesId(evolutions[i].targetSpecies) == SPECIES_NONE)
                 continue;
 
@@ -4461,6 +4476,10 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
         for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
         {
             bool32 conditionsMet = FALSE;
+            #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+if (!FireOpalRosterContains(evolutions[i].targetSpecies))
+                continue;
+#endif
             if (SanitizeSpeciesId(evolutions[i].targetSpecies) == SPECIES_NONE)
                 continue;
 
@@ -4486,6 +4505,10 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
         for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
         {
             bool32 conditionsMet = FALSE;
+            #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+if (!FireOpalRosterContains(evolutions[i].targetSpecies))
+                continue;
+#endif
             if (SanitizeSpeciesId(evolutions[i].targetSpecies) == SPECIES_NONE)
                 continue;
 
@@ -4514,6 +4537,10 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
         for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
         {
             bool32 conditionsMet = FALSE;
+            #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+if (!FireOpalRosterContains(evolutions[i].targetSpecies))
+                continue;
+#endif
             if (SanitizeSpeciesId(evolutions[i].targetSpecies) == SPECIES_NONE)
                 continue;
 
@@ -4539,6 +4566,10 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
         for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
         {
             bool32 conditionsMet = FALSE;
+            #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+if (!FireOpalRosterContains(evolutions[i].targetSpecies))
+                continue;
+#endif
             if (SanitizeSpeciesId(evolutions[i].targetSpecies) == SPECIES_NONE)
                 continue;
 
@@ -4563,6 +4594,10 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
     case EVO_MODE_SCRIPT_TRIGGER:
         for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
         {
+            #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+if (!FireOpalRosterContains(evolutions[i].targetSpecies))
+                continue;
+#endif
             if (SanitizeSpeciesId(evolutions[i].targetSpecies) == SPECIES_NONE)
                 continue;
             if (evolutions[i].method != EVO_SCRIPT_TRIGGER)
@@ -4582,6 +4617,10 @@ enum Species GetEvolutionTargetSpecies(struct Pokemon *mon, enum EvolutionMode m
     case EVO_MODE_OVERWORLD_SPIN_EVO_CHECK://unused
         for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
         {
+            #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+if (!FireOpalRosterContains(evolutions[i].targetSpecies))
+                continue;
+#endif
             if (SanitizeSpeciesId(evolutions[i].targetSpecies) == SPECIES_NONE)
                 continue;
             if (evolutions[i].method != EVO_SPIN)
@@ -4656,6 +4695,9 @@ enum Species NationalPokedexNumToSpecies(enum NationalDexOrder nationalNum)
 
 u32 NationalToRegionalOrder(enum NationalDexOrder nationalNum)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FireOpalRosterIndexFromNational(nationalNum);
+#endif
     if (IS_FRLG)
         return NationalToKantoOrder(nationalNum);
     return NationalToHoennOrder(nationalNum);
@@ -4708,6 +4750,9 @@ enum NationalDexOrder SpeciesToNationalPokedexNum(enum Species species)
 
 u32 SpeciesToRegionalPokedexNum(enum Species species)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FireOpalRosterContains(species) ? FireOpalRosterIndexFromNational(SpeciesToNationalPokedexNum(species)) : 0;
+#endif
     if (IS_FRLG)
         return SpeciesToKantoPokedexNum(species);
     return SpeciesToHoennPokedexNum(species);
@@ -4729,6 +4774,9 @@ enum HoennDexOrder SpeciesToHoennPokedexNum(enum Species species)
 
 enum NationalDexOrder RegionalToNationalOrder(u32 regionalNum)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FireOpalRosterNationalAt(regionalNum);
+#endif
     if (IS_FRLG)
         return KantoToNationalOrder(regionalNum);
     return HoennToNationalOrder(regionalNum);
@@ -5052,6 +5100,10 @@ bool32 CanLearnTeachableMove(enum Species species, enum Move move)
 
 u16 SpeciesToPokedexNum(enum Species species)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    u32 index = SpeciesToRegionalPokedexNum(species);
+    return index ? index : 0xFFFF;
+#endif
     if (IsNationalPokedexEnabled())
     {
         return SpeciesToNationalPokedexNum(species);
@@ -5067,6 +5119,9 @@ u16 SpeciesToPokedexNum(enum Species species)
 
 bool32 IsSpeciesInRegionalDex(enum Species species)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FireOpalRosterContains(species);
+#endif
     if (IS_FRLG)
         return IsSpeciesInKantoDex(species);
     return IsSpeciesInHoennDex(species);

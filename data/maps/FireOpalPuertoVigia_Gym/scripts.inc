@@ -32,7 +32,7 @@ FireOpalPuertoVigia_Gym_Leader_WaitText:
 	.string "Challenge the previous\nregional Gym before facing\lme.$"
 
 FireOpalPuertoVigia_Gym_Leader_Intro:
-	.string "DIEGO: Welcome! My Electric\nteam is ready. Show me what\lyour journey has taught you.$"
+	.string "DIEGO: Welcome! My coastal\nteam is ready. Show me what\lyour journey has taught you.$"
 
 FireOpalPuertoVigia_Gym_Leader_Defeat:
 	.string "Your team has earned my\nrespect.$"
@@ -48,7 +48,7 @@ FireOpalPuertoVigia_Gym_Guide::
 	end
 
 FireOpalPuertoVigia_Gym_GuideText:
-	.string "This is the Electric Gym.\nLeader DIEGO awaits at the\lfar end.$"
+	.string "This is the Harbor Gym.\nLeader DIEGO awaits at the\lfar end.$"
 
 FireOpalPuertoVigia_Gym_PracticeTrainer::
 	lock
@@ -85,4 +85,4 @@ FireOpalPuertoVigia_Gym_PracticeTrainer_Defeat:
 	.string "Nice work!$"
 
 FireOpalPuertoVigia_Gym_PracticeTrainer_Hint:
-	.string "Ground moves can stop\nElectric attacks.$"
+	.string "Coastal teams bring\nmany different attacks.$"

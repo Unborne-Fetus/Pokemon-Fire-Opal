@@ -14,6 +14,20 @@ FireOpalPuebloCandela_Arrival::
 	goto_if_ge VAR_FIRE_OPAL_STORY, 1, FireOpalPuebloCandela_ArrivalDone
 	msgbox FireOpalPuebloCandela_ArrivalText, MSGBOX_DEFAULT
 	closemessage
+#if FIRE_OPAL_ROSTER_ONLY
+	goto_if_set FLAG_SYS_POKEMON_GET, FireOpalPuebloCandela_ArrivalDone
+FireOpalPuebloCandela_ChooseStarter:
+	special ChooseStarter
+	waitstate
+	getpartysize
+	goto_if_eq VAR_RESULT, 0, FireOpalPuebloCandela_ChooseStarter
+	setflag FLAG_SYS_POKEMON_GET
+	setflag FLAG_SYS_POKEDEX_GET
+	special SetUnlockedPokedexFlags
+	setflag FLAG_RECEIVED_POKEDEX_FROM_BIRCH
+	setflag FLAG_RECEIVED_RUNNING_SHOES
+	giveitem ITEM_POKE_BALL, 5
+#endif
 FireOpalPuebloCandela_ArrivalDone:
 	setvar VAR_FIRE_OPAL_ARRIVAL_SEEN, 1
 	releaseall
@@ -91,14 +105,21 @@ FireOpalPuebloCandela_FieldMedic_Done:
 FireOpalPuebloCandela_ReturnFerry::
 	lock
 	faceplayer
+#if FIRE_OPAL_ROSTER_ONLY
+	msgbox FireOpalPuebloCandela_ReturnFerry_ClosedText, MSGBOX_DEFAULT
+#else
 	msgbox FireOpalPuebloCandela_ReturnFerry_Text, MSGBOX_YESNO
 	goto_if_eq VAR_RESULT, NO, FireOpalPuebloCandela_ReturnFerry_End
 	closemessage
 	warp MAP_LITTLEROOT_TOWN, 16, 12
 	waitstate
+#endif
 FireOpalPuebloCandela_ReturnFerry_End:
 	release
 	end
+
+FireOpalPuebloCandela_ReturnFerry_ClosedText:
+	.string "The northbound ferry is\nclosed for now.$"
 
 FireOpalPuebloCandela_ReturnFerry_Text:
 	.string "Return to Littleroot Town?$"
@@ -111,7 +132,7 @@ FireOpalPuebloCandela_DirectionSign::
 	end
 
 FireOpalPuebloCandela_DirectionSign_Text:
-	.string "Pueblo Candela\nNorth: Route 201\lWest: Route 209\lFerry: Littleroot$"
+	.string "Pueblo Candela\nNorth: Route 201\lWest: Route 209\lFerry: Closed$"
 
 FireOpalPuebloCandela_LocalGuide_GuardianText:
 	.string "Jessie: Cipher is finished.\nLaurel holds the guardian.\lThe League waits beyond it.$"

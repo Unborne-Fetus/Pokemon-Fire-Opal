@@ -124,6 +124,9 @@ void EnableNationalPokedex(void)
 
 bool32 IsNationalPokedexEnabled(void)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FALSE;
+#endif
     if (gSaveBlock2Ptr->pokedex.nationalMagic == 0xDA && VarGet(VAR_NATIONAL_DEX) == 0x302 && FlagGet(FLAG_SYS_NATIONAL_DEX))
         return TRUE;
     else
@@ -132,11 +135,17 @@ bool32 IsNationalPokedexEnabled(void)
 
 bool32 IsMysteryEventEnabled(void)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FALSE;
+#endif
     return FlagGet(FLAG_SYS_MYSTERY_EVENT_ENABLE);
 }
 
 bool32 IsMysteryGiftEnabled(void)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FALSE;
+#endif
     return FlagGet(FLAG_SYS_MYSTERY_GIFT_ENABLE);
 }
 

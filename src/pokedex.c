@@ -1,4 +1,5 @@
 #include "global.h"
+#include "fire_opal_roster.h"
 #include "battle_main.h"
 #include "battle_script_commands.h"
 #include "bg.h"
@@ -2059,6 +2060,9 @@ static void FreeWindowAndBgBuffers(void)
 
 bool32 ShouldSkipPokedexListEntry(enum NationalDexOrder dexNum)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FireOpalRosterIndexFromNational(dexNum) == 0;
+#endif
     if (P_SKIP_POKEDEX_GAPS == DONT_SKIP_GAPS)
         return FALSE;
 
@@ -2086,6 +2090,20 @@ void CreatePokedexList(u8 dexMode, u8 order)
     s32 i, r5, r10;
 
     sPokedexView->pokemonListCount = 0;
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (order == ORDER_NUMERICAL)
+    {
+        for (i = 0; i < NATIONAL_DEX_COUNT; i++)
+        {
+            enum NationalDexOrder nationalNum = FireOpalRosterNationalAt(i + 1);
+            sPokedexView->pokedexList[i].dexNum = nationalNum ? nationalNum : 0xFFFF;
+            sPokedexView->pokedexList[i].seen = nationalNum && GetSetPokedexFlag(nationalNum, FLAG_GET_SEEN);
+            sPokedexView->pokedexList[i].owned = nationalNum && GetSetPokedexFlag(nationalNum, FLAG_GET_CAUGHT);
+        }
+        sPokedexView->pokemonListCount = FIRE_OPAL_ROSTER_COUNT;
+        return;
+    }
+#endif
 
     switch (dexMode)
     {
@@ -4489,6 +4507,10 @@ s8 GetSetPokedexFlag(enum NationalDexOrder nationalDexNo, u8 caseID)
     u32 index, bit, mask;
     s8 retVal = 0;
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!FireOpalRosterIndexFromNational(nationalDexNo))
+        return 0;
+#endif
     nationalDexNo--;
     index = nationalDexNo / 8;
     bit = nationalDexNo % 8;
@@ -4544,6 +4566,9 @@ u32 GetRegionalPokedexCount(u8 caseID)
 
 u16 GetHoennPokedexCount(u8 caseID)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return GetNationalPokedexCount(caseID);
+#endif
     u16 count = 0;
     u16 i;
 
@@ -4595,6 +4620,9 @@ bool16 HasAllRegionalMons(void)
 
 bool16 HasAllHoennMons(void)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return GetNationalPokedexCount(FLAG_GET_CAUGHT) == FIRE_OPAL_ROSTER_COUNT;
+#endif
     u32 i, j;
 
     for (i = 0; i < HOENN_DEX_COUNT - 1; i++)
@@ -4622,6 +4650,9 @@ bool16 HasAllKantoMons(void)
 
 bool16 HasAllMons(void)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return GetNationalPokedexCount(FLAG_GET_CAUGHT) == FIRE_OPAL_ROSTER_COUNT;
+#endif
     u32 i, j;
 
     for (i = 1; i < NATIONAL_DEX_COUNT + 1; i++)
@@ -5902,6 +5933,9 @@ static void ClearSearchParameterBoxText(void)
 
 enum Species NationalPokedexNumToSpeciesForm(enum NationalDexOrder nationalNum)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FireOpalRosterSpeciesFromNational(nationalNum);
+#endif
     if (POKEDEX_PLUS_HGSS && nationalNum && sPokedexView && sPokedexView->formSpecies)
         return sPokedexView->formSpecies;
 

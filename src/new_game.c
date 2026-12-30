@@ -135,10 +135,14 @@ static void ClearFrontierRecord(void)
 
 static void WarpToTruck(void)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    SetWarpDestination(MAP_GROUP(MAP_FIRE_OPAL_PUEBLO_CANDELA), MAP_NUM(MAP_FIRE_OPAL_PUEBLO_CANDELA), WARP_ID_NONE, 20, 17);
+#else
     if (IS_FRLG)
         SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), MAP_NUM(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), WARP_ID_NONE, 6, 6);
     else
         SetWarpDestination(MAP_GROUP(MAP_INSIDE_OF_TRUCK), MAP_NUM(MAP_INSIDE_OF_TRUCK), WARP_ID_NONE, -1, -1);
+#endif
     WarpIntoMap();
 }
 

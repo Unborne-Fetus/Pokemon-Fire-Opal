@@ -1527,7 +1527,11 @@ enum KantoDexOrder
 #define KANTO_DEX_COUNT (KANTO_DEX_MEW + 1)
 #define HOENN_DEX_COUNT (HOENN_DEX_DEOXYS + 1)
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+#define REGIONAL_DEX_COUNT FIRE_OPAL_ROSTER_COUNT
+#else
 #define REGIONAL_DEX_COUNT (IS_FRLG ? KANTO_DEX_COUNT : HOENN_DEX_COUNT)
+#endif
 
 #define DECAGRAMS_IN_POUND             453592
 #define CM_PER_INCH                    2.54

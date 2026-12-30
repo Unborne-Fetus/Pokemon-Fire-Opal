@@ -64,9 +64,9 @@ FireOpalIslaLaurel_Guardian::
 	goto_if_eq VAR_RESULT, NO, FireOpalIslaLaurel_GuardianEnd
 	closemessage
 	waitse
-	playmoncry SPECIES_HO_OH, CRY_MODE_ENCOUNTER
+	playmoncry SPECIES_MINIOR_METEOR_RED, CRY_MODE_ENCOUNTER
 	waitmoncry
-	setwildbattle SPECIES_HO_OH, 58
+	setwildbattle SPECIES_MINIOR_METEOR_RED, 58
 	setflag FLAG_SYS_CTRL_OBJ_DELETE
 	special BattleSetup_StartLegendaryBattle
 	clearflag FLAG_SYS_CTRL_OBJ_DELETE
@@ -101,7 +101,7 @@ FireOpalIslaLaurel_Ferry1_Hold:
 FireOpalIslaLaurel_GuardianIntro:
 	.string "A radiant guardian watches\n"
 	.string "over the island. Challenge\l"
-	.string "Ho-Oh?$"
+	.string "Minior?$"
 
 FireOpalIslaLaurel_GuardianCaughtText:
 	.string "The guardian trusts you.\n"

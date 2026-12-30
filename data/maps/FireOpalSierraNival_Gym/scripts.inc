@@ -32,7 +32,7 @@ FireOpalSierraNival_Gym_Leader_WaitText:
 	.string "Challenge the previous\nregional Gym before facing\lme.$"
 
 FireOpalSierraNival_Gym_Leader_Intro:
-	.string "NIEVES: Welcome! My Ice team\nis ready. Show me what your\ljourney has taught you.$"
+	.string "NIEVES: Welcome! My alpine team\nis ready. Show me what your\ljourney has taught you.$"
 
 FireOpalSierraNival_Gym_Leader_Defeat:
 	.string "Your team has earned my\nrespect.$"
@@ -48,7 +48,7 @@ FireOpalSierraNival_Gym_Guide::
 	end
 
 FireOpalSierraNival_Gym_GuideText:
-	.string "This is the Ice Gym. Leader\nNIEVES awaits at the far end.$"
+	.string "This is the Alpine Gym. Leader\nNIEVES awaits at the far end.$"
 
 FireOpalSierraNival_Gym_PracticeTrainer::
 	lock

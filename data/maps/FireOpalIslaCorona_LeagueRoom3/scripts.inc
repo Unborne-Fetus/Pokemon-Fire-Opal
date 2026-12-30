@@ -31,7 +31,7 @@ FireOpalIslaCorona_LeagueRoom3_Opponent_End:
 	end
 
 FireOpalIslaCorona_LeagueRoom3_Opponent_Intro:
-	.string "SOL: My Ice team will test\neverything you learned on\lyour journey.$"
+	.string "SOL: My alpine team will test\neverything you learned on\lyour journey.$"
 
 FireOpalIslaCorona_LeagueRoom3_Opponent_Defeat:
 	.string "You have earned this\nvictory.$"

@@ -31,7 +31,7 @@ FireOpalIslaCorona_LeagueRoom4_Opponent_End:
 	end
 
 FireOpalIslaCorona_LeagueRoom4_Opponent_Intro:
-	.string "HECTOR: My Dragon team will\ntest everything you learned\lon your journey.$"
+	.string "HECTOR: My elite team will\ntest everything you learned\lon your journey.$"
 
 FireOpalIslaCorona_LeagueRoom4_Opponent_Defeat:
 	.string "You have earned this\nvictory.$"

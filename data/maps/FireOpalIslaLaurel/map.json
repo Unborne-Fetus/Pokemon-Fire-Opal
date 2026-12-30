@@ -56,7 +56,7 @@
     },
     {
       "local_id": "LOCALID_FIRE_OPAL_GUARDIAN",
-      "graphics_id": "OBJ_EVENT_GFX_HOOH",
+      "graphics_id": "OBJ_EVENT_GFX_SPECIES(MINIOR_METEOR_RED)",
       "x": 23,
       "y": 14,
       "elevation": 3,

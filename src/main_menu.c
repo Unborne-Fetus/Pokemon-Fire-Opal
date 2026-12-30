@@ -1284,7 +1284,11 @@ static void HighlightSelectedMainMenuItem(enum PartyMenuType menuType, u8 select
     }
 }
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+#define NEW_GAME_INTRO_SPECIES SPECIES_TREECKO
+#else
 #define NEW_GAME_INTRO_SPECIES SPECIES_MARACTUS
+#endif
 
 #define tPlayerSpriteId data[2]
 #define tBG1HOFS data[4]

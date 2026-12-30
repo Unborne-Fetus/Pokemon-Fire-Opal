@@ -16888,11 +16888,11 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CACNEA
+SPECIES_SUNKERN
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_FLETCHLING
+SPECIES_LILLIPUP
 Level: 6
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -16906,11 +16906,11 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SMOLIV
+SPECIES_HOOTHOOT
 Level: 10
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_LECHONK
+SPECIES_LILLIPUP
 Level: 12
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -16924,11 +16924,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ROGGENROLA
+SPECIES_NACLI
 Level: 17
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SWINUB
+SPECIES_BALTOY
 Level: 19
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -16942,15 +16942,15 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DEERLING
+SPECIES_PIKIPEK
 Level: 22
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_FLOETTE
+SPECIES_FLABEBE_RED
 Level: 23
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SKIDDO
+SPECIES_BOUNSWEET
 Level: 25
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -16964,15 +16964,15 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MAKUHITA
+SPECIES_TAUROS_PALDEA_COMBAT
 Level: 28
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_HAWLUCHA
+SPECIES_CARBINK
 Level: 30
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_PANCHAM
+SPECIES_DWEBBLE
 Level: 31
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -16986,15 +16986,15 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FLAMIGO
+SPECIES_CRAMORANT
 Level: 34
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_CRABRAWLER
+SPECIES_CLOBBOPUS
 Level: 35
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_PELIPPER
+SPECIES_MANTINE
 Level: 37
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17008,15 +17008,15 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_GRAFAIAI
+SPECIES_KECLEON
 Level: 37
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_TROPIUS
+SPECIES_ROWLET
 Level: 38
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SCOVILLAIN
+SPECIES_GROOKEY
 Level: 40
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17030,15 +17030,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BOLDORE
+SPECIES_NACLI
 Level: 44
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_TORKOAL
+SPECIES_HEATMOR
 Level: 45
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_GARGANACL
+SPECIES_MAGBY
 Level: 47
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17052,11 +17052,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MAGIKARP
+SPECIES_WIGLETT
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_WINGULL
+SPECIES_DUCKLETT
 Level: 6
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17070,15 +17070,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SNOVER
+SPECIES_SNOM
 Level: 18
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_ROCKRUFF
+SPECIES_NACLI
 Level: 20
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SWINUB
+SPECIES_BALTOY
 Level: 21
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17092,15 +17092,15 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_LUDICOLO
+SPECIES_ROWLET
 Level: 38
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_GRAFAIAI
+SPECIES_KECLEON
 Level: 39
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_TROPIUS
+SPECIES_GROOKEY
 Level: 41
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17114,15 +17114,15 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CAMERUPT
+SPECIES_HEATMOR
 Level: 46
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SCOVILLAIN
+SPECIES_MAGBY
 Level: 48
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_DRUDDIGON
+SPECIES_MINIOR_METEOR_RED
 Level: 50
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17136,11 +17136,11 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SANDSHREW
+SPECIES_SANDILE
 Level: 7
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_PHANPY
+SPECIES_SILICOBRA
 Level: 9
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -17158,15 +17158,15 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SMOLIV
+SPECIES_BOUNSWEET
 Level: 13
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_CACNEA
+SPECIES_SUNKERN
 Level: 14
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_MARACTUS
+SPECIES_GROOKEY
 Level: 16
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -17180,15 +17180,15 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SWINUB
+SPECIES_SNOM
 Level: 20
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_SNOVER
+SPECIES_NACLI
 Level: 21
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_CUBCHOO
+SPECIES_MINIOR_METEOR_RED
 Level: 23
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -17202,19 +17202,19 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SWABLU
+SPECIES_PIKIPEK
 Level: 25
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_PELIPPER
+SPECIES_CHATOT
 Level: 26
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_HAWLUCHA
+SPECIES_CRAMORANT
 Level: 27
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_NOCTOWL
+SPECIES_HOOTHOOT
 Level: 28
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -17228,19 +17228,19 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BOLDORE
+SPECIES_DWEBBLE
 Level: 31
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_LYCANROC
+SPECIES_NACLI
 Level: 32
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_GARGANACL
+SPECIES_CARBINK
 Level: 33
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_AERODACTYL
+SPECIES_MINIOR_METEOR_RED
 Level: 34
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -17254,19 +17254,19 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_LUDICOLO
+SPECIES_CLAUNCHER
 Level: 37
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_FLOATZEL
+SPECIES_CARVANHA
 Level: 38
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_PELIPPER
+SPECIES_CRAMORANT
 Level: 39
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_PALAFIN
+SPECIES_MANTINE
 Level: 40
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -17280,19 +17280,19 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_KILOWATTREL
+SPECIES_CHATOT
 Level: 42
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_BELLIBOLT
+SPECIES_CRAMORANT
 Level: 43
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_LUXRAY
+SPECIES_BRUXISH
 Level: 44
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_HELIOLISK
+SPECIES_TAUROS_PALDEA_COMBAT
 Level: 45
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -17306,23 +17306,23 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SKARMORY
+SPECIES_DURANT
 Level: 48
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_PERRSERKER
+SPECIES_DWEBBLE
 Level: 49
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_MAGNEZONE
+SPECIES_CARBINK
 Level: 50
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_EXCADRILL
+SPECIES_TAUROS_PALDEA_COMBAT
 Level: 51
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
-SPECIES_KINGAMBIT
+SPECIES_MINIOR_METEOR_RED
 Level: 52
 IVs: 15 HP / 15 Atk / 15 Def / 15 SpA / 15 SpD / 15 Spe
 
@@ -17336,19 +17336,19 @@ Music: Magma
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MIGHTYENA
+SPECIES_POOCHYENA
 Level: 39
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_MURKROW
+SPECIES_ZUBAT
 Level: 40
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_MAGNETON
+SPECIES_DURANT
 Level: 41
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_HOUNDOOM
+SPECIES_HEATMOR
 Level: 42
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
@@ -17362,27 +17362,27 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_CROBAT
+SPECIES_ZUBAT
 Level: 52
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_MALAMAR
+SPECIES_BRUXISH
 Level: 53
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_MAGNEZONE
+SPECIES_DURANT
 Level: 54
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_HOUNDOOM
+SPECIES_HEATMOR
 Level: 54
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_SALAMENCE
+SPECIES_MINIOR_METEOR_RED
 Level: 55
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
-SPECIES_TYRANITAR
+SPECIES_PASSIMIAN
 Level: 56
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 
@@ -17396,23 +17396,23 @@ Music: Elite Four
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_ZOROARK
+SPECIES_PURRLOIN
 Level: 58
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_KROOKODILE
+SPECIES_SANDILE
 Level: 58
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_HONCHKROW
+SPECIES_POOCHYENA
 Level: 59
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_MALAMAR
+SPECIES_CARVANHA
 Level: 59
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_KINGAMBIT
+SPECIES_SABLEYE
 Level: 60
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -17426,23 +17426,23 @@ Music: Elite Four
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MIMIKYU
+SPECIES_SHUPPET
 Level: 59
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_CHANDELURE
+SPECIES_LITWICK
 Level: 60
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_PALOSSAND
+SPECIES_GOLETT
 Level: 60
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_DUSKNOIR
+SPECIES_DUSKULL
 Level: 61
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_CERULEDGE
+SPECIES_FRILLISH
 Level: 62
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -17456,23 +17456,23 @@ Music: Elite Four
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FROSLASS
+SPECIES_SNOM
 Level: 61
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_MAMOSWINE
+SPECIES_NACLI
 Level: 62
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_WEAVILE
+SPECIES_MANTINE
 Level: 62
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_ABOMASNOW
+SPECIES_ALOMOMOLA
 Level: 63
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_CETITAN
+SPECIES_MINIOR_METEOR_RED
 Level: 64
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -17486,23 +17486,23 @@ Music: Elite Four
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DRUDDIGON
+SPECIES_NOIBAT
 Level: 63
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_FLYGON
+SPECIES_TRAPINCH
 Level: 64
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_NOIVERN
+SPECIES_MINIOR_METEOR_RED
 Level: 64
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_ARCHALUDON
+SPECIES_TAUROS_PALDEA_COMBAT
 Level: 65
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_DRAGAPULT
+SPECIES_CRAMORANT
 Level: 66
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -17516,27 +17516,27 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_HAWLUCHA
+SPECIES_PASSIMIAN
 Level: 65
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_SCOVILLAIN
+SPECIES_HEATMOR
 Level: 66
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_GARGANACL
+SPECIES_CARBINK
 Level: 66
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_PALAFIN
+SPECIES_BRUXISH
 Level: 67
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_DRAGONITE
+SPECIES_MINIOR_METEOR_RED
 Level: 67
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
-SPECIES_SKELEDIRGE
+SPECIES_DURANT
 Level: 68
 IVs: 25 HP / 25 Atk / 25 Def / 25 SpA / 25 SpD / 25 Spe
 
@@ -17550,11 +17550,11 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_DIGLETT
+SPECIES_TRAPINCH
 Level: 6
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_WOOPER
+SPECIES_SANDILE
 Level: 7
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17568,11 +17568,11 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BUDEW
+SPECIES_GROOKEY
 Level: 12
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SKIDDO
+SPECIES_BOUNSWEET
 Level: 13
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17586,11 +17586,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SNORUNT
+SPECIES_SNOM
 Level: 17
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_VANILLITE
+SPECIES_NACLI
 Level: 19
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17604,11 +17604,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_STARAVIA
+SPECIES_CHATOT
 Level: 23
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SWELLOW
+SPECIES_PIKIPEK
 Level: 24
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17622,11 +17622,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_NOSEPASS
+SPECIES_NACLI
 Level: 28
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_ROGGENROLA
+SPECIES_DWEBBLE
 Level: 29
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17644,7 +17644,7 @@ SPECIES_CORPHISH
 Level: 34
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SEALEO
+SPECIES_MANTINE
 Level: 35
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17658,11 +17658,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_FLAAFFY
+SPECIES_CHATOT
 Level: 40
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_MANECTRIC
+SPECIES_CRAMORANT
 Level: 41
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17676,11 +17676,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_LAIRON
+SPECIES_MINIOR_METEOR_RED
 Level: 46
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_KLANG
+SPECIES_DURANT
 Level: 47
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17694,11 +17694,11 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SANDSHREW
+SPECIES_SILICOBRA
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_NUMEL
+SPECIES_SANDILE
 Level: 6
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17712,11 +17712,11 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BUNNELBY
+SPECIES_LILLIPUP
 Level: 10
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_SKIDDO
+SPECIES_BOUNSWEET
 Level: 11
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17730,11 +17730,11 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SNORUNT
+SPECIES_SNOM
 Level: 17
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_ROCKRUFF
+SPECIES_NACLI
 Level: 18
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17748,11 +17748,11 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_VIVILLON
+SPECIES_NATU
 Level: 22
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_CHARJABUG
+SPECIES_CUTIEFLY
 Level: 23
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17766,11 +17766,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_NOSEPASS
+SPECIES_NACLI
 Level: 28
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_LYCANROC
+SPECIES_CARBINK
 Level: 30
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17788,7 +17788,7 @@ SPECIES_CORPHISH
 Level: 34
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_WUGTRIO
+SPECIES_ALOMOMOLA
 Level: 35
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17802,11 +17802,11 @@ Music: Male
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_HERACROSS
+SPECIES_PASSIMIAN
 Level: 37
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_LOKIX
+SPECIES_SABLEYE
 Level: 39
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17824,7 +17824,7 @@ SPECIES_SALANDIT
 Level: 44
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_DUGTRIO
+SPECIES_GOLETT
 Level: 45
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17838,11 +17838,11 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_WINGULL
+SPECIES_DUCKLETT
 Level: 5
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_AZURILL
+SPECIES_LILLIPUP
 Level: 6
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17856,11 +17856,11 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_SNOVER
+SPECIES_SNOM
 Level: 19
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_CUBCHOO
+SPECIES_BALTOY
 Level: 20
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17874,11 +17874,11 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_BRELOOM
+SPECIES_PASSIMIAN
 Level: 38
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_LEAVANNY
+SPECIES_ROWLET
 Level: 39
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
@@ -17892,10 +17892,10 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-SPECIES_MAGCARGO
+SPECIES_MINIOR_METEOR_RED
 Level: 46
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
 
-SPECIES_COALOSSAL
+SPECIES_HEATMOR
 Level: 48
 IVs: 8 HP / 8 Atk / 8 Def / 8 SpA / 8 SpD / 8 Spe
