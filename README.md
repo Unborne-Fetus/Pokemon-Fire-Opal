@@ -4,9 +4,14 @@
 
 The planned setting takes inspiration from Mexico's varied landscapes and cultures, including deserts, forests, coasts, cities, and colder mountainous regions such as Durango. The region, story, and Pokémon distribution are still in development.
 
-> **Development status:** Very early development. The repository contains the game-development base and an initial stat editor, not a finished new region or a complete playable adventure.
+> **Development status:** Regional campaign development. The source now contains a provisional campaign from Baja California through mainland Mexico and the Caribbean, with 26 outdoor maps, eight sequential gyms, Cipher encounters, a guardian, and a League. These systems are not a finished or fully playtested release.
 
 ## Currently implemented
+
+- Twelve routes with regional encounters, trainers and optional exploration rewards; fourteen settlements and sanctuary/island locations.
+- Eight independently tracked regional badges, local services, ferry progression, the Cipher story and checkpoint-style League.
+- Regional badge display in the Trainer Card, save menu and Continue screen; regional field-move badge requirements. Fly remains disabled in Fire Opal pending destination implementation.
+- Provisional native layouts and sprites remain in use. See the [regional design and progress notes](docs/design/fire-opal-region.md) for outstanding work.
 
 - **Pokémon stat editor**, adapted from [Pokémon Brisk Emerald](https://github.com/Unborne-Fetus/Pokemon-Brisk-Emerald). In the overworld, open the party menu, choose a Pokémon (not an Egg), and select **STAT EDIT** to view stats and change individual EVs and IVs.
   - Use the D-pad to choose a stat and EV/IV column; press **A** to edit, then **Left/Right** to decrease/increase. **Up/Down** jumps to the allowed maximum/minimum. Press **B** to leave edit mode, or leave the editor when not editing.

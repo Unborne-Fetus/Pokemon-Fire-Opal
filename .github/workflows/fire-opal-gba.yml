@@ -2,7 +2,7 @@ name: Build Fire Opal GBA
 
 on:
   push:
-    branches: [master]
+    branches: [master, fire-opal-regional-badge-fixes]
   workflow_dispatch:
 
 permissions:
@@ -22,6 +22,10 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y --no-install-recommends build-essential binutils-arm-none-eabi gcc-arm-none-eabi libnewlib-arm-none-eabi libpng-dev python3
+      - name: Verify regional badge displays
+        run: |
+          python3 tools/fire_opal/check_badge_displays.py
+          python3 tools/fire_opal/check_region_progression.py
       - name: Verify reproducible learnables
         run: |
           python3 tools/learnset_helpers/make_learnables.py tools/learnset_helpers/porymoves_files "$RUNNER_TEMP/all_learnables.json"
@@ -34,6 +38,7 @@ jobs:
           test "$(stat -c%s 'Pokemon Fire Opal.gba')" -le 33554432
           sha256sum "Pokemon Fire Opal.gba" > "Pokemon Fire Opal.gba.sha256"
       - name: Upload GBA build
+        if: github.ref == 'refs/heads/master'
         uses: actions/upload-artifact@v4
         with:
           name: Pokemon-Fire-Opal-GBA

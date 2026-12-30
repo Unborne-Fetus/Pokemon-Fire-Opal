@@ -4326,6 +4326,10 @@ static void DisplayCantUseSurfMessage(void)
 
 bool32 SetUpFieldMove_Fly(void)
 {
+    // Fire Opal's regional map does not yet define valid Fly destinations.
+    if (IsFireOpalRegion())
+        return FALSE;
+
     if (!CheckFollowerNPCFlag(FOLLOWER_NPC_FLAG_CAN_LEAVE_ROUTE))
         return FALSE;
 
