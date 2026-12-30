@@ -187,6 +187,10 @@ class WildEncounterAssembler:
                     value = "NULL"
                     if time in encounter_data and mon_type in encounter_data[time]:
                         value = encounter_data[time][mon_type]
+                    # Emit the same fallback pointer used by field encounters, so the
+                    # Pokédex area screen sees unchanged maps at every time of day too.
+                    if value == "NULL" and not self.config.disable_time_fallback:
+                        value = encounter_data.get(self.config.time_fallback, {}).get(mon_type, "NULL")
                     if value != "NULL":
                         value = "&" + value
                     self.WriteLine(f".{member_name} = {value},", 5)

@@ -22,6 +22,13 @@ FireOpalCiudadObsidia_Mart_Stock:
 	.2byte ITEM_REVIVE
 	.2byte ITEM_MAX_REPEL
 	.2byte ITEM_ESCAPE_ROPE
+	.2byte ITEM_SUN_STONE
+	.2byte ITEM_SHINY_STONE
+	.2byte ITEM_DUSK_STONE
+	.2byte ITEM_DRAGON_SCALE
+	.2byte ITEM_MAGMARIZER
+	.2byte ITEM_REAPER_CLOTH
+	.2byte ITEM_LINKING_CORD
 	pokemartlistend
 
 FireOpalCiudadObsidia_Mart_Visitor::

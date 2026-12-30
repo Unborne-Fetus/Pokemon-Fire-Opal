@@ -40,6 +40,9 @@
 // Only maps in the following map groups have their encounters considered for the area screen
 #define MAP_GROUP_TOWNS_AND_ROUTES MAP_GROUP(MAP_PETALBURG_CITY)
 #define MAP_GROUP_TOWNS_AND_ROUTES_FRLG MAP_GROUP(MAP_PALLET_TOWN)
+#if defined(EMERALD)
+#define MAP_GROUP_FIRE_OPAL MAP_GROUP(MAP_FIRE_OPAL_ROUTE201)
+#endif
 #define MAP_GROUP_DUNGEONS MAP_GROUP(MAP_METEOR_FALLS_1F_1R)
 #define MAP_GROUP_DUNGEONS_FRLG MAP_GROUP(MAP_VIRIDIAN_FOREST)
 #define MAP_GROUP_SPECIAL_AREA MAP_GROUP(MAP_SAFARI_ZONE_NORTHWEST)
@@ -332,6 +335,16 @@ static void FindMapsWithMon(enum Species species)
     }
 
     currentRegionMapType = GetRegionMapType(gMapHeader.regionMapSectionId);
+#if defined(EMERALD)
+    // The two post-League landmarks are scripted encounters, not random wild slots.
+    if (currentRegionMapType == REGION_MAP_FIRE_OPAL && FlagGet(FLAG_FIRE_OPAL_HOF_RECORDED))
+    {
+        if (species == SPECIES_DIANCIE && !FlagGet(FLAG_FIRE_OPAL_DIANCIE_CAUGHT))
+            SetAreaHasMon(MAP_GROUP(MAP_FIRE_OPAL_ROUTE205), MAP_NUM(MAP_FIRE_OPAL_ROUTE205));
+        if (species == SPECIES_VOLCANION && !FlagGet(FLAG_FIRE_OPAL_VOLCANION_CAUGHT))
+            SetAreaHasMon(MAP_GROUP(MAP_FIRE_OPAL_ROUTE212), MAP_NUM(MAP_FIRE_OPAL_ROUTE212));
+    }
+#endif
     // Add regular species to the area map
     for (i = 0; gWildMonHeaders[i].mapGroup != MAP_GROUP(MAP_UNDEFINED); i++)
     {
@@ -346,6 +359,9 @@ static void FindMapsWithMon(enum Species species)
             {
             case MAP_GROUP_TOWNS_AND_ROUTES:
             case MAP_GROUP_TOWNS_AND_ROUTES_FRLG:
+#if defined(EMERALD)
+            case MAP_GROUP_FIRE_OPAL:
+#endif
                 SetAreaHasMon(gWildMonHeaders[i].mapGroup, gWildMonHeaders[i].mapNum);
                 break;
             case MAP_GROUP_DUNGEONS:

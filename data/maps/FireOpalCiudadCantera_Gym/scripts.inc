@@ -15,13 +15,27 @@ FireOpalCiudadCantera_Gym_Leader_Award::
 	waitmessage
 	call Common_EventScript_PlayGymBadgeFanfare
 	msgbox FireOpalCiudadCantera_Gym_Leader_After, MSGBOX_DEFAULT
+	call FireOpalCiudadCantera_Gym_Leader_SurfGift
 	release
 	end
 
 FireOpalCiudadCantera_Gym_Leader_Done:
 	msgbox FireOpalCiudadCantera_Gym_Leader_After, MSGBOX_DEFAULT
+	call FireOpalCiudadCantera_Gym_Leader_SurfGift
 	release
 	end
+
+FireOpalCiudadCantera_Gym_Leader_SurfGift:
+	checkitem ITEM_HM_SURF, 1
+	goto_if_eq VAR_RESULT, TRUE, Common_EventScript_NopReturn
+	checkitemspace ITEM_HM_SURF, 1
+	goto_if_eq VAR_RESULT, FALSE, Common_EventScript_NopReturn
+	msgbox FireOpalCiudadCantera_Gym_Leader_SurfGiftText, MSGBOX_DEFAULT
+	giveitem ITEM_HM_SURF
+	return
+
+FireOpalCiudadCantera_Gym_Leader_SurfGiftText:
+	.string "Use Surf to explore the waters\nof Bahia Dorada and the coast.$"
 
 FireOpalCiudadCantera_Gym_Leader_Wait:
 	msgbox FireOpalCiudadCantera_Gym_Leader_WaitText, MSGBOX_DEFAULT
