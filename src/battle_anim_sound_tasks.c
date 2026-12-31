@@ -136,6 +136,7 @@ void SoundTask_PlayCryHighPitch(u8 taskId)
     enum Species species = 0;
     s8 pan = BattleAnimAdjustPanning(SOUND_PAN_ATTACKER);
     enum AnimBattler animBattler = gBattleAnimArgs[0];
+    u8 cryBattler = MAX_BATTLERS_COUNT;
     if (IsContest())
     {
         if (animBattler == ANIM_ATTACKER)
@@ -175,11 +176,12 @@ void SoundTask_PlayCryHighPitch(u8 taskId)
             return;
         }
 
+        cryBattler = battler;
         species = (GetIllusionMonSpecies(battler) != SPECIES_NONE) ? GetIllusionMonSpecies(battler) : gAnimBattlerSpecies[battler];
     }
 
     if (species != SPECIES_NONE)
-        PlayCry_ByMode(species, pan, CRY_MODE_HIGH_PITCH);
+        PlayCry_Battle(cryBattler, species, pan, CRY_MODE_HIGH_PITCH, BATTLE_CRY_NORMAL);
 
     DestroyAnimVisualTask(taskId);
 }
@@ -189,6 +191,7 @@ void SoundTask_PlayDoubleCry(u8 taskId)
     enum Species species = 0;
     s8 pan = BattleAnimAdjustPanning(SOUND_PAN_ATTACKER);
     enum AnimBattler animBattler = gBattleAnimArgs[0];
+    u8 cryBattler = MAX_BATTLERS_COUNT;
     if (IsContest())
     {
         if (animBattler == ANIM_ATTACKER)
@@ -228,19 +231,21 @@ void SoundTask_PlayDoubleCry(u8 taskId)
             return;
         }
 
+        cryBattler = battler;
         species = (GetIllusionMonSpecies(battler) != SPECIES_NONE) ? GetIllusionMonSpecies(battler) : gAnimBattlerSpecies[battler];
     }
 
     gTasks[taskId].data[0] = gBattleAnimArgs[1];
     gTasks[taskId].data[1] = species;
     gTasks[taskId].data[2] = pan;
+    gTasks[taskId].data[3] = cryBattler;
 
     if (species != SPECIES_NONE)
     {
         if (gBattleAnimArgs[1] == DOUBLE_CRY_GROWL)
-            PlayCry_ByMode(species, pan, CRY_MODE_GROWL_1);
+            PlayCry_Battle(cryBattler, species, pan, CRY_MODE_GROWL_1, BATTLE_CRY_NORMAL);
         else // DOUBLE_CRY_ROAR
-            PlayCry_ByMode(species, pan, CRY_MODE_ROAR_1);
+            PlayCry_Battle(cryBattler, species, pan, CRY_MODE_ROAR_1, BATTLE_CRY_NORMAL);
 
         gTasks[taskId].func = SoundTask_PlayDoubleCry_Step;
     }
@@ -265,7 +270,7 @@ static void SoundTask_PlayDoubleCry_Step(u8 taskId)
         {
             if (!IsCryPlaying())
             {
-                PlayCry_ByMode(species, pan, CRY_MODE_GROWL_2);
+                PlayCry_Battle(gTasks[taskId].data[3], species, pan, CRY_MODE_GROWL_2, BATTLE_CRY_NORMAL);
                 DestroyAnimVisualTask(taskId);
             }
         }
@@ -273,7 +278,7 @@ static void SoundTask_PlayDoubleCry_Step(u8 taskId)
         {
             if (!IsCryPlaying())
             {
-                PlayCry_ByMode(species, pan, CRY_MODE_ROAR_2);
+                PlayCry_Battle(gTasks[taskId].data[3], species, pan, CRY_MODE_ROAR_2, BATTLE_CRY_NORMAL);
                 DestroyAnimVisualTask(taskId);
             }
         }
@@ -296,12 +301,13 @@ void SoundTask_WaitForCry(u8 taskId)
 void SoundTask_PlayNormalCry(u8 taskId)
 {
     enum Species species = (GetIllusionMonSpecies(gBattleAnimAttacker) != SPECIES_NONE) ? GetIllusionMonSpecies(gBattleAnimAttacker) : gAnimBattlerSpecies[gBattleAnimAttacker];
-    PlayCry_ByMode(species, BattleAnimAdjustPanning(SOUND_PAN_ATTACKER), CRY_MODE_NORMAL);
+    PlayCry_Battle(IsContest() ? MAX_BATTLERS_COUNT : gBattleAnimAttacker, species, BattleAnimAdjustPanning(SOUND_PAN_ATTACKER), CRY_MODE_NORMAL, BATTLE_CRY_NORMAL);
     gTasks[taskId].func = SoundTask_WaitForCry;
 }
 
 #define tSpecies data[1]
 #define tPan     data[2]
+#define tCryBattler data[3]
 #define tState   data[9]
 #define tLastCry data[10] // If it's not the last cry, don't try to restore the BGM, because another is coming
 
@@ -320,6 +326,7 @@ void SoundTask_PlayCryWithEcho(u8 taskId)
 
     gTasks[taskId].tSpecies = species;
     gTasks[taskId].tPan = pan;
+    gTasks[taskId].tCryBattler = IsContest() ? MAX_BATTLERS_COUNT : gBattleAnimAttacker;
 
     if (species != SPECIES_NONE)
         gTasks[taskId].func = SoundTask_PlayCryWithEcho_Step;
@@ -330,7 +337,7 @@ void SoundTask_PlayCryWithEcho(u8 taskId)
 void SoundTask_PlayDynamaxCry(u8 taskId)
 {
     enum Species species = (GetIllusionMonSpecies(gBattleAnimAttacker) != SPECIES_NONE) ? GetIllusionMonSpecies(gBattleAnimAttacker) : gAnimBattlerSpecies[gBattleAnimAttacker];
-    PlayCry_ByMode(species, BattleAnimAdjustPanning(SOUND_PAN_ATTACKER), CRY_MODE_DYNAMAX);
+    PlayCry_Battle(IsContest() ? MAX_BATTLERS_COUNT : gBattleAnimAttacker, species, BattleAnimAdjustPanning(SOUND_PAN_ATTACKER), CRY_MODE_DYNAMAX, BATTLE_CRY_NORMAL);
     gTasks[taskId].func = SoundTask_WaitForCry;
 }
 
@@ -343,7 +350,7 @@ static void SoundTask_PlayCryWithEcho_Step(u8 taskId)
     switch (gTasks[taskId].tState)
     {
     case 2:
-        PlayCry_DuckNoRestore(species, pan, CRY_MODE_ECHO_START);
+        PlayCry_Battle(gTasks[taskId].tCryBattler, species, pan, CRY_MODE_ECHO_START, BATTLE_CRY_DUCK_NO_RESTORE);
         gTasks[taskId].tState++;
         break;
     case 1:
@@ -360,9 +367,9 @@ static void SoundTask_PlayCryWithEcho_Step(u8 taskId)
         break;
     default:
         if (!gTasks[taskId].tLastCry)
-            PlayCry_DuckNoRestore(species, pan, CRY_MODE_ECHO_END);
+            PlayCry_Battle(gTasks[taskId].tCryBattler, species, pan, CRY_MODE_ECHO_END, BATTLE_CRY_DUCK_NO_RESTORE);
         else
-            PlayCry_ByMode(species, pan, CRY_MODE_ECHO_END);
+            PlayCry_Battle(gTasks[taskId].tCryBattler, species, pan, CRY_MODE_ECHO_END, BATTLE_CRY_NORMAL);
 
         DestroyAnimVisualTask(taskId);
         break;

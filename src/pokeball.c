@@ -748,9 +748,9 @@ static void Task_PlayCryWhenReleasedFromBall(u8 taskId)
     case 1:
         // Play single cry
         if (ShouldPlayNormalMonCry(mon) == TRUE)
-            PlayCry_ByMode(species, pan, CRY_MODE_NORMAL);
+            PlayCry_Battle(battler, species, pan, CRY_MODE_NORMAL, BATTLE_CRY_NORMAL);
         else
-            PlayCry_ByMode(species, pan, CRY_MODE_WEAK);
+            PlayCry_Battle(battler, species, pan, CRY_MODE_WEAK, BATTLE_CRY_NORMAL);
         gBattleSpritesDataPtr->healthBoxesData[battler].waitForCry = FALSE;
         DestroyTask(taskId);
         break;
@@ -764,9 +764,9 @@ static void Task_PlayCryWhenReleasedFromBall(u8 taskId)
         {
             // Play first doubles cry
             if (ShouldPlayNormalMonCry(mon) == TRUE)
-                PlayCry_ReleaseDouble(species, pan, CRY_MODE_DOUBLES);
+                PlayCry_Battle(battler, species, pan, CRY_MODE_DOUBLES, BATTLE_CRY_RELEASE_DOUBLE);
             else
-                PlayCry_ReleaseDouble(species, pan, CRY_MODE_WEAK_DOUBLES);
+                PlayCry_Battle(battler, species, pan, CRY_MODE_WEAK_DOUBLES, BATTLE_CRY_RELEASE_DOUBLE);
 
             gBattleSpritesDataPtr->healthBoxesData[battler].waitForCry = FALSE;
             DestroyTask(taskId);
@@ -804,9 +804,9 @@ static void Task_PlayCryWhenReleasedFromBall(u8 taskId)
         }
         // Play second doubles cry
         if (ShouldPlayNormalMonCry(mon) == TRUE)
-            PlayCry_ReleaseDouble(species, pan, CRY_MODE_NORMAL);
+            PlayCry_Battle(battler, species, pan, CRY_MODE_NORMAL, BATTLE_CRY_RELEASE_DOUBLE);
         else
-            PlayCry_ReleaseDouble(species, pan, CRY_MODE_WEAK);
+            PlayCry_Battle(battler, species, pan, CRY_MODE_WEAK, BATTLE_CRY_RELEASE_DOUBLE);
 
         gBattleSpritesDataPtr->healthBoxesData[battler].waitForCry = FALSE;
         DestroyTask(taskId);

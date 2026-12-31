@@ -2829,7 +2829,7 @@ void BtlController_HandleFaintingCry(enum BattlerId battler)
     else
         pan = 25;
 
-    PlayCry_ByMode(GetMonData(&party[gBattlerPartyIndexes[battler]], MON_DATA_SPECIES), pan, CRY_MODE_FAINT);
+    PlayCry_Battle(battler, GetMonData(&party[gBattlerPartyIndexes[battler]], MON_DATA_SPECIES), pan, CRY_MODE_FAINT, BATTLE_CRY_NORMAL);
     BtlController_Complete(battler);
 }
 
@@ -3103,7 +3103,7 @@ static void LaunchKOAnimation(enum BattlerId battlerId, u16 animId, bool32 isFro
         LaunchAnimationTaskForBackSprite(&gSprites[spriteId], animId);
     }
 
-    PlayCry_Normal(species, CRY_PRIORITY_NORMAL);
+    PlayCry_Battle(battlerId, species, CRY_PRIORITY_NORMAL, CRY_MODE_NORMAL, BATTLE_CRY_NORMAL);
 }
 
 static u32 ReturnAnimIdForBattler(bool32 wasPlayerSideKnockedOut, u32 specificBattler)

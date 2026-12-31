@@ -427,6 +427,7 @@ enum __attribute__((packed)) Ability
     // Jessie laid down the offensive edge of Containment Protocol.
     ABILITY_STAND_DOWN,
     ABILITY_SHADOW_RAGE,
+    ABILITY_SHADOW, // Enemy trainer-party marker; never assign to SpeciesInfo.
     ABILITIES_COUNT,
 };
 

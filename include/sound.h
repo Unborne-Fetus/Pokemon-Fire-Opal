@@ -23,6 +23,13 @@ bool8 IsBGMPausedOrStopped(void);
 void FadeInBGM(u8 speed);
 void FadeOutBGM(u8 speed);
 bool8 IsBGMStopped(void);
+enum BattleCryPlayback
+{
+    BATTLE_CRY_NORMAL,
+    BATTLE_CRY_RELEASE_DOUBLE,
+    BATTLE_CRY_DUCK_NO_RESTORE,
+};
+void PlayCry_Battle(u8 battler, enum Species species, s8 pan, u8 mode, enum BattleCryPlayback playback);
 void PlayCry_Normal(enum Species species, s8 pan);
 void PlayCry_NormalNoDucking(enum Species species, s8 pan, s8 volume, u8 priority);
 void PlayCry_ByMode(enum Species species, s8 pan, u8 mode);

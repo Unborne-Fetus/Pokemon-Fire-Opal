@@ -2951,6 +2951,7 @@ static void ClearSetDataOnLeave(enum BattlerId battler)
     gBattleMons[battler].volatiles.shadowRageActive = FALSE;
     gBattleStruct->battlerState[battler].standDownUsed = FALSE;
     gBattleStruct->battlerState[battler].standDownTriggerPending = FALSE;
+    gBattleStruct->battlerState[battler].shadowEntryApplied = FALSE;
     gBattleStruct->battlerState[battler].canPickupItem = FALSE;
     gBattleStruct->battlerState[battler].wasAboveHalfHp = gBattleMons[battler].hp > gBattleMons[battler].maxHP / 2;
     gBattleStruct->choicedMove[battler] = MOVE_NONE;

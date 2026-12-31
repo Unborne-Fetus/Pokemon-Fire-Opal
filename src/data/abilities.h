@@ -3086,4 +3086,10 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
         .description = COMPOUND_STRING("May enter Reverse Mode; loses HP while enraged."),
         .aiRating = 4,
     },
+    [ABILITY_SHADOW] =
+    {
+        .name = _("Shadow"),
+        .description = COMPOUND_STRING("Enemy-only: Atk, Sp. Atk, Speed +2; defenses -2 on entry."),
+        .aiRating = 8,
+    },
 };

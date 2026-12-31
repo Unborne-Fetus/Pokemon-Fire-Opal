@@ -2,6 +2,7 @@
 #include "gba/m4a_internal.h"
 #include "sound.h"
 #include "battle.h"
+#include "fire_opal_shadow.h"
 #include "m4a.h"
 #include "main.h"
 #include "overworld.h"
@@ -36,6 +37,9 @@ extern struct ToneData gCryTable_Reverse[];
 static void Task_Fanfare(u8 taskId);
 static void CreateFanfareTask(void);
 static void RestoreBGMVolumeAfterPokemonCry(void);
+static void PlayCryInternalEx(enum Species species, s8 pan, s8 volume, u8 priority, u8 mode, bool32 shadow);
+static void Task_ShadowCryWarble(u8 taskId);
+static EWRAM_DATA struct MusicPlayerInfo *sShadowCryPlayer = NULL;
 
 // The 1st argument in the table is the length of the fanfare, measured in frames. This is calculated by taking the duration of the midi file, multiplying by 59.72750056960583, and rounding up to the next nearest integer.
 static const struct Fanfare sFanfares[] = {
@@ -371,8 +375,63 @@ void PlayCry_Script(enum Species species, u8 mode)
     RestoreBGMVolumeAfterPokemonCry();
 }
 
+// Modulation is tied to the current cry player, never to species IDs.
+static void CancelShadowCryWarble(void)
+{
+    u8 taskId = FindTaskIdByFunc(Task_ShadowCryWarble);
+    if (taskId != TASK_NONE)
+        DestroyTask(taskId);
+    if (sShadowCryPlayer != NULL && IsPokemonCryPlaying(sShadowCryPlayer))
+        m4aMPlayPitchControl(sShadowCryPlayer, TRACKS_ALL, 0);
+    sShadowCryPlayer = NULL;
+}
+
+static void Task_ShadowCryWarble(u8 taskId)
+{
+    u32 frame = gTasks[taskId].data[0]++;
+    if (sShadowCryPlayer == NULL || sShadowCryPlayer != gMPlay_PokemonCry
+     || frame >= 180 || (frame > 3 && !IsPokemonCryPlaying(sShadowCryPlayer)))
+    {
+        CancelShadowCryWarble();
+        return;
+    }
+    m4aMPlayPitchControl(sShadowCryPlayer, TRACKS_ALL, FireOpalShadowCryPitchOffset(frame));
+}
+
+void PlayCry_Battle(u8 battler, enum Species species, s8 pan, u8 mode, enum BattleCryPlayback playback)
+{
+    if (!FireOpalShadowIsBattler(battler))
+    {
+        if (playback == BATTLE_CRY_RELEASE_DOUBLE)
+            PlayCry_ReleaseDouble(species, pan, mode);
+        else if (playback == BATTLE_CRY_DUCK_NO_RESTORE)
+            PlayCry_DuckNoRestore(species, pan, mode);
+        else
+            PlayCry_ByMode(species, pan, mode);
+        return;
+    }
+
+    // Preserve existing weak, faint, double, echo, pan and ducking timings.
+    if (mode != CRY_MODE_DOUBLES
+     && (playback != BATTLE_CRY_RELEASE_DOUBLE || !(gBattleTypeFlags & BATTLE_TYPE_MULTI)))
+        m4aMPlayVolumeControl(&gMPlayInfo_BGM, TRACKS_ALL, 85);
+    PlayCryInternalEx(species, pan, CRY_VOLUME, CRY_PRIORITY_NORMAL, mode, TRUE);
+    if (mode != CRY_MODE_DOUBLES && playback != BATTLE_CRY_RELEASE_DOUBLE)
+    {
+        gPokemonCryBGMDuckingCounter = 2;
+        if (playback == BATTLE_CRY_NORMAL)
+            RestoreBGMVolumeAfterPokemonCry();
+    }
+}
+
 void PlayCryInternal(enum Species species, s8 pan, s8 volume, u8 priority, u8 mode)
 {
+    PlayCryInternalEx(species, pan, volume, priority, mode, FALSE);
+}
+
+static void PlayCryInternalEx(enum Species species, s8 pan, s8 volume, u8 priority, u8 mode, bool32 shadow)
+{
+    CancelShadowCryWarble();
     bool32 reverse;
     u32 release;
     u32 length;
@@ -466,6 +525,12 @@ void PlayCryInternal(enum Species species, s8 pan, s8 volume, u8 priority, u8 mo
         break;
     }
 
+    if (shadow)
+    {
+        pitch -= 1024; // Four semitones below the original cry mode.
+        chorus = 32;  // Slightly detuned second voice.
+    }
+
     SetPokemonCryVolume(volume);
     SetPokemonCryPanpot(pan);
     SetPokemonCryPitch(pitch);
@@ -480,6 +545,14 @@ void PlayCryInternal(enum Species species, s8 pan, s8 volume, u8 priority, u8 mo
     {
         cryId--;
         gMPlay_PokemonCry = SetPokemonCryTone(reverse ? &gCryTable_Reverse[cryId] : &gCryTable[cryId]);
+        if (shadow)
+        {
+            sShadowCryPlayer = gMPlay_PokemonCry;
+            CreateTask(Task_ShadowCryWarble, 1);
+            // CreateTask returns slot zero even if the task array is full.
+            if (!FuncIsActiveTask(Task_ShadowCryWarble))
+                sShadowCryPlayer = NULL;
+        }
     }
 }
 
@@ -498,12 +571,14 @@ bool8 IsCryFinished(void)
 
 void StopCryAndClearCrySongs(void)
 {
+    CancelShadowCryWarble();
     m4aMPlayStop(gMPlay_PokemonCry);
     ClearPokemonCrySongs();
 }
 
 void StopCry(void)
 {
+    CancelShadowCryWarble();
     m4aMPlayStop(gMPlay_PokemonCry);
 }
 

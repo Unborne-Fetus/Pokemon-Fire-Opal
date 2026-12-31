@@ -544,7 +544,8 @@ struct BattlerState
     u16 isFirstTurn:2; // Starts at 2 on switch in and counts down during end turn
     u16 standDownUsed:1; // First actual HP-damaging hit this switch-in has resolved.
     u16 standDownTriggerPending:1; // Apply defensive stat changes after the first hit.
-    u16 padding:6;
+    u16 shadowEntryApplied:1; // Enemy encounter trait; once per entry.
+    u16 padding:5;
     // End of Word
 };
 

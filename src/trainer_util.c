@@ -153,7 +153,8 @@ void GenerateMonFromTrainerMon(struct Pokemon *mon, const struct TrainerMon *tra
     SetMonData(mon, MON_DATA_HELD_ITEM, &trainerMon->heldItem);
 
     bool32 abilitySet = FALSE;
-    if (trainerMon->ability)
+    // Shadow is a trainer-only encounter marker, not a party ability slot.
+    if (trainerMon->ability && trainerMon->ability != ABILITY_SHADOW)
     {
         abilitySet = SetCorrectAbilityNum(mon, trainerMon->species, trainerMon->ability);
     }

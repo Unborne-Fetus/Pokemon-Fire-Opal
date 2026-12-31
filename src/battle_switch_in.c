@@ -1,5 +1,6 @@
 #include "global.h"
 #include "battle.h"
+#include "fire_opal_shadow.h"
 #include "battle_hold_effects.h"
 #include "battle_stat_change.h"
 #include "battle_util.h"
@@ -273,6 +274,13 @@ static bool32 FirstEventBlockEvents(struct BattleCalcValues *calcValues)
         }
         break;
     case FIRST_EVENT_BLOCK_GENERAL_ABILITIES:
+        if (FireOpalShadowTryEntry(battler))
+        {
+            gBattleScripting.battler = battler;
+            BattleScriptCall(BattleScript_ShadowAwakens);
+            // Keep this block pending; the normal ability must still activate.
+            return TRUE;
+        }
         if (TryPrimalReversion(battler)
          || AbilityBattleEffects(ABILITYEFFECT_ON_SWITCHIN, battler, calcValues->abilities[battler], MOVE_NONE, gBattleStruct->battlerState[battler].switchIn)
          || TryClearIllusion(battler, calcValues->abilities[battler]))
