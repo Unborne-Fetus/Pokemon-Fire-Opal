@@ -8301,7 +8301,7 @@
         .catchRate = 65, .expYield = 220, .evYield_SpAttack = 3,
         .genderRatio = PERCENT_FEMALE(50), .eggCycles = 20, .friendship = STANDARD_FRIENDSHIP,
         .growthRate = GROWTH_MEDIUM_FAST, .eggGroups = MON_EGG_GROUPS(EGG_GROUP_GRASS),
-        .abilities = { ABILITY_WATER_ABSORB, ABILITY_CHLOROPHYLL, ABILITY_STORM_DRAIN },
+        .abilities = { ABILITY_NOPALES, ABILITY_CHLOROPHYLL, ABILITY_STORM_DRAIN },
         .bodyColor = BODY_COLOR_GREEN,
         .speciesName = _("Mariactus"), .cryId = CRY_NONE, .natDexNum = NATIONAL_DEX_FO_1060,
         .categoryName = _("Mariachi"), .height = 18, .weight = 540,

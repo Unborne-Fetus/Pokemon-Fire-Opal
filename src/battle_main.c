@@ -4424,10 +4424,6 @@ u32 GetBattlerTotalSpeedStat(enum BattlerId battler, enum Ability ability, enum 
 {
     u32 speed = gBattleMons[battler].speed;
 
-    // stat stages
-    speed *= gStatStageRatios[gBattleMons[battler].statStages[STAT_SPEED]][0];
-    speed /= gStatStageRatios[gBattleMons[battler].statStages[STAT_SPEED]][1];
-
     u32 weather = GetWeather();
     u32 speedStage = gBattleMons[battler].statStages[STAT_SPEED];
 

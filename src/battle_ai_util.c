@@ -81,6 +81,20 @@ static bool32 AI_CanBattlerHitBothFoesInTerrain(enum BattlerId battler, enum Mov
 enum MoveTarget AI_GetBattlerMoveTargetType(enum BattlerId battler, enum Move move)
 {
     enum BattleMoveEffects effect = GetMoveEffect(move);
+    enum MoveTarget target = GetMoveTarget(move);
+    if (GetMoveType(move) == TYPE_WATER
+     && (target == TARGET_BOTH || target == TARGET_FOES_AND_ALLY || target == TARGET_ALL_BATTLERS))
+    {
+        for (enum BattlerId i = 0; i < gBattlersCount; i++)
+        {
+            if (IsBattlerAlive(i) && gAiLogicData->abilities[i] == ABILITY_NOPALES)
+                return TARGET_SELECTED;
+        }
+    }
+    if (gAiLogicData->abilities[battler] == ABILITY_FLAME_TONGUE
+     && GetMoveType(move) == TYPE_FIRE && !IsBattleMoveStatus(move)
+     && (target == TARGET_SELECTED || target == TARGET_OPPONENT || target == TARGET_RANDOM))
+        return TARGET_BOTH;
     if (effect == EFFECT_CURSE && !IS_BATTLER_OF_TYPE(battler, TYPE_GHOST))
         return TARGET_USER;
     if (AI_CanBattlerHitBothFoesInTerrain(battler, move, effect))
@@ -598,7 +612,16 @@ bool32 IsDamageMoveUnusable(struct DamageContext *ctx)
     if (AI_CanMoveBeBlockedByTarget(ctx))
         return TRUE;
 
-    // Limited to Lighning Rod and Storm Drain because otherwise the AI would consider Water Absorb, etc...
+    // Only abilities which redirect attacks from a different target. Nopales
+    // also intercepts Water attacks from its own team.
+    if (ctx->moveType == TYPE_WATER && !IsTargetingPartner(ctx->battlerAtk, ctx->battlerDef))
+    {
+        for (enum BattlerId i = 0; i < gBattlersCount; i++)
+        {
+            if (IsBattlerAlive(i) && ctx->abilities[i] == ABILITY_NOPALES)
+                return TRUE;
+        }
+    }
     if (partnerDefAbility == ABILITY_LIGHTNING_ROD || partnerDefAbility == ABILITY_STORM_DRAIN)
     {
         u32 originalTarget = ctx->battlerDef; // Need to preserve origin target;
@@ -5815,6 +5838,7 @@ bool32 ShouldTriggerAbility(enum BattlerId battlerAtk, enum BattlerId battlerDef
         case ABILITY_DRY_SKIN:
         case ABILITY_VOLT_ABSORB:
         case ABILITY_WATER_ABSORB:
+        case ABILITY_NOPALES:
             return (gAiThinkingStruct->aiFlags[battlerDef] & AI_FLAG_HP_AWARE);
 
         case ABILITY_RATTLED:
