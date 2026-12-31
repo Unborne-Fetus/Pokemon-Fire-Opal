@@ -53,6 +53,26 @@ static EWRAM_DATA struct HallofFameTeam *sHofMonPtr = NULL;
 static EWRAM_DATA struct HofGfx *sHofGfxPtr = NULL;
 EWRAM_DATA struct HallofFameTeam *gHoFSaveBuffer = NULL;
 
+// Preserve the prior private 293-roster Hall of Fame egg encoding. This is
+// display-only for historical records and does not rewrite existing saves.
+static enum Species HallOfFameSpeciesForDisplay(enum Species species)
+{
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (species == SPECIES_FO_LEGACY_HOF_EGG_293)
+        return SPECIES_EGG;
+#endif
+    return species;
+}
+
+static enum Species HallOfFameSpeciesForRecord(enum Species species)
+{
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (species == SPECIES_EGG)
+        return SPECIES_FO_LEGACY_HOF_EGG_293;
+#endif
+    return species;
+}
+
 static void ClearVramOamPltt_LoadHofPal(void);
 static void LoadHofGfx(void);
 static void InitHofBgs(void);
@@ -437,7 +457,7 @@ static void Task_Hof_InitMonData(u8 taskId)
         u8 nickname[POKEMON_NAME_LENGTH + 1];
         if (GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES))
         {
-            sHofMonPtr->mon[i].species = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES_OR_EGG);
+            sHofMonPtr->mon[i].species = HallOfFameSpeciesForRecord(GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_SPECIES_OR_EGG));
             sHofMonPtr->mon[i].tid = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_OT_ID);
             sHofMonPtr->mon[i].isShiny = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_IS_SHINY);
             sHofMonPtr->mon[i].personality = GetMonData(&gParties[B_TRAINER_PLAYER][i], MON_DATA_PERSONALITY);
@@ -580,14 +600,14 @@ static void Task_Hof_DisplayMon(u8 taskId)
         destY = sHallOfFame_MonHalfTeamPositions[currMonId][3];
     }
 
-    if (currMon->species == SPECIES_EGG)
+    if (HallOfFameSpeciesForDisplay(currMon->species) == SPECIES_EGG)
         destY += 10;
 
-    spriteId = CreateMonPicSprite_Affine(currMon->species, currMon->isShiny, currMon->personality, MON_PIC_AFFINE_FRONT, startX, startY, currMonId, TAG_NONE);
+    spriteId = CreateMonPicSprite_Affine(HallOfFameSpeciesForDisplay(currMon->species), currMon->isShiny, currMon->personality, MON_PIC_AFFINE_FRONT, startX, startY, currMonId, TAG_NONE);
     gSprites[spriteId].tDestinationX = destX;
     gSprites[spriteId].tDestinationY = destY;
     gSprites[spriteId].data[0] = 0;
-    gSprites[spriteId].tSpecies = currMon->species;
+    gSprites[spriteId].tSpecies = HallOfFameSpeciesForDisplay(currMon->species);
     gSprites[spriteId].callback = SpriteCB_GetOnScreenAndAnimate;
     gTasks[taskId].tMonSpriteId(currMonId) = spriteId;
     ClearDialogWindowAndFrame(0, TRUE);
@@ -898,7 +918,7 @@ static void Task_HofPC_DrawSpritesPrintText(u8 taskId)
 
     for (i = 0; i < PARTY_SIZE; i++, currMon++)
     {
-        if (currMon->species != 0)
+        if (HallOfFameSpeciesForDisplay(currMon->species) != 0)
             gTasks[taskId].tMonNo++;
     }
 
@@ -906,7 +926,7 @@ static void Task_HofPC_DrawSpritesPrintText(u8 taskId)
 
     for (i = 0; i < PARTY_SIZE; i++, currMon++)
     {
-        if (currMon->species != 0)
+        if (HallOfFameSpeciesForDisplay(currMon->species) != 0)
         {
             u16 spriteId;
             s16 posX, posY;
@@ -922,10 +942,10 @@ static void Task_HofPC_DrawSpritesPrintText(u8 taskId)
                 posY = sHallOfFame_MonHalfTeamPositions[i][3];
             }
 
-            if (currMon->species == SPECIES_EGG)
+            if (HallOfFameSpeciesForDisplay(currMon->species) == SPECIES_EGG)
                 posY += 10;
 
-            spriteId = CreateMonPicSprite(currMon->species, currMon->isShiny, currMon->personality, TRUE, posX, posY, i, TAG_NONE);
+            spriteId = CreateMonPicSprite(HallOfFameSpeciesForDisplay(currMon->species), currMon->isShiny, currMon->personality, TRUE, posX, posY, i, TAG_NONE);
             gSprites[spriteId].oam.priority = 1;
             gTasks[taskId].tMonSpriteId(i) = spriteId;
         }
@@ -971,10 +991,10 @@ static void Task_HofPC_PrintMonInfo(u8 taskId)
     BlendPalettesUnfaded(sHofFadePalettes, 0xC, RGB(16, 29, 24));
 
     currMon = &savedTeams->mon[gTasks[taskId].tCurrMonId];
-    if (currMon->species != SPECIES_EGG)
+    if (HallOfFameSpeciesForDisplay(currMon->species) != SPECIES_EGG)
     {
         StopCryAndClearCrySongs();
-        PlayCry_Normal(currMon->species, 0);
+        PlayCry_Normal(HallOfFameSpeciesForDisplay(currMon->species), 0);
     }
     HallOfFame_PrintMonInfo(currMon, 0, 14);
 
@@ -1117,10 +1137,10 @@ static void HallOfFame_PrintMonInfo(struct HallofFameMon *currMon, u8 unused1, u
     PutWindowTilemap(0);
 
     // dex number
-    if (currMon->species != SPECIES_EGG)
+    if (HallOfFameSpeciesForDisplay(currMon->species) != SPECIES_EGG)
     {
         stringPtr = StringCopy(text, gText_Number);
-        dexNumber = SpeciesToPokedexNum(currMon->species);
+        dexNumber = SpeciesToPokedexNum(HallOfFameSpeciesForDisplay(currMon->species));
         if (dexNumber != 0xFFFF)
         {
             if (IsNationalPokedexEnabled())
@@ -1150,7 +1170,7 @@ static void HallOfFame_PrintMonInfo(struct HallofFameMon *currMon, u8 unused1, u
     // nickname, species names, gender and level
     memcpy(text, currMon->nickname, POKEMON_NAME_LENGTH);
     text[POKEMON_NAME_LENGTH] = EOS;
-    if (currMon->species == SPECIES_EGG)
+    if (HallOfFameSpeciesForDisplay(currMon->species) == SPECIES_EGG)
     {
         width = GetStringCenterAlignXOffset(FONT_NORMAL, text, 0xD0);
         AddTextPrinterParameterized3(0, FONT_NORMAL, width, 1, sMonInfoTextColors, TEXT_SKIP_DRAW, text);
@@ -1166,11 +1186,11 @@ static void HallOfFame_PrintMonInfo(struct HallofFameMon *currMon, u8 unused1, u
         text[1] = EXT_CTRL_CODE_BEGIN;
         text[2] = EXT_CTRL_CODE_FONT;
         text[3] = fontId;
-        stringPtr = StringCopy(text + 4, GetSpeciesName(currMon->species));
+        stringPtr = StringCopy(text + 4, GetSpeciesName(HallOfFameSpeciesForDisplay(currMon->species)));
 
-        if (currMon->species != SPECIES_NIDORAN_M && currMon->species != SPECIES_NIDORAN_F)
+        if (HallOfFameSpeciesForDisplay(currMon->species) != SPECIES_NIDORAN_M && HallOfFameSpeciesForDisplay(currMon->species) != SPECIES_NIDORAN_F)
         {
-            switch (GetGenderFromSpeciesAndPersonality(currMon->species, currMon->personality))
+            switch (GetGenderFromSpeciesAndPersonality(HallOfFameSpeciesForDisplay(currMon->species), currMon->personality))
             {
             case MON_MALE:
                 stringPtr[0] = CHAR_MALE;

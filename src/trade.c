@@ -1571,6 +1571,10 @@ static u8 CheckValidityOfTradeMons(u8 *aliveMons, u8 playerPartyCount, u8 player
     }
     partnerMonIdx %= PARTY_SIZE;
     partnerSpecies = GetMonData(&gParties[B_TRAINER_OPPONENT_A][partnerMonIdx], MON_DATA_SPECIES);
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(partnerSpecies) || partnerSpecies == SPECIES_EGG)
+        return PARTNER_MON_INVALID;
+#endif
 
     // Can't trade specific species
     if (gSpeciesInfo[partnerSpecies].cannotBeTraded)
@@ -2419,6 +2423,10 @@ static enum CanTradeMon CanTradeSelectedMon(struct Pokemon *playerParty, int par
         }
     }
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(species[monIdx]) || species[monIdx] == SPECIES_EGG)
+        return CANT_TRADE_INVALID_MON;
+#endif
     // Can't trade specific species
     if (gSpeciesInfo[species[monIdx]].cannotBeTraded)
         return CANT_TRADE_INVALID_MON;
@@ -2502,6 +2510,12 @@ int GetUnionRoomTradeMessageId(struct RfuGameCompatibilityData player, struct Rf
             return UR_TRADE_MSG_CANT_TRADE_WITH_PARTNER_2;
     }
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(playerSpecies) || playerSpecies == SPECIES_EGG)
+        return UR_TRADE_MSG_MON_CANT_BE_TRADED;
+    if (partnerSpecies != SPECIES_EGG && !IsSpeciesEnabled(partnerSpecies))
+        return UR_TRADE_MSG_PARTNERS_MON_CANT_BE_TRADED;
+#endif
     // Can't trade specific species
     if (gSpeciesInfo[playerSpecies].cannotBeTraded)
         return UR_TRADE_MSG_MON_CANT_BE_TRADED;
@@ -2550,6 +2564,10 @@ int CanRegisterMonForTradingBoard(struct RfuGameCompatibilityData player, enum S
 {
     bool8 hasNationalDex = player.hasNationalDex;
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(species) || species == SPECIES_EGG)
+        return CANT_REGISTER_MON;
+#endif
     // Can't trade specific species
     if (gSpeciesInfo[species].cannotBeTraded)
         return CANT_REGISTER_MON;

@@ -5766,3 +5766,29 @@ bool8 CheckAddCoins(void)
     else
         return TRUE;
 }
+
+bool32 FireOpalLegendaryCaught(void)
+{
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    enum Species species = gSpecialVar_0x8004;
+    if (species != SPECIES_FO_GUIDE && species != SPECIES_FO_TESTER && species != SPECIES_FO_ECLIPSE)
+        return FALSE;
+    return GetSetPokedexFlag(SpeciesToNationalPokedexNum(species), FLAG_GET_CAUGHT);
+#else
+    return FALSE;
+#endif
+}
+void FireOpalLegendaryRecordCaught(void)
+{
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    enum Species species = gSpecialVar_0x8004;
+    if (GetBattleOutcome() != B_OUTCOME_CAUGHT)
+        return;
+    if (species == SPECIES_FO_GUIDE || species == SPECIES_FO_TESTER || species == SPECIES_FO_ECLIPSE)
+    {
+        enum NationalDexOrder dex = SpeciesToNationalPokedexNum(species);
+        GetSetPokedexFlag(dex, FLAG_SET_SEEN);
+        GetSetPokedexFlag(dex, FLAG_SET_CAUGHT);
+    }
+#endif
+}

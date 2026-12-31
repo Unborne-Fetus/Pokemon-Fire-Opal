@@ -4651,6 +4651,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .eggMoveLearnset = sSableyeEggMoveLearnset,
         .formSpeciesIdTable = sSableyeFormSpeciesIdTable,
         .formChangeTable = sSableyeFormChangeTable,
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_FO_1208}),
     },
 
 #if P_MEGA_EVOLUTIONS
@@ -7087,6 +7088,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         .levelUpLearnset = sTorkoalLevelUpLearnset,
         .teachableLearnset = sTorkoalTeachableLearnset,
         .eggMoveLearnset = sTorkoalEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 40, SPECIES_FO_1207}),
     },
 #endif //P_FAMILY_TORKOAL
 
@@ -7711,6 +7713,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
         )
         .levelUpLearnset = sCacturneLevelUpLearnset,
         .teachableLearnset = sCacturneTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 44, SPECIES_FO_1210}),
     },
 #endif //P_FAMILY_CACNEA
 

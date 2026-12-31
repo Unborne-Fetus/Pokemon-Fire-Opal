@@ -1369,6 +1369,9 @@ void ResetPokedex(void)
     gSaveBlock2Ptr->pokedex.spindaPersonality = 0;
     gSaveBlock2Ptr->pokedex.unknown3 = 0;
     DisableNationalPokedex();
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    FireOpalResetFakemonDexFlags();
+#endif
     for (i = 0; i < NUM_DEX_FLAG_BYTES; i++)
     {
         gSaveBlock1Ptr->dexCaught[i] = 0;
@@ -2091,18 +2094,50 @@ void CreatePokedexList(u8 dexMode, u8 order)
 
     sPokedexView->pokemonListCount = 0;
 #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
-    if (order == ORDER_NUMERICAL)
+    // The native Fire Opal Dex includes exactly the approved regional roster.
+    // Numerical shows every entry; A-Z includes seen, size/weight includes caught.
+    for (i = 0; i < FIRE_OPAL_ROSTER_COUNT; i++)
     {
-        for (i = 0; i < NATIONAL_DEX_COUNT; i++)
+        enum NationalDexOrder nationalNum = FireOpalRosterNationalAt(i + 1);
+        bool32 seen = GetSetPokedexFlag(nationalNum, FLAG_GET_SEEN);
+        bool32 caught = GetSetPokedexFlag(nationalNum, FLAG_GET_CAUGHT);
+        if (order != ORDER_NUMERICAL && !(order == ORDER_ALPHABETICAL ? seen : caught))
+            continue;
+        struct PokedexListItem item = {.dexNum = nationalNum, .seen = seen, .owned = caught};
+        u32 pos = sPokedexView->pokemonListCount++;
+        // Stable insertion by actual species data; equal values keep regional order.
+        if (order != ORDER_NUMERICAL)
         {
-            enum NationalDexOrder nationalNum = FireOpalRosterNationalAt(i + 1);
-            sPokedexView->pokedexList[i].dexNum = nationalNum ? nationalNum : 0xFFFF;
-            sPokedexView->pokedexList[i].seen = nationalNum && GetSetPokedexFlag(nationalNum, FLAG_GET_SEEN);
-            sPokedexView->pokedexList[i].owned = nationalNum && GetSetPokedexFlag(nationalNum, FLAG_GET_CAUGHT);
+            enum Species sp = FireOpalRosterSpeciesFromNational(nationalNum);
+            while (pos > 0)
+            {
+                enum Species prev = FireOpalRosterSpeciesFromNational(sPokedexView->pokedexList[pos - 1].dexNum);
+                bool32 before = FALSE;
+                if (order == ORDER_ALPHABETICAL)
+                    before = StringCompare(GetSpeciesName(sp), GetSpeciesName(prev)) < 0;
+                else if (order == ORDER_HEAVIEST)
+                    before = GetSpeciesWeight(sp) > GetSpeciesWeight(prev);
+                else if (order == ORDER_LIGHTEST)
+                    before = GetSpeciesWeight(sp) < GetSpeciesWeight(prev);
+                else if (order == ORDER_TALLEST)
+                    before = GetSpeciesHeight(sp) > GetSpeciesHeight(prev);
+                else if (order == ORDER_SMALLEST)
+                    before = GetSpeciesHeight(sp) < GetSpeciesHeight(prev);
+                if (!before)
+                    break;
+                sPokedexView->pokedexList[pos] = sPokedexView->pokedexList[pos - 1];
+                pos--;
+            }
         }
-        sPokedexView->pokemonListCount = FIRE_OPAL_ROSTER_COUNT;
-        return;
+        sPokedexView->pokedexList[pos] = item;
     }
+    for (i = sPokedexView->pokemonListCount; i < NATIONAL_DEX_COUNT; i++)
+    {
+        sPokedexView->pokedexList[i].dexNum = 0xFFFF;
+        sPokedexView->pokedexList[i].seen = FALSE;
+        sPokedexView->pokedexList[i].owned = FALSE;
+    }
+    return;
 #endif
 
     switch (dexMode)
@@ -4510,6 +4545,8 @@ s8 GetSetPokedexFlag(enum NationalDexOrder nationalDexNo, u8 caseID)
 #if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
     if (!FireOpalRosterIndexFromNational(nationalDexNo))
         return 0;
+    if (nationalDexNo > NATIONAL_DEX_PECHARUNT)
+        return FireOpalFakemonDexFlag(nationalDexNo, caseID);
 #endif
     nationalDexNo--;
     index = nationalDexNo / 8;
@@ -4540,6 +4577,13 @@ u16 GetNationalPokedexCount(u8 caseID)
     u16 count = 0;
     u16 i;
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (caseID == FLAG_GET_SEEN || caseID == FLAG_GET_CAUGHT)
+        for (i = 1; i <= FIRE_OPAL_ROSTER_COUNT; i++)
+            if (GetSetPokedexFlag(FireOpalRosterNationalAt(i), caseID))
+                count++;
+    return count;
+#endif
     for (i = 0; i < NATIONAL_DEX_COUNT; i++)
     {
         switch (caseID)

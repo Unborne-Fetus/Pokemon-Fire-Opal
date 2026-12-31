@@ -1,0 +1,280 @@
+{
+  "bug_ground_6": {
+    "names": [
+      "Dirtcoil",
+      "Chitunnel",
+      "Terravise"
+    ],
+    "types": [
+      "BUG",
+      "GROUND"
+    ],
+    "role": "tank",
+    "route": 204,
+    "category": "Burrow Serpent"
+  },
+  "bug_rock_2": {
+    "names": [
+      "Fossibug",
+      "Shalehorn",
+      "Relicrush"
+    ],
+    "types": [
+      "BUG",
+      "ROCK"
+    ],
+    "role": "physical",
+    "route": 203,
+    "category": "Relic Beetle"
+  },
+  "dark_68": {
+    "names": [
+      "Nightbeak",
+      "Grimcrest",
+      "Dreadtoucan"
+    ],
+    "types": [
+      "DARK",
+      "FLYING"
+    ],
+    "role": "swift",
+    "route": 208,
+    "category": "Jungle Beak"
+  },
+  "dark_grass_3": {
+    "names": [
+      "Thorncub",
+      "Bramblefang",
+      "Duskbriar"
+    ],
+    "types": [
+      "DARK",
+      "GRASS"
+    ],
+    "role": "physical",
+    "route": 207,
+    "category": "Thorn Wolf"
+  },
+  "dark_rock_4": {
+    "names": [
+      "Pebblevix",
+      "Shadevix",
+      "Obsidivix"
+    ],
+    "types": [
+      "DARK",
+      "ROCK"
+    ],
+    "role": "swift",
+    "route": 205,
+    "category": "Shadow Fox"
+  },
+  "dark_steel_5": {
+    "names": [
+      "Rivetsly",
+      "Ferrogloom",
+      "Steelpall"
+    ],
+    "types": [
+      "DARK",
+      "STEEL"
+    ],
+    "role": "tank",
+    "route": 209,
+    "category": "Steel Spirit"
+  },
+  "fairy_35": {
+    "names": [
+      "Dreamguana",
+      "Glimguana",
+      "Jewelguana"
+    ],
+    "types": [
+      "FAIRY",
+      "GRASS"
+    ],
+    "role": "special",
+    "route": 203,
+    "category": "Dream Lizard"
+  },
+  "fairy_ground_6": {
+    "names": [
+      "Dustvark",
+      "Glimmvark",
+      "Crystavark"
+    ],
+    "types": [
+      "FAIRY",
+      "GROUND"
+    ],
+    "role": "special",
+    "route": 204,
+    "category": "Dust Vark"
+  },
+  "fighting_poison_3": {
+    "names": [
+      "Jabven",
+      "Grapven",
+      "Toxigrapple"
+    ],
+    "types": [
+      "FIGHTING",
+      "POISON"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "Venom Guard"
+  },
+  "fire_39": {
+    "names": [
+      "Suncub",
+      "Solarursa",
+      "Heliursa"
+    ],
+    "types": [
+      "FIRE"
+    ],
+    "role": "physical",
+    "route": 208,
+    "category": "Sun Bear"
+  },
+  "fire_56": {
+    "names": [
+      "Flamarm",
+      "Pyromarm",
+      "Magmarmot"
+    ],
+    "types": [
+      "FIRE"
+    ],
+    "role": "swift",
+    "route": 208,
+    "category": "Flame Monkey"
+  },
+  "fire_58": {
+    "names": [
+      "Emberchids",
+      "Pyrochid",
+      "Flaremantis"
+    ],
+    "types": [
+      "FIRE",
+      "BUG"
+    ],
+    "role": "physical",
+    "route": 207,
+    "category": "Orchid Mantis"
+  },
+  "fire_66": {
+    "names": [
+      "Magmaclam",
+      "Pyropearl",
+      "Lavaoyster"
+    ],
+    "types": [
+      "FIRE",
+      "ROCK"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Magma Clam"
+  },
+  "fire_68": {
+    "names": [
+      "Eyember",
+      "Cyclava",
+      "Infernogiant"
+    ],
+    "types": [
+      "FIRE",
+      "ROCK"
+    ],
+    "role": "physical",
+    "route": 209,
+    "category": "Lava Cyclops"
+  },
+  "fire_75": {
+    "names": [
+      "Wispchid",
+      "Hauntchid",
+      "Pyrophantom"
+    ],
+    "types": [
+      "FIRE",
+      "GHOST"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Ghost Orchid"
+  },
+  "fire_95": {
+    "names": [
+      "Cindrip",
+      "Magmafish",
+      "Leviathanox"
+    ],
+    "types": [
+      "FIRE",
+      "DRAGON"
+    ],
+    "role": "special",
+    "route": 210,
+    "category": "Fire Leviathan"
+  },
+  "fire_electric_4": {
+    "names": [
+      "Sparkchick",
+      "Voltbloom",
+      "Thundraze"
+    ],
+    "types": [
+      "FIRE",
+      "ELECTRIC"
+    ],
+    "role": "swift",
+    "route": 208,
+    "category": "Thunderbird"
+  },
+  "flying_66": {
+    "names": [
+      "Sunseep",
+      "Sunwing",
+      "Helioenix"
+    ],
+    "types": [
+      "FLYING",
+      "GRASS"
+    ],
+    "role": "swift",
+    "route": 202,
+    "category": "Sunflower Bird"
+  },
+  "ghost_67": {
+    "names": [
+      "Mistmemory",
+      "Fogrecollect",
+      "Memoriver"
+    ],
+    "types": [
+      "GHOST",
+      "WATER"
+    ],
+    "role": "special",
+    "route": 210,
+    "category": "River Spirit"
+  },
+  "ghost_flying_4": {
+    "names": [
+      "Geckowisp",
+      "Geckoshade",
+      "Phantogecko"
+    ],
+    "types": [
+      "GHOST",
+      "FLYING"
+    ],
+    "role": "swift",
+    "route": 210,
+    "category": "Gecko Spirit"
+  }
+}

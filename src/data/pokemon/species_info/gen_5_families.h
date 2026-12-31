@@ -5534,6 +5534,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .levelUpLearnset = sMaractusLevelUpLearnset,
         .teachableLearnset = sMaractusTeachableLearnset,
         .eggMoveLearnset = sMaractusEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_FO_1060}),
     },
 #endif //P_FAMILY_MARACTUS
 
@@ -12138,6 +12139,7 @@ const struct SpeciesInfo gSpeciesInfoGen5[] =
         .levelUpLearnset = sHeatmorLevelUpLearnset,
         .teachableLearnset = sHeatmorTeachableLearnset,
         .eggMoveLearnset = sHeatmorEggMoveLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_FO_1211}),
     },
 #endif //P_FAMILY_HEATMOR
 

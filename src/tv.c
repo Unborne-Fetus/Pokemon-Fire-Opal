@@ -1,4 +1,5 @@
 #include "global.h"
+#include "fire_opal_roster.h"
 #include "rtc.h"
 #include "overworld.h"
 #include "random.h"
@@ -2893,6 +2894,14 @@ static enum Species GetRandomDifferentSpeciesSeenByPlayer(enum Species excludedS
     enum NationalDexOrder excludexNatDex = SpeciesToNationalPokedexNum(excludedSpecies);
     enum NationalDexOrder *natDexArray = Alloc(POKEMON_SLOTS_NUMBER * sizeof(enum NationalDexOrder));
     u32 count = 0;
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    for (u32 i = 1; i <= FIRE_OPAL_ROSTER_COUNT; i++)
+    {
+        enum NationalDexOrder dex = FireOpalRosterNationalAt(i);
+        if (GetSetPokedexFlag(dex, FLAG_GET_SEEN))
+            natDexArray[count++] = dex;
+    }
+#else
     for (u32 i = 0; i < NUM_DEX_FLAG_BYTES; i++)
     {
         u32 tmp = gSaveBlock1Ptr->dexSeen[i];
@@ -2903,6 +2912,7 @@ static enum Species GetRandomDifferentSpeciesSeenByPlayer(enum Species excludedS
             tmp >>= 1;
         }
     }
+#endif
     if (count <= 1)
     {
         Free(natDexArray);

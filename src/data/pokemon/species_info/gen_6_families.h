@@ -4878,6 +4878,7 @@ const struct SpeciesInfo gSpeciesInfoGen6[] =
         .eggMoveLearnset = sHawluchaEggMoveLearnset,
         .formSpeciesIdTable = sHawluchaFormSpeciesIdTable,
         .formChangeTable = sHawluchaFormChangeTable,
+        .evolutions = EVOLUTION({EVO_LEVEL, 42, SPECIES_FO_1209}),
     },
 
 #if P_GEN_9_MEGA_EVOLUTIONS

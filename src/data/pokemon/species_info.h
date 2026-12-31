@@ -159,6 +159,9 @@ const struct SpeciesInfo gSpeciesInfo[] =
     #include "species_info/gen_7_families.h"
     #include "species_info/gen_8_families.h"
     #include "species_info/gen_9_families.h"
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    #include "species_info/fire_opal_fakemon.h"
+#endif
 
     [SPECIES_EGG] =
     {

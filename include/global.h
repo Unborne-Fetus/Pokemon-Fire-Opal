@@ -143,7 +143,11 @@
 
 #define ROUND_BITS_TO_BYTES(numBits) DIV_ROUND_UP(numBits, 8)
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+#define NUM_DEX_FLAG_BYTES ROUND_BITS_TO_BYTES(NATIONAL_DEX_PECHARUNT + 1)
+#else
 #define NUM_DEX_FLAG_BYTES ROUND_BITS_TO_BYTES(POKEMON_SLOTS_NUMBER)
+#endif
 #define NUM_FLAG_BYTES ROUND_BITS_TO_BYTES(FLAGS_COUNT)
 #define NUM_TRENDY_SAYING_BYTES ROUND_BITS_TO_BYTES(NUM_TRENDY_SAYINGS)
 
@@ -1209,6 +1213,12 @@ struct SaveBlock1
 #if IS_FRLG
     u8 rivalName[PLAYER_NAME_LENGTH + 1];
     struct DaycareMon route5DayCareMon;
+#endif
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    // Append-only extended Fire Opal custom Dex flags (256 species).
+    // Align to the previous struct size so old sector padding is the only
+    // newly used save space; all previous fields retain exact offsets.
+    u8 fireOpalDexTail[72] __attribute__((aligned(4)));
 #endif
     // sizeof: 0x3???
 };

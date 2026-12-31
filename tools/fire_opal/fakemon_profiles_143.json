@@ -1,0 +1,954 @@
+{
+  "bug_77": {
+    "names": [
+      "Jackabox",
+      "Springbeet",
+      "Guardabox"
+    ],
+    "types": [
+      "BUG"
+    ],
+    "role": "tank",
+    "route": 207,
+    "category": "Box Beetle",
+    "water": false
+  },
+  "bug_83": {
+    "names": [
+      "Fuzzbeet",
+      "Woolbeet",
+      "Mammothorn"
+    ],
+    "types": [
+      "BUG"
+    ],
+    "role": "tank",
+    "route": 207,
+    "category": "Wool Beetle",
+    "water": false
+  },
+  "bug_89": {
+    "names": [
+      "Barkbug",
+      "Grovebeet",
+      "Ancientusk"
+    ],
+    "types": [
+      "BUG"
+    ],
+    "role": "tank",
+    "route": 203,
+    "category": "Forest Guard",
+    "water": false
+  },
+  "bug_91": {
+    "names": [
+      "Frillbug",
+      "Frillumin",
+      "Canoptera"
+    ],
+    "types": [
+      "BUG"
+    ],
+    "role": "swift",
+    "route": 203,
+    "category": "Canopy Beetle",
+    "water": false
+  },
+  "bug_93": {
+    "names": [
+      "Seedwhirl",
+      "Podwhirl",
+      "Dunepod"
+    ],
+    "types": [
+      "BUG"
+    ],
+    "role": "swift",
+    "route": 204,
+    "category": "Wind Dancer",
+    "water": false
+  },
+  "bug_98": {
+    "names": [
+      "Lampip",
+      "Lanternip",
+      "Glowlamp"
+    ],
+    "types": [
+      "BUG"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Lantern Bug",
+    "water": false
+  },
+  "bug_99": {
+    "names": [
+      "Bonebug",
+      "Skeletorax",
+      "Osteoclaw"
+    ],
+    "types": [
+      "BUG"
+    ],
+    "role": "physical",
+    "route": 205,
+    "category": "Bone Beetle",
+    "water": false
+  },
+  "dark_bug_1": {
+    "names": [
+      "Duskbeet",
+      "Shadecarab",
+      "Noctscarab"
+    ],
+    "types": [
+      "DARK",
+      "BUG"
+    ],
+    "role": "physical",
+    "route": 209,
+    "category": "Shade Beetle",
+    "water": false
+  },
+  "dragon_dark_3": {
+    "names": [
+      "Puffdrake",
+      "Spikewyrm",
+      "Noctipuff"
+    ],
+    "types": [
+      "DRAGON",
+      "DARK"
+    ],
+    "role": "tank",
+    "route": 212,
+    "category": "Puff Serpent",
+    "water": false
+  },
+  "electric_41": {
+    "names": [
+      "Eelume",
+      "Voltserp",
+      "Thundereel"
+    ],
+    "types": [
+      "ELECTRIC"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Current Eel",
+    "water": true
+  },
+  "electric_49": {
+    "names": [
+      "Lampfin",
+      "Voltjelly",
+      "Radiolume"
+    ],
+    "types": [
+      "ELECTRIC"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Lantern Fish",
+    "water": true
+  },
+  "electric_50": {
+    "names": [
+      "Staticub",
+      "Voltspirit",
+      "Junglvolt"
+    ],
+    "types": [
+      "ELECTRIC"
+    ],
+    "role": "special",
+    "route": 203,
+    "category": "Jungle Spark",
+    "water": false
+  },
+  "electric_53": {
+    "names": [
+      "Beluvolt",
+      "Whalectric",
+      "Stormbeluga"
+    ],
+    "types": [
+      "ELECTRIC"
+    ],
+    "role": "tank",
+    "route": 212,
+    "category": "Current Whale",
+    "water": true
+  },
+  "electric_62": {
+    "names": [
+      "Carpetvolt",
+      "Sharkvolt",
+      "Tentavolt"
+    ],
+    "types": [
+      "ELECTRIC"
+    ],
+    "role": "physical",
+    "route": 212,
+    "category": "Volt Fish",
+    "water": true
+  },
+  "electric_bug_3": {
+    "names": [
+      "Sparkbeet",
+      "Flashbeet",
+      "Tigervolt"
+    ],
+    "types": [
+      "ELECTRIC",
+      "BUG"
+    ],
+    "role": "swift",
+    "route": 207,
+    "category": "Tiger Beetle",
+    "water": false
+  },
+  "fairy_67": {
+    "names": [
+      "Coralpix",
+      "Gemcoral",
+      "Nymphtide"
+    ],
+    "types": [
+      "FAIRY"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Coral Nymph",
+    "water": true
+  },
+  "fairy_68": {
+    "names": [
+      "Pufftweed",
+      "Tumblewisp",
+      "Breezefae"
+    ],
+    "types": [
+      "FAIRY"
+    ],
+    "role": "swift",
+    "route": 204,
+    "category": "Breeze Spirit",
+    "water": false
+  },
+  "fairy_rock_2": {
+    "names": [
+      "Starpeb",
+      "Starshine",
+      "Crystafae"
+    ],
+    "types": [
+      "FAIRY",
+      "ROCK"
+    ],
+    "role": "special",
+    "route": 207,
+    "category": "Star Fairy",
+    "water": false
+  },
+  "fighting_18": {
+    "names": [
+      "Jabguana",
+      "Camoguana",
+      "Guanafist"
+    ],
+    "types": [
+      "FIGHTING"
+    ],
+    "role": "physical",
+    "route": 203,
+    "category": "Iguana Guard",
+    "water": false
+  },
+  "fighting_20": {
+    "names": [
+      "Sandstep",
+      "Dunejab",
+      "Dunefist"
+    ],
+    "types": [
+      "FIGHTING"
+    ],
+    "role": "physical",
+    "route": 204,
+    "category": "Sand Dancer",
+    "water": false
+  },
+  "fighting_24": {
+    "names": [
+      "Prawnjab",
+      "Reefgladi",
+      "Crabwarden"
+    ],
+    "types": [
+      "FIGHTING"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "Prawn Guard",
+    "water": true
+  },
+  "fighting_34": {
+    "names": [
+      "Crabkick",
+      "Tideclaw",
+      "Wavefist"
+    ],
+    "types": [
+      "FIGHTING"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "Tide Fighter",
+    "water": true
+  },
+  "fighting_dragon_2": {
+    "names": [
+      "Duoasp",
+      "Stormasp",
+      "Stormfang"
+    ],
+    "types": [
+      "FIGHTING",
+      "DRAGON"
+    ],
+    "role": "physical",
+    "route": 212,
+    "category": "Twin Warrior",
+    "water": false
+  },
+  "fighting_ground_2": {
+    "names": [
+      "Sunjab",
+      "Solarfist",
+      "Terrafist"
+    ],
+    "types": [
+      "FIGHTING",
+      "GROUND"
+    ],
+    "role": "physical",
+    "route": 207,
+    "category": "Sun Warrior",
+    "water": false
+  },
+  "fire_ice_2": {
+    "names": [
+      "Frostflare",
+      "Glacifang",
+      "Phoenixice"
+    ],
+    "types": [
+      "FIRE",
+      "ICE"
+    ],
+    "role": "special",
+    "route": 212,
+    "category": "Ice Phoenix",
+    "water": false
+  },
+  "flying_dragon_1": {
+    "names": [
+      "Skydrift",
+      "Stormdrake",
+      "Tempestwyrm"
+    ],
+    "types": [
+      "FLYING",
+      "DRAGON"
+    ],
+    "role": "swift",
+    "route": 210,
+    "category": "Sky Serpent",
+    "water": false
+  },
+  "flying_dragon_3": {
+    "names": [
+      "Glidegeck",
+      "Galegeck",
+      "Gustwyvern"
+    ],
+    "types": [
+      "FLYING",
+      "DRAGON"
+    ],
+    "role": "swift",
+    "route": 210,
+    "category": "Gale Gecko",
+    "water": false
+  },
+  "ghost_71": {
+    "names": [
+      "Barnawisp",
+      "Anchorgeist",
+      "Abyssanchor"
+    ],
+    "types": [
+      "GHOST"
+    ],
+    "role": "tank",
+    "route": 206,
+    "category": "Anchor Spirit",
+    "water": true
+  },
+  "ghost_74": {
+    "names": [
+      "Gnomist",
+      "Shadegnome",
+      "Grovegeist"
+    ],
+    "types": [
+      "GHOST"
+    ],
+    "role": "special",
+    "route": 203,
+    "category": "Gnome Spirit",
+    "water": false
+  },
+  "ghost_80": {
+    "names": [
+      "Wispmoth",
+      "Ghostwing",
+      "Whispermoth"
+    ],
+    "types": [
+      "GHOST"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Spirit Moth",
+    "water": false
+  },
+  "ghost_82": {
+    "names": [
+      "Possuwisp",
+      "Phantompos",
+      "Possuwraith"
+    ],
+    "types": [
+      "GHOST"
+    ],
+    "role": "swift",
+    "route": 209,
+    "category": "Phantom Possum",
+    "water": false
+  },
+  "ghost_dark_4": {
+    "names": [
+      "Duskleaf",
+      "Shadowfern",
+      "Reapergrove"
+    ],
+    "types": [
+      "GHOST",
+      "DARK"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Shadow Leaf",
+    "water": false
+  },
+  "ghost_steel_1": {
+    "names": [
+      "Wreckfin",
+      "Goblingeist",
+      "Ironshark"
+    ],
+    "types": [
+      "GHOST",
+      "STEEL"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "Wreck Shark",
+    "water": true
+  },
+  "ghost_steel_6": {
+    "names": [
+      "Clockgeck",
+      "Geargeck",
+      "Clockwraith"
+    ],
+    "types": [
+      "GHOST",
+      "STEEL"
+    ],
+    "role": "swift",
+    "route": 210,
+    "category": "Clock Gecko",
+    "water": false
+  },
+  "ghost_steel_7": {
+    "names": [
+      "Pandaghost",
+      "Ironcloak",
+      "Hauntforge"
+    ],
+    "types": [
+      "GHOST",
+      "STEEL"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Iron Phantom",
+    "water": false
+  },
+  "grass_1": {
+    "names": [
+      "Sprigling",
+      "Grovewood",
+      "Treewarden"
+    ],
+    "types": [
+      "GRASS"
+    ],
+    "role": "tank",
+    "route": 203,
+    "category": "Tree Guard",
+    "water": false
+  },
+  "grass_10": {
+    "names": [
+      "Budbloom",
+      "Blossomkin",
+      "Forestbloom"
+    ],
+    "types": [
+      "GRASS"
+    ],
+    "role": "special",
+    "route": 203,
+    "category": "Blossom Spirit",
+    "water": false
+  },
+  "grass_12": {
+    "names": [
+      "Saplingo",
+      "Rootkin",
+      "Ancientree"
+    ],
+    "types": [
+      "GRASS"
+    ],
+    "role": "tank",
+    "route": 203,
+    "category": "Sapling Spirit",
+    "water": false
+  },
+  "grass_16": {
+    "names": [
+      "Mossling",
+      "Mossguard",
+      "Woodwarden"
+    ],
+    "types": [
+      "GRASS"
+    ],
+    "role": "tank",
+    "route": 203,
+    "category": "Moss Guard",
+    "water": false
+  },
+  "grass_19": {
+    "names": [
+      "Funglow",
+      "Mycogrove",
+      "Mycowarden"
+    ],
+    "types": [
+      "GRASS"
+    ],
+    "role": "special",
+    "route": 203,
+    "category": "Fungi Spirit",
+    "water": false
+  },
+  "grass_29": {
+    "names": [
+      "Leafnymph",
+      "Floramoth",
+      "Petalmoth"
+    ],
+    "types": [
+      "GRASS"
+    ],
+    "role": "swift",
+    "route": 203,
+    "category": "Floral Moth",
+    "water": false
+  },
+  "grass_31": {
+    "names": [
+      "Thornscor",
+      "Toxiscor",
+      "Scorplossom"
+    ],
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "role": "physical",
+    "route": 204,
+    "category": "Floral Scorp",
+    "water": false
+  },
+  "grass_33": {
+    "names": [
+      "Weavling",
+      "Silkweave",
+      "Bloomweaver"
+    ],
+    "types": [
+      "GRASS"
+    ],
+    "role": "special",
+    "route": 203,
+    "category": "Weaver Spider",
+    "water": false
+  },
+  "grass_ghost_1": {
+    "names": [
+      "Willowisp",
+      "Willowshade",
+      "Willowgeist"
+    ],
+    "types": [
+      "GRASS",
+      "GHOST"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Willow Spirit",
+    "water": false
+  },
+  "grass_ghost_5": {
+    "names": [
+      "Sandseed",
+      "Sandshade",
+      "Dunegrove"
+    ],
+    "types": [
+      "GRASS",
+      "GHOST"
+    ],
+    "role": "special",
+    "route": 204,
+    "category": "Dune Spirit",
+    "water": false
+  },
+  "ice_64": {
+    "names": [
+      "Frostfaun",
+      "Glacihart",
+      "Aurorastag"
+    ],
+    "types": [
+      "ICE"
+    ],
+    "role": "special",
+    "route": 207,
+    "category": "Crystal Deer",
+    "water": false
+  },
+  "ice_65": {
+    "names": [
+      "Frostwing",
+      "Chillshade",
+      "Polarbat"
+    ],
+    "types": [
+      "ICE",
+      "FLYING"
+    ],
+    "role": "swift",
+    "route": 207,
+    "category": "Frost Bat",
+    "water": false
+  },
+  "ice_bug_2": {
+    "names": [
+      "Icelarva",
+      "Crystamoth",
+      "Glacimoth"
+    ],
+    "types": [
+      "ICE",
+      "BUG"
+    ],
+    "role": "swift",
+    "route": 207,
+    "category": "Crystal Moth",
+    "water": false
+  },
+  "ice_bug_5": {
+    "names": [
+      "Frostthorn",
+      "Icebeet",
+      "Glacidart"
+    ],
+    "types": [
+      "ICE",
+      "BUG"
+    ],
+    "role": "swift",
+    "route": 207,
+    "category": "Ice Dragonfly",
+    "water": false
+  },
+  "ice_poison_6": {
+    "names": [
+      "Froststing",
+      "Glacistng",
+      "Toxiglace"
+    ],
+    "types": [
+      "ICE",
+      "POISON"
+    ],
+    "role": "physical",
+    "route": 207,
+    "category": "Frost Scorp",
+    "water": false
+  },
+  "ice_rock_1": {
+    "names": [
+      "Icicrag",
+      "Crystagard",
+      "Glacierguard"
+    ],
+    "types": [
+      "ICE",
+      "ROCK"
+    ],
+    "role": "tank",
+    "route": 207,
+    "category": "Ice Sentinel",
+    "water": false
+  },
+  "normal_bug_4": {
+    "names": [
+      "Dreamillo",
+      "Weavillo",
+      "Lumidillo"
+    ],
+    "types": [
+      "NORMAL",
+      "BUG"
+    ],
+    "role": "tank",
+    "route": 203,
+    "category": "Dream Weaver",
+    "water": false
+  },
+  "poison_67": {
+    "names": [
+      "Nectarbat",
+      "Venovamp",
+      "Toxivamp"
+    ],
+    "types": [
+      "POISON"
+    ],
+    "role": "swift",
+    "route": 209,
+    "category": "Nectar Bat",
+    "water": false
+  },
+  "poison_68": {
+    "names": [
+      "Inkasp",
+      "Inkvenom",
+      "Sludgeserp"
+    ],
+    "types": [
+      "POISON"
+    ],
+    "role": "special",
+    "route": 205,
+    "category": "Ink Serpent",
+    "water": false
+  },
+  "poison_79": {
+    "names": [
+      "Keycoil",
+      "Lockserp",
+      "Venokey"
+    ],
+    "types": [
+      "POISON"
+    ],
+    "role": "physical",
+    "route": 205,
+    "category": "Key Serpent",
+    "water": false
+  },
+  "poison_81": {
+    "names": [
+      "Mistasp",
+      "Venowl",
+      "Miragedrake"
+    ],
+    "types": [
+      "POISON"
+    ],
+    "role": "special",
+    "route": 205,
+    "category": "Mist Guardian",
+    "water": false
+  },
+  "poison_83": {
+    "names": [
+      "Inkviper",
+      "Mistviper",
+      "Venoshade"
+    ],
+    "types": [
+      "POISON"
+    ],
+    "role": "special",
+    "route": 205,
+    "category": "Mist Viper",
+    "water": false
+  },
+  "poison_88": {
+    "names": [
+      "Glassnymph",
+      "Venoglass",
+      "Toxifly"
+    ],
+    "types": [
+      "POISON"
+    ],
+    "role": "swift",
+    "route": 203,
+    "category": "Glasswing",
+    "water": false
+  },
+  "poison_89": {
+    "names": [
+      "Mossloth",
+      "Toxisloth",
+      "Venoloth"
+    ],
+    "types": [
+      "POISON"
+    ],
+    "role": "tank",
+    "route": 203,
+    "category": "Toxic Sloth",
+    "water": false
+  },
+  "poison_electric_2": {
+    "names": [
+      "Toxibeet",
+      "Venovolt",
+      "Tankvolt"
+    ],
+    "types": [
+      "POISON",
+      "ELECTRIC"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Toxic Beetle",
+    "water": false
+  },
+  "psychic_2": {
+    "names": [
+      "Dreammoth",
+      "Psymoth",
+      "Astramoth"
+    ],
+    "types": [
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 203,
+    "category": "Dream Moth",
+    "water": false
+  },
+  "rock_electric_3": {
+    "names": [
+      "Gemgator",
+      "Voltgator",
+      "Crystagator"
+    ],
+    "types": [
+      "ROCK",
+      "ELECTRIC"
+    ],
+    "role": "tank",
+    "route": 206,
+    "category": "Gem Reptile",
+    "water": true
+  },
+  "rock_electric_7": {
+    "names": [
+      "Sparkshark",
+      "Gemshark",
+      "Megavolt"
+    ],
+    "types": [
+      "ROCK",
+      "ELECTRIC"
+    ],
+    "role": "physical",
+    "route": 212,
+    "category": "Gem Shark",
+    "water": true
+  },
+  "rock_water_2": {
+    "names": [
+      "Hammerpup",
+      "Hammergem",
+      "Tidehammer"
+    ],
+    "types": [
+      "ROCK",
+      "WATER"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "Hammerhead",
+    "water": true
+  },
+  "rock_water_4": {
+    "names": [
+      "Pebbldart",
+      "Aquarocleon",
+      "Rivergem"
+    ],
+    "types": [
+      "ROCK",
+      "WATER"
+    ],
+    "role": "swift",
+    "route": 206,
+    "category": "River Dart",
+    "water": true
+  },
+  "water_ghost_6": {
+    "names": [
+      "Nestwisp",
+      "Bowergeist",
+      "Nestwraith"
+    ],
+    "types": [
+      "WATER",
+      "GHOST"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Bower Spirit",
+    "water": true
+  }
+}

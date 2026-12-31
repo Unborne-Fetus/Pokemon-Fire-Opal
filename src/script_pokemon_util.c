@@ -1,4 +1,5 @@
 #include "global.h"
+#include "fire_opal_roster.h"
 #include "battle.h"
 #include "battle_gfx_sfx_util.h"
 #include "berry.h"
@@ -66,6 +67,10 @@ static void HealPlayerBoxes(void)
 
 u8 ScriptGiveEgg(enum Species species)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!FireOpalRosterContains(species))
+        return MON_CANT_GIVE;
+#endif
     struct Pokemon mon;
     u8 isEgg;
 
@@ -367,6 +372,10 @@ void SetTeraType(struct ScriptContext *ctx)
  */
 u32 ScriptGiveMonParameterized(u8 side, u8 slot, struct PokemonTemplate *monTemplate)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (side == B_SIDE_PLAYER && !FireOpalRosterContains(monTemplate->species))
+        return MON_CANT_GIVE;
+#endif
     struct Pokemon mon;
 
     CreateMonFromTemplate(&mon, monTemplate);
@@ -384,6 +393,10 @@ u32 ScriptGiveMonParameterized(u8 side, u8 slot, struct PokemonTemplate *monTemp
 
 u32 ScriptGiveMon(enum Species species, u8 level, enum Item item)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!FireOpalRosterContains(species))
+        return MON_CANT_GIVE;
+#endif
     struct Pokemon mon;
     u8 heldItem[2];
 

@@ -6694,3 +6694,7 @@ static const struct SpriteFrameImage sPicTable_Pecharunt[] = {
 #endif //P_FAMILY_PECHARUNT
 
 #endif //OW_POKEMON_OBJECT_EVENTS
+
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD) && OW_POKEMON_OBJECT_EVENTS
+#include "fire_opal_fakemon.h"
+#endif

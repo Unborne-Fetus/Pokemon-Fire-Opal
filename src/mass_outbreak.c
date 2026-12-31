@@ -3,6 +3,7 @@
 #include "main.h"
 #include "mass_outbreak.h"
 #include "overworld.h"
+#include "pokemon.h"
 #include "random.h"
 #include "region_map.h"
 #include "script.h"
@@ -125,6 +126,10 @@ bool32 IsMassOutbreakActive(void)
 
 bool8 SetUpMassOutbreakEncounter(u8 flags)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(gSaveBlock1Ptr->outbreakPokemonSpecies))
+        return FALSE;
+#endif
     if (flags & WILD_CHECK_REPEL && !IsWildLevelAllowedByRepel(gSaveBlock1Ptr->outbreakPokemonLevel))
         return FALSE;
 

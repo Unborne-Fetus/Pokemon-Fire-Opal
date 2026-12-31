@@ -1,0 +1,364 @@
+{
+  "water_30": {
+    "names": [
+      "Tideape",
+      "Coraldril",
+      "Marindril"
+    ],
+    "types": [
+      "WATER",
+      "FAIRY"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Coral Ape"
+  },
+  "water_46": {
+    "names": [
+      "Tidepal",
+      "Surfjolly",
+      "Marivow"
+    ],
+    "types": [
+      "WATER"
+    ],
+    "role": "balanced",
+    "route": 206,
+    "category": "Tide Friend"
+  },
+  "water_49": {
+    "names": [
+      "Gingersurf",
+      "Candyswell",
+      "Kingcookie"
+    ],
+    "types": [
+      "WATER",
+      "FAIRY"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Candy Surf"
+  },
+  "water_77": {
+    "names": [
+      "Bogwink",
+      "Riverjest",
+      "Tidejester"
+    ],
+    "types": [
+      "WATER",
+      "GHOST"
+    ],
+    "role": "swift",
+    "route": 206,
+    "category": "Tide Spirit"
+  },
+  "bug_ground_5": {
+    "names": [
+      "Gemnymph",
+      "Soilking",
+      "Jewelflow"
+    ],
+    "types": [
+      "BUG",
+      "GROUND"
+    ],
+    "role": "swift",
+    "route": 202,
+    "category": "Jewel Bird"
+  },
+  "bug_rock_4": {
+    "names": [
+      "Poolbun",
+      "Crystabun",
+      "Cavernbun"
+    ],
+    "types": [
+      "BUG",
+      "ROCK"
+    ],
+    "role": "tank",
+    "route": 206,
+    "category": "Sea Bunny"
+  },
+  "fighting_66": {
+    "names": [
+      "Embertort",
+      "Magmatort",
+      "Volcatort"
+    ],
+    "types": [
+      "FIRE",
+      "FIGHTING"
+    ],
+    "role": "physical",
+    "route": 207,
+    "category": "Magma Fighter"
+  },
+  "ghost_ground_5": {
+    "names": [
+      "Dunewisp",
+      "Gravewing",
+      "Vulturune"
+    ],
+    "types": [
+      "GHOST",
+      "GROUND"
+    ],
+    "role": "special",
+    "route": 205,
+    "category": "Sand Spirit"
+  },
+  "ghost_rock_3": {
+    "names": [
+      "Shadegrit",
+      "Gravelurk",
+      "Menhollow"
+    ],
+    "types": [
+      "GHOST",
+      "ROCK"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Spirit Stone"
+  },
+  "ghost_water_7": {
+    "names": [
+      "Wispfin",
+      "Tideseer",
+      "Marewraith"
+    ],
+    "types": [
+      "GHOST",
+      "WATER"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Memory Tide"
+  },
+  "grass_poison_4": {
+    "names": [
+      "Anemobud",
+      "Toxaneme",
+      "Coralume"
+    ],
+    "types": [
+      "GRASS",
+      "POISON"
+    ],
+    "role": "special",
+    "route": 207,
+    "category": "Coral Bloom"
+  },
+  "ground_ghost_5": {
+    "names": [
+      "Miralign",
+      "Antlurk",
+      "Miragehorn"
+    ],
+    "types": [
+      "GROUND",
+      "GHOST"
+    ],
+    "role": "swift",
+    "route": 205,
+    "category": "Mirage"
+  },
+  "poison_fire_3": {
+    "names": [
+      "Smoglet",
+      "Smogdrake",
+      "Cindrake"
+    ],
+    "types": [
+      "POISON",
+      "FIRE"
+    ],
+    "role": "special",
+    "route": 208,
+    "category": "Lava Fumes"
+  },
+  "poison_ground_3": {
+    "names": [
+      "Fuzztox",
+      "Dunefuzz",
+      "Toxdune"
+    ],
+    "types": [
+      "POISON",
+      "GROUND"
+    ],
+    "role": "tank",
+    "route": 204,
+    "category": "Dune Fuzz"
+  },
+  "psychic_29": {
+    "names": [
+      "Starvix",
+      "Astrovix",
+      "Miravixen"
+    ],
+    "types": [
+      "PSYCHIC"
+    ],
+    "role": "swift",
+    "route": 204,
+    "category": "Star Fox"
+  },
+  "rock_86": {
+    "names": [
+      "Cauldrock",
+      "Moltrock",
+      "Cragpot"
+    ],
+    "types": [
+      "ROCK",
+      "FIRE"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Cauldron"
+  },
+  "rock_water_3": {
+    "names": [
+      "Cliffin",
+      "Tidestone",
+      "Cragwave"
+    ],
+    "types": [
+      "ROCK",
+      "WATER"
+    ],
+    "role": "tank",
+    "route": 206,
+    "category": "Tidal Crag"
+  },
+  "steel_fairy_4": {
+    "names": [
+      "Glintort",
+      "Opaltort",
+      "Gemtorto"
+    ],
+    "types": [
+      "STEEL",
+      "FAIRY"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Gem Turtle"
+  },
+  "water_bug_6": {
+    "names": [
+      "Lilypod",
+      "Manabug",
+      "Manatide"
+    ],
+    "types": [
+      "WATER",
+      "BUG"
+    ],
+    "role": "tank",
+    "route": 207,
+    "category": "River Guardian"
+  },
+  "ground_81": {
+    "names": [
+      "Earthling",
+      "Duodune",
+      "Terrhydra"
+    ],
+    "types": [
+      "GROUND",
+      "DRAGON"
+    ],
+    "role": "physical",
+    "route": 205,
+    "category": "Earth Hydra"
+  },
+  "water_45": {
+    "names": [
+      "Orchiris",
+      "Reefmantis",
+      "Coralblade"
+    ],
+    "types": [
+      "WATER",
+      "BUG"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "Orchid Mantis"
+  },
+  "bug_27": {
+    "names": [
+      "Glowbug",
+      "Lumibug",
+      "Glowflutter"
+    ],
+    "types": [
+      "BUG",
+      "FAIRY"
+    ],
+    "role": "swift",
+    "route": 203,
+    "category": "Glow Beetle"
+  },
+  "bug_45": {
+    "names": [
+      "Reefpup",
+      "Reefpunch",
+      "Coralbrawl"
+    ],
+    "types": [
+      "BUG",
+      "FIGHTING"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "Reef Fighter"
+  },
+  "bug_68": {
+    "names": [
+      "Petalbug",
+      "Plumoth",
+      "Bloomwing"
+    ],
+    "types": [
+      "BUG",
+      "GRASS"
+    ],
+    "role": "swift",
+    "route": 202,
+    "category": "Flower Mimic"
+  },
+  "bug_84": {
+    "names": [
+      "Dunebug",
+      "Venambush",
+      "Crystavex"
+    ],
+    "types": [
+      "BUG",
+      "POISON"
+    ],
+    "role": "physical",
+    "route": 204,
+    "category": "Desert Hunter"
+  },
+  "bug_85": {
+    "names": [
+      "Deepglint",
+      "Reefglint",
+      "Lumicoral"
+    ],
+    "types": [
+      "BUG",
+      "WATER"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Deep Coral"
+  }
+}

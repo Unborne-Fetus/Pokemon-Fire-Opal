@@ -2,6 +2,16 @@
 import json, re, hashlib, struct
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
+# Preserve the baseline audit for the 71-species source; after approved additions,
+# use the expanded exact-roster and save-extension regression.
+if "#define FIRE_OPAL_ROSTER_COUNT 293" in (ROOT/"include/config/general.h").read_text():
+    import runpy
+    runpy.run_path(str(ROOT/"tools/fire_opal/check_fakemon_220.py"), run_name="__main__")
+    raise SystemExit(0)
+if "#define FIRE_OPAL_ROSTER_COUNT 175" in (ROOT/"include/config/general.h").read_text():
+    import runpy
+    runpy.run_path(str(ROOT/"tools/fire_opal/check_fakemon_104.py"), run_name="__main__")
+    raise SystemExit(0)
 def read(p):return (ROOT/p).read_text()
 def sha(x):return hashlib.sha256(json.dumps(x,sort_keys=True,separators=(',',':')).encode()).hexdigest()
 d=json.loads(read('tools/fire_opal/strict_roster.json'))

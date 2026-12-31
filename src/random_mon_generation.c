@@ -68,6 +68,12 @@ static bool32 IsMoveInMoveset(enum Move move, enum Move *moves, u32 count);
 
 static bool32 IsSpeciesBannedByRandomSpeciesOptions(enum Species species, const struct RandomSpeciesGeneratorOptions *options, const struct FilterFuncArgs *filterFuncArgs)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(species) || species == SPECIES_EGG)
+        return TRUE; // No inactive species or sibling forms in random distribution.
+    if (species == SPECIES_FO_GUIDE || species == SPECIES_FO_TESTER || species == SPECIES_FO_ECLIPSE)
+        return TRUE; // Static capture-only trials.
+#endif
     enum Species baseSpecies = GET_BASE_SPECIES_ID(species);
     const struct SpeciesInfo *speciesInfo = &gSpeciesInfo[species];
 

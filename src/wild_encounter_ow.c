@@ -236,26 +236,29 @@ void UpdateOverworldWildEncounter(void)
 
     bool32 shouldSpawnWaterMons = ShouldSpawnWaterOWE();
     
-    if (ArePlayerFieldControlsLocked() || FlagGet(DN_FLAG_SEARCHING) || !CheckCurrentWildMonHeaderForOWE(shouldSpawnWaterMons))
+    if (ArePlayerFieldControlsLocked() || FlagGet(DN_FLAG_SEARCHING))
         return;
 
+    // A disabled encounter setting must clean up generated objects even while
+    // standing on a shore or other terrain with no matching wild table.
     if (!WE_OW_ENCOUNTERS
      || !FireOpalOverworldEncountersEnabled()
      || FlagGet(WE_OWE_FLAG_DISABLED)
      || FlagGet(WE_FLAG_NO_ENCOUNTER)
-     || FlagGet(DN_FLAG_SEARCHING)
      || (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PIKE_ROOM_WILD_MONS && !WE_OWE_BATTLE_PIKE)
      || (gMapHeader.mapLayoutId == LAYOUT_BATTLE_FRONTIER_BATTLE_PYRAMID_FLOOR && !WE_OWE_BATTLE_PYRAMID)
      || InTrainerHillChallenge())
     {
-        if (sOWESpawnCountdown != OWE_NO_ENCOUNTER_SET)
-        {
+        if (sOWESpawnCountdown != OWE_NO_ENCOUNTER_SET || GetNumberOfActiveOWEs(OWE_GENERATED) != 0)
             DespawnAllOverworldWildEncounters(OWE_GENERATED, 0);
-            sOWESpawnCountdown = OWE_NO_ENCOUNTER_SET;
-        }
+        sOWESpawnCountdown = OWE_NO_ENCOUNTER_SET;
         return;
     }
-    else if (sOWESpawnCountdown == OWE_NO_ENCOUNTER_SET)
+
+    if (!CheckCurrentWildMonHeaderForOWE(shouldSpawnWaterMons))
+        return;
+
+    if (sOWESpawnCountdown == OWE_NO_ENCOUNTER_SET)
     {
         SetMinimumOWESpawnTimer();
     }

@@ -1,0 +1,6 @@
+"""Actual display-only old HOF egg helper compiled and tested, no save I/O."""
+import pathlib,subprocess,tempfile
+R=pathlib.Path(__file__).resolve().parents[2];s=(R/'src/hall_of_fame.c').read_text();a=s.index('static enum Species HallOfFameSpeciesForDisplay');b=s.index('static void ClearVramOamPltt_LoadHofPal',a);logic=s[a:b];head='''#include <assert.h>\n#include <stdio.h>\n#define FIRE_OPAL_ROSTER_ONLY 1\n#define EMERALD 1\nenum Species {SPECIES_NONE=0,SPECIES_FO_LEGACY_HOF_EGG_293=1793,SPECIES_EGG=1847};\n''';main='''int main(void){for(int i=0;i<=1847;i++){assert(HallOfFameSpeciesForDisplay(i)==(i==1793?1847:i));assert(HallOfFameSpeciesForRecord(i)==(i==1847?1793:i));} assert(HallOfFameSpeciesForDisplay(HallOfFameSpeciesForRecord(1847))==1847);puts("PASS all 1848 display and record identities, exact legacy HOF marker 1793, live egg 1847, no save rewrite");}\n'''
+with tempfile.TemporaryDirectory() as t:
+ p=pathlib.Path(t)/'hof.c';p.write_text(head+logic+main);o=p.with_suffix('');subprocess.run(['cc','-Wall','-Werror',str(p),'-o',str(o)],check=True);subprocess.run([str(o)],check=True)
+assert s.count('HallOfFameSpeciesForDisplay(currMon->species)')==10 or s.count('HallOfFameSpeciesForDisplay(currMon->species)')>=10

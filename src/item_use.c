@@ -1,6 +1,8 @@
 #include "global.h"
 #include "item_use.h"
 #include "battle.h"
+#include "battle_util.h"
+#include "fire_opal_roster.h"
 #include "battle_anim.h"
 #include "battle_stat_change.h"
 #include "battle_pyramid.h"
@@ -1130,6 +1132,13 @@ static u32 GetBallThrowableState(void)
         return BALL_THROW_UNABLE_SEMI_INVULNERABLE;
     else if (FlagGet(WE_FLAG_NO_CATCHING) || !IsAllowedToUseBag())
         return BALL_THROW_UNABLE_DISABLED_FLAG;
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    else if (!(gBattleTypeFlags & (BATTLE_TYPE_TRAINER | BATTLE_TYPE_CATCH_TUTORIAL | BATTLE_TYPE_GHOST))
+          && IsBattlerAlive(GetCatchingBattler())
+          && !FireOpalRosterAllowsCapture(gBattleMons[GetCatchingBattler()].species,
+                                         GetBattlerPartyState(GetCatchingBattler())->changedSpecies))
+        return BALL_THROW_UNABLE_DISABLED_FLAG;
+#endif
 
     return BALL_THROW_ABLE;
 }

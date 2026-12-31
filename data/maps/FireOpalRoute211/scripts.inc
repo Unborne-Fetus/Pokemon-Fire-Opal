@@ -44,8 +44,43 @@ FireOpalRoute211_Explorer_After:
 	.string "The old trees north of the\nwoodland sign hide surprises\lamong their roots.$"
 
 FireOpalRoute211_Landmark::
-	msgbox FireOpalRoute211_Landmark_Text, MSGBOX_SIGN
+    goto_if_unset FLAG_FIRE_OPAL_HOF_RECORDED, FireOpalRoute211_Landmark_Stock
+	setvar VAR_0x8004, SPECIES_FO_GUIDE
+	specialvar VAR_RESULT, FireOpalLegendaryCaught
+	goto_if_eq VAR_RESULT, FALSE, FireOpalRoute211_Landmark_TwinsMissing
+	setvar VAR_0x8004, SPECIES_FO_TESTER
+	specialvar VAR_RESULT, FireOpalLegendaryCaught
+	goto_if_eq VAR_RESULT, FALSE, FireOpalRoute211_Landmark_TwinsMissing
+    setvar VAR_0x8004, SPECIES_FO_ECLIPSE
+    specialvar VAR_RESULT, FireOpalLegendaryCaught
+    goto_if_eq VAR_RESULT, TRUE, FireOpalRoute211_Landmark_Stock
+    lockall
+    msgbox FireOpalRoute211_Landmark_Legendary_Intro, MSGBOX_YESNO
+    goto_if_eq VAR_RESULT, NO, FireOpalRoute211_Landmark_Legendary_End
+    closemessage
+    setwildbattle SPECIES_FO_ECLIPSE, 70
+    special BattleSetup_StartLegendaryBattle
+    specialvar VAR_RESULT, GetBattleOutcome
+    goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, FireOpalRoute211_Landmark_Legendary_End
+    setvar VAR_0x8004, SPECIES_FO_ECLIPSE
+    special FireOpalLegendaryRecordCaught
+FireOpalRoute211_Landmark_Legendary_End:
+    releaseall
+    end
+
+FireOpalRoute211_Landmark_Legendary_Intro:
+    .string "Two lights merge in the clearing.\nSolumbra awaits.\lChallenge Solumbra?$"
+
+FireOpalRoute211_Landmark_TwinsMissing:
+	msgbox FireOpalRoute211_Landmark_TwinsMissing_Text, MSGBOX_SIGN
 	end
+
+FireOpalRoute211_Landmark_TwinsMissing_Text:
+	.string "Two spirits must be known.\nReturn after meeting both.$"
+
+FireOpalRoute211_Landmark_Stock:
+    msgbox FireOpalRoute211_Landmark_Text, MSGBOX_SIGN
+    end
 
 FireOpalRoute211_Landmark_Text:
 	.string "Estela Woodland\nThe old woodland trail\lends in a secluded clearing.$"

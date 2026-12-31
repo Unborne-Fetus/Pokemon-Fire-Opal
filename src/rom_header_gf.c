@@ -118,7 +118,13 @@ __attribute__((section(".text.header_gf"))) USED static const struct GFRomHeader
     .pokedexVar = VAR_NATIONAL_DEX - VARS_START,
     .pokedexFlag = FLAG_RECEIVED_POKEDEX_FROM_BIRCH,
     .mysteryEventFlag = FLAG_SYS_MYSTERY_EVENT_ENABLE,
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    // External clients can only address the contiguous official flags at
+    // seen1Offset/seen2Offset. Custom flags use a versioned SaveBlock2 store.
+    .pokedexCount = NATIONAL_DEX_PECHARUNT,
+#else
     .pokedexCount = NATIONAL_DEX_COUNT,
+#endif
     .playerNameLength = PLAYER_NAME_LENGTH,
     .trainerNameLength = TRAINER_NAME_LENGTH,
     .pokemonNameLength1 = POKEMON_NAME_LENGTH,

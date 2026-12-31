@@ -1202,6 +1202,10 @@ static void CreateDexNavWildMon(enum Species species, u8 potential, u8 level, u8
 //if it was a hidden encounter, updates the environment it is to be found from the wildheader encounterRate
 static u8 DexNavTryGenerateMonLevel(enum Species species, enum EncounterType environment)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(species))
+        return MON_LEVEL_NONEXISTENT;
+#endif
     u8 levelBase = GetEncounterLevelFromMapData(species, environment);
     u8 levelBonus = gSaveBlock3Ptr->dexNavChain / 5;
 

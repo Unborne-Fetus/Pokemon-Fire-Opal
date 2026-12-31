@@ -10,6 +10,8 @@
 #include "battle_pike.h"
 #include "battle_pyramid.h"
 #include "battle_setup.h"
+#include "battle_script_commands.h"
+#include "battle_util.h"
 #include "battle_tower.h"
 #include "battle_z_move.h"
 #include "caps.h"
@@ -491,6 +493,9 @@ const struct NatureInfo gNaturesInfo[NUM_NATURES] =
 #include "data/pokemon/wild_encounter_ow_behavior.h"
 #include "data/object_events/object_event_pic_tables_followers.h"
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+#include "data/pokemon/fire_opal_fakemon_learnsets.h"
+#endif
 #include "data/pokemon/species_info.h"
 
 #define PP_UP_SHIFTS(val)           val,        (val) << 2,        (val) << 4,        (val) << 6
@@ -2942,6 +2947,17 @@ void CopyMon(void *dest, void *src, size_t size)
 
 u8 GiveCapturedMonToPlayer(struct Pokemon *mon)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    enum Species originalSpecies = SPECIES_NONE;
+    if (gMain.inBattle && gBattleStruct != NULL)
+    {
+        u8 battler = GetCatchingBattler();
+        if (battler < MAX_BATTLERS_COUNT && mon == GetBattlerMon(battler))
+            originalSpecies = GetBattlerPartyState(battler)->changedSpecies;
+    }
+    if (!FireOpalRosterAllowsCapture(GetMonData(mon, MON_DATA_SPECIES), originalSpecies))
+        return MON_CANT_GIVE;
+#endif
     s32 i;
 
     SetMonData(mon, MON_DATA_OT_NAME, gSaveBlock2Ptr->playerName);
@@ -4660,6 +4676,10 @@ bool8 IsMonPastEvolutionLevel(struct Pokemon *mon)
 
     for (i = 0; evolutions[i].method != EVOLUTIONS_END; i++)
     {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+        if (!FireOpalRosterContains(evolutions[i].targetSpecies))
+            continue;
+#endif
         if (SanitizeSpeciesId(evolutions[i].targetSpecies) == SPECIES_NONE)
             continue;
 
@@ -4677,6 +4697,9 @@ bool8 IsMonPastEvolutionLevel(struct Pokemon *mon)
 
 enum Species NationalPokedexNumToSpecies(enum NationalDexOrder nationalNum)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return FireOpalRosterSpeciesFromNational(nationalNum);
+#endif
     enum Species species;
 
     if (!nationalNum)
@@ -6435,14 +6458,20 @@ bool32 TryBoxMonFormChange(struct BoxPokemon *boxMon, enum FormChanges method)
     return FALSE;
 }
 
+static bool32 HasSpeciesData(enum Species species)
+{
+    return (u32)species <= NUM_SPECIES && (gSpeciesInfo[species].baseHP > 0 || species == SPECIES_EGG);
+}
+
 enum Species SanitizeSpeciesId(enum Species species)
 {
-    assertf(species <= NUM_SPECIES, "invalid species: %d", species)
+    assertf((u32)species <= NUM_SPECIES, "invalid species: %d", species)
     {
         return SPECIES_NONE;
     }
 
-    assertf(species == SPECIES_NONE || IsSpeciesEnabled(species), "disabled species: %d", species)
+    // Display data must remain available to stock intro/credits and temporary battle forms.
+    assertf(species == SPECIES_NONE || HasSpeciesData(species), "disabled species: %d", species)
     {
         return SPECIES_NONE;
     }
@@ -6452,8 +6481,11 @@ enum Species SanitizeSpeciesId(enum Species species)
 
 bool32 IsSpeciesEnabled(enum Species species)
 {
-    // This function should not use the GetSpeciesBaseHP function, as the included sanitation will result in an infinite loop
-    return gSpeciesInfo[species].baseHP > 0 || species == SPECIES_EGG;
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    return HasSpeciesData(species) && (species == SPECIES_EGG || FireOpalRosterContains(species));
+#else
+    return HasSpeciesData(species);
+#endif
 }
 
 void TryToSetBattleFormChangeMoves(struct Pokemon *mon, enum FormChanges method)
@@ -6768,6 +6800,10 @@ struct BoxPokemon *GetSelectedBoxMonFromPcOrParty(void)
 
 u32 GiveScriptedMonToPlayer(struct Pokemon *mon, u8 slot)
 {
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!FireOpalRosterContains(GetMonData(mon, MON_DATA_SPECIES)))
+        return MON_CANT_GIVE;
+#endif
     u32 sentToPc;
     u32 i = 0;
     if (slot < PARTY_SIZE)

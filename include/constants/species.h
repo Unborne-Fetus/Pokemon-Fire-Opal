@@ -397,31 +397,31 @@ enum __attribute__((packed)) Species
     SPECIES_JIRACHI = 385,
     SPECIES_DEOXYS_NORMAL = 386,
     SPECIES_DEOXYS = SPECIES_DEOXYS_NORMAL,
-    SPECIES_TURTWIG = 387,
-    SPECIES_GROTLE = 388,
-    SPECIES_TORTERRA = 389,
-    SPECIES_CHIMCHAR = 390,
-    SPECIES_MONFERNO = 391,
-    SPECIES_INFERNAPE = 392,
-    SPECIES_PIPLUP = 393,
-    SPECIES_PRINPLUP = 394,
-    SPECIES_EMPOLEON = 395,
+    SPECIES_FO_1291 = 387, // Fire Opal: retired dormant TURTWIG.
+    SPECIES_FO_1292 = 388, // Fire Opal: retired dormant GROTLE.
+    SPECIES_FO_1293 = 389, // Fire Opal: retired dormant TORTERRA.
+    SPECIES_FO_1294 = 390, // Fire Opal: retired dormant CHIMCHAR.
+    SPECIES_FO_1295 = 391, // Fire Opal: retired dormant MONFERNO.
+    SPECIES_FO_1296 = 392, // Fire Opal: retired dormant INFERNAPE.
+    SPECIES_FO_1297 = 393, // Fire Opal: retired dormant PIPLUP.
+    SPECIES_FO_1298 = 394, // Fire Opal: retired dormant PRINPLUP.
+    SPECIES_FO_1299 = 395, // Fire Opal: retired dormant EMPOLEON.
     SPECIES_STARLY = 396,
     SPECIES_STARAVIA = 397,
     SPECIES_STARAPTOR = 398,
-    SPECIES_BIDOOF = 399,
-    SPECIES_BIBAREL = 400,
-    SPECIES_KRICKETOT = 401,
-    SPECIES_KRICKETUNE = 402,
-    SPECIES_SHINX = 403,
-    SPECIES_LUXIO = 404,
-    SPECIES_LUXRAY = 405,
+    SPECIES_FO_1255 = 399, // Fire Opal: retired dormant BIDOOF.
+    SPECIES_FO_1256 = 400, // Fire Opal: retired dormant BIBAREL.
+    SPECIES_FO_1257 = 401, // Fire Opal: retired dormant KRICKETOT.
+    SPECIES_FO_1258 = 402, // Fire Opal: retired dormant KRICKETUNE.
+    SPECIES_FO_1300 = 403, // Fire Opal: retired dormant SHINX.
+    SPECIES_FO_1301 = 404, // Fire Opal: retired dormant LUXIO.
+    SPECIES_FO_1302 = 405, // Fire Opal: retired dormant LUXRAY.
     SPECIES_BUDEW = 406,
     SPECIES_ROSERADE = 407,
-    SPECIES_CRANIDOS = 408,
-    SPECIES_RAMPARDOS = 409,
-    SPECIES_SHIELDON = 410,
-    SPECIES_BASTIODON = 411,
+    SPECIES_FO_1303 = 408, // Fire Opal: retired dormant CRANIDOS.
+    SPECIES_FO_1304 = 409, // Fire Opal: retired dormant RAMPARDOS.
+    SPECIES_FO_1305 = 410, // Fire Opal: retired dormant SHIELDON.
+    SPECIES_FO_1306 = 411, // Fire Opal: retired dormant BASTIODON.
     SPECIES_BURMY_PLANT = 412,
     SPECIES_BURMY = SPECIES_BURMY_PLANT,
     SPECIES_WORMADAM_PLANT = 413,
@@ -430,50 +430,50 @@ enum __attribute__((packed)) Species
     SPECIES_MOTHIM = SPECIES_MOTHIM_PLANT,
     SPECIES_COMBEE = 415,
     SPECIES_VESPIQUEN = 416,
-    SPECIES_PACHIRISU = 417,
-    SPECIES_BUIZEL = 418,
-    SPECIES_FLOATZEL = 419,
+    SPECIES_FO_1215 = 417, // Fire Opal: retired dormant PACHIRISU.
+    SPECIES_FO_1307 = 418, // Fire Opal: retired dormant BUIZEL.
+    SPECIES_FO_1308 = 419, // Fire Opal: retired dormant FLOATZEL.
     SPECIES_CHERUBI = 420,
     SPECIES_CHERRIM_OVERCAST = 421,
     SPECIES_CHERRIM = SPECIES_CHERRIM_OVERCAST,
-    SPECIES_SHELLOS_WEST = 422,
-    SPECIES_SHELLOS = SPECIES_SHELLOS_WEST,
-    SPECIES_GASTRODON_WEST = 423,
-    SPECIES_GASTRODON = SPECIES_GASTRODON_WEST,
+    SPECIES_FO_1309 = 422, // Fire Opal: retired dormant SHELLOS_WEST.
+    // Retired dormant Shellos alias; original family available in source history.
+    SPECIES_FO_1310 = 423, // Fire Opal: retired dormant GASTRODON_WEST.
+    // Retired dormant Gastrodon alias; original family available in source history.
     SPECIES_AMBIPOM = 424,
-    SPECIES_DRIFLOON = 425,
-    SPECIES_DRIFBLIM = 426,
+    SPECIES_FO_1311 = 425, // Fire Opal: retired dormant DRIFLOON.
+    SPECIES_FO_1312 = 426, // Fire Opal: retired dormant DRIFBLIM.
     SPECIES_BUNEARY = 427,
     SPECIES_LOPUNNY = 428,
     SPECIES_MISMAGIUS = 429,
     SPECIES_HONCHKROW = 430,
-    SPECIES_GLAMEOW = 431,
-    SPECIES_PURUGLY = 432,
+    SPECIES_FO_1259 = 431, // Fire Opal: retired dormant GLAMEOW.
+    SPECIES_FO_1260 = 432, // Fire Opal: retired dormant PURUGLY.
     SPECIES_CHINGLING = 433,
-    SPECIES_STUNKY = 434,
-    SPECIES_SKUNTANK = 435,
-    SPECIES_BRONZOR = 436,
-    SPECIES_BRONZONG = 437,
+    SPECIES_FO_1261 = 434, // Fire Opal: retired dormant STUNKY.
+    SPECIES_FO_1262 = 435, // Fire Opal: retired dormant SKUNTANK.
+    SPECIES_FO_1313 = 436, // Fire Opal: retired dormant BRONZOR.
+    SPECIES_FO_1314 = 437, // Fire Opal: retired dormant BRONZONG.
     SPECIES_BONSLY = 438,
     SPECIES_MIME_JR = 439,
     SPECIES_HAPPINY = 440,
     SPECIES_CHATOT = 441,
-    SPECIES_SPIRITOMB = 442,
+    SPECIES_FO_1315 = 442, // Fire Opal: retired dormant SPIRITOMB.
     SPECIES_GIBLE = 443,
     SPECIES_GABITE = 444,
     SPECIES_GARCHOMP = 445,
     SPECIES_MUNCHLAX = 446,
     SPECIES_RIOLU = 447,
     SPECIES_LUCARIO = 448,
-    SPECIES_HIPPOPOTAS = 449,
-    SPECIES_HIPPOWDON = 450,
-    SPECIES_SKORUPI = 451,
-    SPECIES_DRAPION = 452,
-    SPECIES_CROAGUNK = 453,
-    SPECIES_TOXICROAK = 454,
-    SPECIES_CARNIVINE = 455,
-    SPECIES_FINNEON = 456,
-    SPECIES_LUMINEON = 457,
+    SPECIES_FO_1263 = 449, // Fire Opal: retired dormant HIPPOPOTAS.
+    SPECIES_FO_1264 = 450, // Fire Opal: retired dormant HIPPOWDON.
+    SPECIES_FO_1265 = 451, // Fire Opal: retired dormant SKORUPI.
+    SPECIES_FO_1266 = 452, // Fire Opal: retired dormant DRAPION.
+    SPECIES_FO_1267 = 453, // Fire Opal: retired dormant CROAGUNK.
+    SPECIES_FO_1268 = 454, // Fire Opal: retired dormant TOXICROAK.
+    SPECIES_FO_1216 = 455, // Fire Opal: retired dormant CARNIVINE.
+    SPECIES_FO_1316 = 456, // Fire Opal: retired dormant FINNEON.
+    SPECIES_FO_1317 = 457, // Fire Opal: retired dormant LUMINEON.
     SPECIES_MANTYKE = 458,
     SPECIES_SNOVER = 459,
     SPECIES_ABOMASNOW = 460,
@@ -496,16 +496,16 @@ enum __attribute__((packed)) Species
     SPECIES_DUSKNOIR = 477,
     SPECIES_FROSLASS = 478,
     SPECIES_ROTOM = 479,
-    SPECIES_UXIE = 480,
-    SPECIES_MESPRIT = 481,
-    SPECIES_AZELF = 482,
+    SPECIES_FO_1318 = 480, // Fire Opal: retired dormant UXIE.
+    SPECIES_FO_1319 = 481, // Fire Opal: retired dormant MESPRIT.
+    SPECIES_FO_1320 = 482, // Fire Opal: retired dormant AZELF.
     SPECIES_DIALGA = 483,
     SPECIES_PALKIA = 484,
     SPECIES_HEATRAN = 485,
     SPECIES_REGIGIGAS = 486,
     SPECIES_GIRATINA_ALTERED = 487,
     SPECIES_GIRATINA = SPECIES_GIRATINA_ALTERED,
-    SPECIES_CRESSELIA = 488,
+    SPECIES_FO_1321 = 488, // Fire Opal: retired dormant CRESSELIA.
     SPECIES_PHIONE = 489,
     SPECIES_MANAPHY = 490,
     SPECIES_DARKRAI = 491,
@@ -513,62 +513,62 @@ enum __attribute__((packed)) Species
     SPECIES_SHAYMIN = SPECIES_SHAYMIN_LAND,
     SPECIES_ARCEUS_NORMAL = 493,
     SPECIES_ARCEUS = SPECIES_ARCEUS_NORMAL,
-    SPECIES_VICTINI = 494,
-    SPECIES_SNIVY = 495,
-    SPECIES_SERVINE = 496,
-    SPECIES_SERPERIOR = 497,
+    SPECIES_FO_1322 = 494, // Fire Opal: retired dormant VICTINI.
+    SPECIES_FO_1323 = 495, // Fire Opal: retired dormant SNIVY.
+    SPECIES_FO_1324 = 496, // Fire Opal: retired dormant SERVINE.
+    SPECIES_FO_1325 = 497, // Fire Opal: retired dormant SERPERIOR.
     SPECIES_TEPIG = 498,
     SPECIES_PIGNITE = 499,
     SPECIES_EMBOAR = 500,
     SPECIES_OSHAWOTT = 501,
     SPECIES_DEWOTT = 502,
     SPECIES_SAMUROTT = 503,
-    SPECIES_PATRAT = 504,
-    SPECIES_WATCHOG = 505,
+    SPECIES_FO_1269 = 504, // Fire Opal: retired dormant PATRAT.
+    SPECIES_FO_1270 = 505, // Fire Opal: retired dormant WATCHOG.
     SPECIES_LILLIPUP = 506,
     SPECIES_HERDIER = 507,
     SPECIES_STOUTLAND = 508,
     SPECIES_PURRLOIN = 509,
     SPECIES_LIEPARD = 510,
-    SPECIES_PANSAGE = 511,
-    SPECIES_SIMISAGE = 512,
-    SPECIES_PANSEAR = 513,
-    SPECIES_SIMISEAR = 514,
-    SPECIES_PANPOUR = 515,
-    SPECIES_SIMIPOUR = 516,
-    SPECIES_MUNNA = 517,
-    SPECIES_MUSHARNA = 518,
-    SPECIES_PIDOVE = 519,
-    SPECIES_TRANQUILL = 520,
-    SPECIES_UNFEZANT = 521,
-    SPECIES_BLITZLE = 522,
-    SPECIES_ZEBSTRIKA = 523,
-    SPECIES_ROGGENROLA = 524,
-    SPECIES_BOLDORE = 525,
-    SPECIES_GIGALITH = 526,
+    SPECIES_FO_1271 = 511, // Fire Opal: retired dormant PANSAGE.
+    SPECIES_FO_1272 = 512, // Fire Opal: retired dormant SIMISAGE.
+    SPECIES_FO_1273 = 513, // Fire Opal: retired dormant PANSEAR.
+    SPECIES_FO_1274 = 514, // Fire Opal: retired dormant SIMISEAR.
+    SPECIES_FO_1275 = 515, // Fire Opal: retired dormant PANPOUR.
+    SPECIES_FO_1276 = 516, // Fire Opal: retired dormant SIMIPOUR.
+    SPECIES_FO_1277 = 517, // Fire Opal: retired dormant MUNNA.
+    SPECIES_FO_1278 = 518, // Fire Opal: retired dormant MUSHARNA.
+    SPECIES_FO_1326 = 519, // Fire Opal: retired dormant PIDOVE.
+    SPECIES_FO_1327 = 520, // Fire Opal: retired dormant TRANQUILL.
+    SPECIES_FO_1328 = 521, // Fire Opal: retired dormant UNFEZANT.
+    SPECIES_FO_1329 = 522, // Fire Opal: retired dormant BLITZLE.
+    SPECIES_FO_1330 = 523, // Fire Opal: retired dormant ZEBSTRIKA.
+    SPECIES_FO_1331 = 524, // Fire Opal: retired dormant ROGGENROLA.
+    SPECIES_FO_1332 = 525, // Fire Opal: retired dormant BOLDORE.
+    SPECIES_FO_1333 = 526, // Fire Opal: retired dormant GIGALITH.
     SPECIES_WOOBAT = 527,
     SPECIES_SWOOBAT = 528,
     SPECIES_DRILBUR = 529,
     SPECIES_EXCADRILL = 530,
     SPECIES_AUDINO = 531,
-    SPECIES_TIMBURR = 532,
-    SPECIES_GURDURR = 533,
-    SPECIES_CONKELDURR = 534,
+    SPECIES_FO_1334 = 532, // Fire Opal: retired dormant TIMBURR.
+    SPECIES_FO_1335 = 533, // Fire Opal: retired dormant GURDURR.
+    SPECIES_FO_1336 = 534, // Fire Opal: retired dormant CONKELDURR.
     SPECIES_TYMPOLE = 535,
     SPECIES_PALPITOAD = 536,
     SPECIES_SEISMITOAD = 537,
-    SPECIES_THROH = 538,
-    SPECIES_SAWK = 539,
-    SPECIES_SEWADDLE = 540,
-    SPECIES_SWADLOON = 541,
-    SPECIES_LEAVANNY = 542,
+    SPECIES_FO_1217 = 538, // Fire Opal: retired dormant THROH.
+    SPECIES_FO_1218 = 539, // Fire Opal: retired dormant SAWK.
+    SPECIES_FO_1337 = 540, // Fire Opal: retired dormant SEWADDLE.
+    SPECIES_FO_1338 = 541, // Fire Opal: retired dormant SWADLOON.
+    SPECIES_FO_1339 = 542, // Fire Opal: retired dormant LEAVANNY.
     SPECIES_VENIPEDE = 543,
     SPECIES_WHIRLIPEDE = 544,
     SPECIES_SCOLIPEDE = 545,
-    SPECIES_COTTONEE = 546,
-    SPECIES_WHIMSICOTT = 547,
-    SPECIES_PETILIL = 548,
-    SPECIES_LILLIGANT = 549,
+    SPECIES_FO_1340 = 546, // Fire Opal: retired dormant COTTONEE.
+    SPECIES_FO_1341 = 547, // Fire Opal: retired dormant WHIMSICOTT.
+    SPECIES_FO_1342 = 548, // Fire Opal: retired dormant PETILIL.
+    SPECIES_FO_1343 = 549, // Fire Opal: retired dormant LILLIGANT.
     SPECIES_BASCULIN_RED_STRIPED = 550,
     SPECIES_BASCULIN = SPECIES_BASCULIN_RED_STRIPED,
     SPECIES_SANDILE = 551,
@@ -582,88 +582,88 @@ enum __attribute__((packed)) Species
     SPECIES_CRUSTLE = 558,
     SPECIES_SCRAGGY = 559,
     SPECIES_SCRAFTY = 560,
-    SPECIES_SIGILYPH = 561,
+    SPECIES_FO_1219 = 561, // Fire Opal: retired dormant SIGILYPH.
     SPECIES_YAMASK = 562,
     SPECIES_COFAGRIGUS = 563,
     SPECIES_TIRTOUGA = 564,
     SPECIES_CARRACOSTA = 565,
-    SPECIES_ARCHEN = 566,
-    SPECIES_ARCHEOPS = 567,
+    SPECIES_FO_1344 = 566, // Fire Opal: retired dormant ARCHEN.
+    SPECIES_FO_1345 = 567, // Fire Opal: retired dormant ARCHEOPS.
     SPECIES_TRUBBISH = 568,
     SPECIES_GARBODOR = 569,
     SPECIES_ZORUA = 570,
     SPECIES_ZOROARK = 571,
-    SPECIES_MINCCINO = 572,
-    SPECIES_CINCCINO = 573,
-    SPECIES_GOTHITA = 574,
-    SPECIES_GOTHORITA = 575,
-    SPECIES_GOTHITELLE = 576,
-    SPECIES_SOLOSIS = 577,
-    SPECIES_DUOSION = 578,
-    SPECIES_REUNICLUS = 579,
+    SPECIES_FO_1279 = 572, // Fire Opal: retired dormant MINCCINO.
+    SPECIES_FO_1280 = 573, // Fire Opal: retired dormant CINCCINO.
+    SPECIES_FO_1281 = 574, // Fire Opal: retired dormant GOTHITA.
+    SPECIES_FO_1282 = 575, // Fire Opal: retired dormant GOTHORITA.
+    SPECIES_FO_1283 = 576, // Fire Opal: retired dormant GOTHITELLE.
+    SPECIES_FO_1346 = 577, // Fire Opal: retired dormant SOLOSIS.
+    SPECIES_FO_1347 = 578, // Fire Opal: retired dormant DUOSION.
+    SPECIES_FO_1348 = 579, // Fire Opal: retired dormant REUNICLUS.
     SPECIES_DUCKLETT = 580,
     SPECIES_SWANNA = 581,
-    SPECIES_VANILLITE = 582,
-    SPECIES_VANILLISH = 583,
-    SPECIES_VANILLUXE = 584,
+    SPECIES_FO_1349 = 582, // Fire Opal: retired dormant VANILLITE.
+    SPECIES_FO_1350 = 583, // Fire Opal: retired dormant VANILLISH.
+    SPECIES_FO_1351 = 584, // Fire Opal: retired dormant VANILLUXE.
     SPECIES_DEERLING_SPRING = 585,
     SPECIES_DEERLING = SPECIES_DEERLING_SPRING,
     SPECIES_SAWSBUCK_SPRING = 586,
     SPECIES_SAWSBUCK = SPECIES_SAWSBUCK_SPRING,
-    SPECIES_EMOLGA = 587,
+    SPECIES_FO_1220 = 587, // Fire Opal: retired dormant EMOLGA.
     SPECIES_KARRABLAST = 588,
     SPECIES_ESCAVALIER = 589,
-    SPECIES_FOONGUS = 590,
-    SPECIES_AMOONGUSS = 591,
+    SPECIES_FO_1352 = 590, // Fire Opal: retired dormant FOONGUS.
+    SPECIES_FO_1353 = 591, // Fire Opal: retired dormant AMOONGUSS.
     SPECIES_FRILLISH = 592,
     SPECIES_JELLICENT = 593,
     SPECIES_ALOMOMOLA = 594,
-    SPECIES_JOLTIK = 595,
-    SPECIES_GALVANTULA = 596,
-    SPECIES_FERROSEED = 597,
-    SPECIES_FERROTHORN = 598,
-    SPECIES_KLINK = 599,
-    SPECIES_KLANG = 600,
-    SPECIES_KLINKLANG = 601,
+    SPECIES_FO_1354 = 595, // Fire Opal: retired dormant JOLTIK.
+    SPECIES_FO_1355 = 596, // Fire Opal: retired dormant GALVANTULA.
+    SPECIES_FO_1356 = 597, // Fire Opal: retired dormant FERROSEED.
+    SPECIES_FO_1357 = 598, // Fire Opal: retired dormant FERROTHORN.
+    SPECIES_FO_1284 = 599, // Fire Opal: retired dormant KLINK.
+    SPECIES_FO_1285 = 600, // Fire Opal: retired dormant KLANG.
+    SPECIES_FO_1286 = 601, // Fire Opal: retired dormant KLINKLANG.
     SPECIES_TYNAMO = 602,
     SPECIES_EELEKTRIK = 603,
     SPECIES_EELEKTROSS = 604,
-    SPECIES_ELGYEM = 605,
-    SPECIES_BEHEEYEM = 606,
+    SPECIES_FO_1287 = 605, // Fire Opal: retired dormant ELGYEM.
+    SPECIES_FO_1288 = 606, // Fire Opal: retired dormant BEHEEYEM.
     SPECIES_LITWICK = 607,
     SPECIES_LAMPENT = 608,
     SPECIES_CHANDELURE = 609,
-    SPECIES_AXEW = 610,
-    SPECIES_FRAXURE = 611,
-    SPECIES_HAXORUS = 612,
-    SPECIES_CUBCHOO = 613,
-    SPECIES_BEARTIC = 614,
-    SPECIES_CRYOGONAL = 615,
+    SPECIES_FO_1358 = 610, // Fire Opal: retired dormant AXEW.
+    SPECIES_FO_1359 = 611, // Fire Opal: retired dormant FRAXURE.
+    SPECIES_FO_1360 = 612, // Fire Opal: retired dormant HAXORUS.
+    SPECIES_FO_1361 = 613, // Fire Opal: retired dormant CUBCHOO.
+    SPECIES_FO_1362 = 614, // Fire Opal: retired dormant BEARTIC.
+    SPECIES_FO_1221 = 615, // Fire Opal: retired dormant CRYOGONAL.
     SPECIES_SHELMET = 616,
     SPECIES_ACCELGOR = 617,
     SPECIES_STUNFISK = 618,
-    SPECIES_MIENFOO = 619,
-    SPECIES_MIENSHAO = 620,
-    SPECIES_DRUDDIGON = 621,
+    SPECIES_FO_1363 = 619, // Fire Opal: retired dormant MIENFOO.
+    SPECIES_FO_1364 = 620, // Fire Opal: retired dormant MIENSHAO.
+    SPECIES_FO_1222 = 621, // Fire Opal: retired dormant DRUDDIGON.
     SPECIES_GOLETT = 622,
     SPECIES_GOLURK = 623,
-    SPECIES_PAWNIARD = 624,
-    SPECIES_BISHARP = 625,
-    SPECIES_BOUFFALANT = 626,
-    SPECIES_RUFFLET = 627,
-    SPECIES_BRAVIARY = 628,
-    SPECIES_VULLABY = 629,
-    SPECIES_MANDIBUZZ = 630,
+    SPECIES_FO_1365 = 624, // Fire Opal: retired dormant PAWNIARD.
+    SPECIES_FO_1366 = 625, // Fire Opal: retired dormant BISHARP.
+    SPECIES_FO_1223 = 626, // Fire Opal: retired dormant BOUFFALANT.
+    SPECIES_FO_1367 = 627, // Fire Opal: retired dormant RUFFLET.
+    SPECIES_FO_1368 = 628, // Fire Opal: retired dormant BRAVIARY.
+    SPECIES_FO_1369 = 629, // Fire Opal: retired dormant VULLABY.
+    SPECIES_FO_1370 = 630, // Fire Opal: retired dormant MANDIBUZZ.
     SPECIES_HEATMOR = 631,
     SPECIES_DURANT = 632,
-    SPECIES_DEINO = 633,
-    SPECIES_ZWEILOUS = 634,
-    SPECIES_HYDREIGON = 635,
+    SPECIES_FO_1371 = 633, // Fire Opal: retired dormant DEINO.
+    SPECIES_FO_1372 = 634, // Fire Opal: retired dormant ZWEILOUS.
+    SPECIES_FO_1373 = 635, // Fire Opal: retired dormant HYDREIGON.
     SPECIES_LARVESTA = 636,
     SPECIES_VOLCARONA = 637,
-    SPECIES_COBALION = 638,
-    SPECIES_TERRAKION = 639,
-    SPECIES_VIRIZION = 640,
+    SPECIES_FO_1374 = 638, // Fire Opal: retired dormant COBALION.
+    SPECIES_FO_1375 = 639, // Fire Opal: retired dormant TERRAKION.
+    SPECIES_FO_1376 = 640, // Fire Opal: retired dormant VIRIZION.
     SPECIES_TORNADUS_INCARNATE = 641,
     SPECIES_TORNADUS = SPECIES_TORNADUS_INCARNATE,
     SPECIES_THUNDURUS_INCARNATE = 642,
@@ -687,11 +687,11 @@ enum __attribute__((packed)) Species
     SPECIES_FROAKIE = 656,
     SPECIES_FROGADIER = 657,
     SPECIES_GRENINJA = 658,
-    SPECIES_BUNNELBY = 659,
-    SPECIES_DIGGERSBY = 660,
-    SPECIES_FLETCHLING = 661,
-    SPECIES_FLETCHINDER = 662,
-    SPECIES_TALONFLAME = 663,
+    SPECIES_FO_1377 = 659, // Fire Opal: retired dormant BUNNELBY.
+    SPECIES_FO_1378 = 660, // Fire Opal: retired dormant DIGGERSBY.
+    SPECIES_FO_1379 = 661, // Fire Opal: retired dormant FLETCHLING.
+    SPECIES_FO_1380 = 662, // Fire Opal: retired dormant FLETCHINDER.
+    SPECIES_FO_1381 = 663, // Fire Opal: retired dormant TALONFLAME.
     SPECIES_SCATTERBUG_ICY_SNOW = 664,
     SPECIES_SCATTERBUG = SPECIES_SCATTERBUG_ICY_SNOW,
     SPECIES_SPEWPA_ICY_SNOW = 665,
@@ -706,10 +706,10 @@ enum __attribute__((packed)) Species
     SPECIES_FLOETTE = SPECIES_FLOETTE_RED,
     SPECIES_FLORGES_RED = 671,
     SPECIES_FLORGES = SPECIES_FLORGES_RED,
-    SPECIES_SKIDDO = 672,
-    SPECIES_GOGOAT = 673,
-    SPECIES_PANCHAM = 674,
-    SPECIES_PANGORO = 675,
+    SPECIES_FO_1382 = 672, // Fire Opal: retired dormant SKIDDO.
+    SPECIES_FO_1383 = 673, // Fire Opal: retired dormant GOGOAT.
+    SPECIES_FO_1384 = 674, // Fire Opal: retired dormant PANCHAM.
+    SPECIES_FO_1385 = 675, // Fire Opal: retired dormant PANGORO.
     SPECIES_FURFROU_NATURAL = 676,
     SPECIES_FURFROU = SPECIES_FURFROU_NATURAL,
     SPECIES_ESPURR = 677,
@@ -719,10 +719,10 @@ enum __attribute__((packed)) Species
     SPECIES_DOUBLADE = 680,
     SPECIES_AEGISLASH_SHIELD = 681,
     SPECIES_AEGISLASH = SPECIES_AEGISLASH_SHIELD,
-    SPECIES_SPRITZEE = 682,
-    SPECIES_AROMATISSE = 683,
-    SPECIES_SWIRLIX = 684,
-    SPECIES_SLURPUFF = 685,
+    SPECIES_FO_1386 = 682, // Fire Opal: retired dormant SPRITZEE.
+    SPECIES_FO_1387 = 683, // Fire Opal: retired dormant AROMATISSE.
+    SPECIES_FO_1388 = 684, // Fire Opal: retired dormant SWIRLIX.
+    SPECIES_FO_1389 = 685, // Fire Opal: retired dormant SLURPUFF.
     SPECIES_INKAY = 686,
     SPECIES_MALAMAR = 687,
     SPECIES_BINACLE = 688,
@@ -731,33 +731,33 @@ enum __attribute__((packed)) Species
     SPECIES_DRAGALGE = 691,
     SPECIES_CLAUNCHER = 692,
     SPECIES_CLAWITZER = 693,
-    SPECIES_HELIOPTILE = 694,
-    SPECIES_HELIOLISK = 695,
-    SPECIES_TYRUNT = 696,
-    SPECIES_TYRANTRUM = 697,
-    SPECIES_AMAURA = 698,
-    SPECIES_AURORUS = 699,
+    SPECIES_FO_1390 = 694, // Fire Opal: retired dormant HELIOPTILE.
+    SPECIES_FO_1391 = 695, // Fire Opal: retired dormant HELIOLISK.
+    SPECIES_FO_1392 = 696, // Fire Opal: retired dormant TYRUNT.
+    SPECIES_FO_1393 = 697, // Fire Opal: retired dormant TYRANTRUM.
+    SPECIES_FO_1394 = 698, // Fire Opal: retired dormant AMAURA.
+    SPECIES_FO_1395 = 699, // Fire Opal: retired dormant AURORUS.
     SPECIES_SYLVEON = 700,
     SPECIES_HAWLUCHA = 701,
-    SPECIES_DEDENNE = 702,
+    SPECIES_FO_1224 = 702, // Fire Opal: retired dormant DEDENNE.
     SPECIES_CARBINK = 703,
     SPECIES_GOOMY = 704,
     SPECIES_SLIGGOO = 705,
     SPECIES_GOODRA = 706,
-    SPECIES_KLEFKI = 707,
-    SPECIES_PHANTUMP = 708,
-    SPECIES_TREVENANT = 709,
+    SPECIES_FO_1225 = 707, // Fire Opal: retired dormant KLEFKI.
+    SPECIES_FO_1396 = 708, // Fire Opal: retired dormant PHANTUMP.
+    SPECIES_FO_1397 = 709, // Fire Opal: retired dormant TREVENANT.
     SPECIES_PUMPKABOO_AVERAGE = 710,
     SPECIES_PUMPKABOO = SPECIES_PUMPKABOO_AVERAGE,
     SPECIES_GOURGEIST_AVERAGE = 711,
     SPECIES_GOURGEIST = SPECIES_GOURGEIST_AVERAGE,
-    SPECIES_BERGMITE = 712,
-    SPECIES_AVALUGG = 713,
+    SPECIES_FO_1398 = 712, // Fire Opal: retired dormant BERGMITE.
+    SPECIES_FO_1399 = 713, // Fire Opal: retired dormant AVALUGG.
     SPECIES_NOIBAT = 714,
     SPECIES_NOIVERN = 715,
     SPECIES_XERNEAS_NEUTRAL = 716,
     SPECIES_XERNEAS = SPECIES_XERNEAS_NEUTRAL,
-    SPECIES_YVELTAL = 717,
+    SPECIES_FO_1400 = 717, // Fire Opal: retired dormant YVELTAL.
     SPECIES_ZYGARDE_50 = 718,
     SPECIES_ZYGARDE = SPECIES_ZYGARDE_50,
     SPECIES_DIANCIE = 719,
@@ -794,29 +794,29 @@ enum __attribute__((packed)) Species
     SPECIES_WISHIWASHI = SPECIES_WISHIWASHI_SOLO,
     SPECIES_MAREANIE = 747,
     SPECIES_TOXAPEX = 748,
-    SPECIES_MUDBRAY = 749,
-    SPECIES_MUDSDALE = 750,
+    SPECIES_FO_1401 = 749, // Fire Opal: retired dormant MUDBRAY.
+    SPECIES_FO_1402 = 750, // Fire Opal: retired dormant MUDSDALE.
     SPECIES_DEWPIDER = 751,
     SPECIES_ARAQUANID = 752,
     SPECIES_FOMANTIS = 753,
     SPECIES_LURANTIS = 754,
-    SPECIES_MORELULL = 755,
-    SPECIES_SHIINOTIC = 756,
+    SPECIES_FO_1403 = 755, // Fire Opal: retired dormant MORELULL.
+    SPECIES_FO_1404 = 756, // Fire Opal: retired dormant SHIINOTIC.
     SPECIES_SALANDIT = 757,
     SPECIES_SALAZZLE = 758,
-    SPECIES_STUFFUL = 759,
-    SPECIES_BEWEAR = 760,
+    SPECIES_FO_1405 = 759, // Fire Opal: retired dormant STUFFUL.
+    SPECIES_FO_1406 = 760, // Fire Opal: retired dormant BEWEAR.
     SPECIES_BOUNSWEET = 761,
     SPECIES_STEENEE = 762,
     SPECIES_TSAREENA = 763,
-    SPECIES_COMFEY = 764,
-    SPECIES_ORANGURU = 765,
+    SPECIES_FO_1226 = 764, // Fire Opal: retired dormant COMFEY.
+    SPECIES_FO_1227 = 765, // Fire Opal: retired dormant ORANGURU.
     SPECIES_PASSIMIAN = 766,
     SPECIES_WIMPOD = 767,
     SPECIES_GOLISOPOD = 768,
-    SPECIES_SANDYGAST = 769,
-    SPECIES_PALOSSAND = 770,
-    SPECIES_PYUKUMUKU = 771,
+    SPECIES_FO_1407 = 769, // Fire Opal: retired dormant SANDYGAST.
+    SPECIES_FO_1408 = 770, // Fire Opal: retired dormant PALOSSAND.
+    SPECIES_FO_1228 = 771, // Fire Opal: retired dormant PYUKUMUKU.
     SPECIES_TYPE_NULL = 772,
     SPECIES_SILVALLY_NORMAL = 773,
     SPECIES_SILVALLY = SPECIES_SILVALLY_NORMAL,
@@ -824,14 +824,14 @@ enum __attribute__((packed)) Species
     SPECIES_MINIOR_METEOR = SPECIES_MINIOR_METEOR_RED,
     SPECIES_MINIOR = SPECIES_MINIOR_METEOR,
     SPECIES_MINIOR_RED = SPECIES_MINIOR_METEOR_RED,
-    SPECIES_KOMALA = 775,
-    SPECIES_TURTONATOR = 776,
+    SPECIES_FO_1229 = 775, // Fire Opal: retired dormant KOMALA.
+    SPECIES_FO_1230 = 776, // Fire Opal: retired dormant TURTONATOR.
     SPECIES_TOGEDEMARU = 777,
     SPECIES_MIMIKYU_DISGUISED = 778,
     SPECIES_MIMIKYU = SPECIES_MIMIKYU_DISGUISED,
     SPECIES_BRUXISH = 779,
     SPECIES_DRAMPA = 780,
-    SPECIES_DHELMISE = 781,
+    SPECIES_FO_1231 = 781, // Fire Opal: retired dormant DHELMISE.
     SPECIES_JANGMO_O = 782,
     SPECIES_HAKAMO_O = 783,
     SPECIES_KOMMO_O = 784,
@@ -843,20 +843,20 @@ enum __attribute__((packed)) Species
     SPECIES_COSMOEM = 790,
     SPECIES_SOLGALEO = 791,
     SPECIES_LUNALA = 792,
-    SPECIES_NIHILEGO = 793,
-    SPECIES_BUZZWOLE = 794,
-    SPECIES_PHEROMOSA = 795,
-    SPECIES_XURKITREE = 796,
-    SPECIES_CELESTEELA = 797,
-    SPECIES_KARTANA = 798,
-    SPECIES_GUZZLORD = 799,
+    SPECIES_FO_1232 = 793, // Fire Opal: retired dormant NIHILEGO.
+    SPECIES_FO_1233 = 794, // Fire Opal: retired dormant BUZZWOLE.
+    SPECIES_FO_1234 = 795, // Fire Opal: retired dormant PHEROMOSA.
+    SPECIES_FO_1235 = 796, // Fire Opal: retired dormant XURKITREE.
+    SPECIES_FO_1236 = 797, // Fire Opal: retired dormant CELESTEELA.
+    SPECIES_FO_1237 = 798, // Fire Opal: retired dormant KARTANA.
+    SPECIES_FO_1238 = 799, // Fire Opal: retired dormant GUZZLORD.
     SPECIES_NECROZMA = 800,
     SPECIES_MAGEARNA = 801,
     SPECIES_MARSHADOW = 802,
-    SPECIES_POIPOLE = 803,
-    SPECIES_NAGANADEL = 804,
-    SPECIES_STAKATAKA = 805,
-    SPECIES_BLACEPHALON = 806,
+    SPECIES_FO_1409 = 803, // Fire Opal: retired dormant POIPOLE.
+    SPECIES_FO_1410 = 804, // Fire Opal: retired dormant NAGANADEL.
+    SPECIES_FO_1239 = 805, // Fire Opal: retired dormant STAKATAKA.
+    SPECIES_FO_1240 = 806, // Fire Opal: retired dormant BLACEPHALON.
     SPECIES_ZERAORA = 807,
     SPECIES_MELTAN = 808,
     SPECIES_MELMETAL = 809,
@@ -869,24 +869,24 @@ enum __attribute__((packed)) Species
     SPECIES_SOBBLE = 816,
     SPECIES_DRIZZILE = 817,
     SPECIES_INTELEON = 818,
-    SPECIES_SKWOVET = 819,
-    SPECIES_GREEDENT = 820,
+    SPECIES_FO_1411 = 819, // Fire Opal: retired dormant SKWOVET.
+    SPECIES_FO_1412 = 820, // Fire Opal: retired dormant GREEDENT.
     SPECIES_ROOKIDEE = 821,
     SPECIES_CORVISQUIRE = 822,
     SPECIES_CORVIKNIGHT = 823,
     SPECIES_BLIPBUG = 824,
     SPECIES_DOTTLER = 825,
     SPECIES_ORBEETLE = 826,
-    SPECIES_NICKIT = 827,
-    SPECIES_THIEVUL = 828,
-    SPECIES_GOSSIFLEUR = 829,
-    SPECIES_ELDEGOSS = 830,
-    SPECIES_WOOLOO = 831,
-    SPECIES_DUBWOOL = 832,
+    SPECIES_FO_1413 = 827, // Fire Opal: retired dormant NICKIT.
+    SPECIES_FO_1414 = 828, // Fire Opal: retired dormant THIEVUL.
+    SPECIES_FO_1415 = 829, // Fire Opal: retired dormant GOSSIFLEUR.
+    SPECIES_FO_1416 = 830, // Fire Opal: retired dormant ELDEGOSS.
+    SPECIES_FO_1417 = 831, // Fire Opal: retired dormant WOOLOO.
+    SPECIES_FO_1418 = 832, // Fire Opal: retired dormant DUBWOOL.
     SPECIES_CHEWTLE = 833,
     SPECIES_DREDNAW = 834,
-    SPECIES_YAMPER = 835,
-    SPECIES_BOLTUND = 836,
+    SPECIES_FO_1419 = 835, // Fire Opal: retired dormant YAMPER.
+    SPECIES_FO_1420 = 836, // Fire Opal: retired dormant BOLTUND.
     SPECIES_ROLYCOLY = 837,
     SPECIES_CARKOL = 838,
     SPECIES_COALOSSAL = 839,
@@ -896,8 +896,8 @@ enum __attribute__((packed)) Species
     SPECIES_SILICOBRA = 843,
     SPECIES_SANDACONDA = 844,
     SPECIES_CRAMORANT = 845,
-    SPECIES_ARROKUDA = 846,
-    SPECIES_BARRASKEWDA = 847,
+    SPECIES_FO_1421 = 846, // Fire Opal: retired dormant ARROKUDA.
+    SPECIES_FO_1422 = 847, // Fire Opal: retired dormant BARRASKEWDA.
     SPECIES_TOXEL = 848,
     SPECIES_TOXTRICITY_AMPED = 849,
     SPECIES_TOXTRICITY = SPECIES_TOXTRICITY_AMPED,
@@ -927,10 +927,10 @@ enum __attribute__((packed)) Species
     SPECIES_ALCREMIE = SPECIES_ALCREMIE_STRAWBERRY,
     SPECIES_ALCREMIE_VANILLA_CREAM = SPECIES_ALCREMIE_STRAWBERRY_VANILLA_CREAM,
     SPECIES_FALINKS = 870,
-    SPECIES_PINCURCHIN = 871,
+    SPECIES_FO_1241 = 871, // Fire Opal: retired dormant PINCURCHIN.
     SPECIES_SNOM = 872,
     SPECIES_FROSMOTH = 873,
-    SPECIES_STONJOURNER = 874,
+    SPECIES_FO_1242 = 874, // Fire Opal: retired dormant STONJOURNER.
     SPECIES_EISCUE_ICE = 875,
     SPECIES_EISCUE = SPECIES_EISCUE_ICE,
     SPECIES_INDEEDEE_M = 876,
@@ -939,10 +939,10 @@ enum __attribute__((packed)) Species
     SPECIES_MORPEKO = SPECIES_MORPEKO_FULL_BELLY,
     SPECIES_CUFANT = 878,
     SPECIES_COPPERAJAH = 879,
-    SPECIES_DRACOZOLT = 880,
-    SPECIES_ARCTOZOLT = 881,
-    SPECIES_DRACOVISH = 882,
-    SPECIES_ARCTOVISH = 883,
+    SPECIES_FO_1243 = 880, // Fire Opal: retired dormant DRACOZOLT.
+    SPECIES_FO_1244 = 881, // Fire Opal: retired dormant ARCTOZOLT.
+    SPECIES_FO_1245 = 882, // Fire Opal: retired dormant DRACOVISH.
+    SPECIES_FO_1246 = 883, // Fire Opal: retired dormant ARCTOVISH.
     SPECIES_DURALUDON = 884,
     SPECIES_DREEPY = 885,
     SPECIES_DRAKLOAK = 886,
@@ -1068,13 +1068,13 @@ enum __attribute__((packed)) Species
     SPECIES_QWILFISH_HISUI = 998,
     SPECIES_SNEASEL_HISUI = 999,
     SPECIES_SAMUROTT_HISUI = 1000,
-    SPECIES_LILLIGANT_HISUI = 1001,
+    SPECIES_FO_1423 = 1001, // Fire Opal: retired dormant LILLIGANT_HISUI.
     SPECIES_ZORUA_HISUI = 1002,
     SPECIES_ZOROARK_HISUI = 1003,
-    SPECIES_BRAVIARY_HISUI = 1004,
+    SPECIES_FO_1424 = 1004, // Fire Opal: retired dormant BRAVIARY_HISUI.
     SPECIES_SLIGGOO_HISUI = 1005,
     SPECIES_GOODRA_HISUI = 1006,
-    SPECIES_AVALUGG_HISUI = 1007,
+    SPECIES_FO_1425 = 1007, // Fire Opal: retired dormant AVALUGG_HISUI.
     SPECIES_DECIDUEYE_HISUI = 1008,
 
     // Misc Forms
@@ -1131,8 +1131,8 @@ enum __attribute__((packed)) Species
     SPECIES_WORMADAM_SANDY = 1059,
     SPECIES_WORMADAM_TRASH = 1060,
     SPECIES_CHERRIM_SUNSHINE = 1061,
-    SPECIES_SHELLOS_EAST = 1062,
-    SPECIES_GASTRODON_EAST = 1063,
+    SPECIES_FO_1426 = 1062, // Fire Opal: retired dormant SHELLOS_EAST.
+    SPECIES_FO_1427 = 1063, // Fire Opal: retired dormant GASTRODON_EAST.
     SPECIES_ROTOM_HEAT = 1064,
     SPECIES_ROTOM_WASH = 1065,
     SPECIES_ROTOM_FROST = 1066,
@@ -1384,15 +1384,15 @@ enum __attribute__((packed)) Species
 
     GEN9_START = SPECIES_ALCREMIE_RIBBON_RAINBOW_SWIRL,
 
-    SPECIES_SPRIGATITO = 1289,
-    SPECIES_FLORAGATO = 1290,
-    SPECIES_MEOWSCARADA = 1291,
+    SPECIES_FO_1428 = 1289, // Fire Opal: retired dormant SPRIGATITO.
+    SPECIES_FO_1429 = 1290, // Fire Opal: retired dormant FLORAGATO.
+    SPECIES_FO_1430 = 1291, // Fire Opal: retired dormant MEOWSCARADA.
     SPECIES_FUECOCO = 1292,
     SPECIES_CROCALOR = 1293,
     SPECIES_SKELEDIRGE = 1294,
-    SPECIES_QUAXLY = 1295,
-    SPECIES_QUAXWELL = 1296,
-    SPECIES_QUAQUAVAL = 1297,
+    SPECIES_FO_1431 = 1295, // Fire Opal: retired dormant QUAXLY.
+    SPECIES_FO_1432 = 1296, // Fire Opal: retired dormant QUAXWELL.
+    SPECIES_FO_1433 = 1297, // Fire Opal: retired dormant QUAQUAVAL.
     SPECIES_LECHONK = 1298,
     SPECIES_OINKOLOGNE_M = 1299,
     SPECIES_OINKOLOGNE = SPECIES_OINKOLOGNE_M,
@@ -1401,18 +1401,18 @@ enum __attribute__((packed)) Species
     SPECIES_SPIDOPS = 1302,
     SPECIES_NYMBLE = 1303,
     SPECIES_LOKIX = 1304,
-    SPECIES_PAWMI = 1305,
-    SPECIES_PAWMO = 1306,
-    SPECIES_PAWMOT = 1307,
+    SPECIES_FO_1434 = 1305, // Fire Opal: retired dormant PAWMI.
+    SPECIES_FO_1435 = 1306, // Fire Opal: retired dormant PAWMO.
+    SPECIES_FO_1436 = 1307, // Fire Opal: retired dormant PAWMOT.
     SPECIES_TANDEMAUS = 1308,
     SPECIES_MAUSHOLD_THREE = 1309,
     SPECIES_MAUSHOLD = SPECIES_MAUSHOLD_THREE,
     SPECIES_MAUSHOLD_FOUR = 1310,
-    SPECIES_FIDOUGH = 1311,
-    SPECIES_DACHSBUN = 1312,
-    SPECIES_SMOLIV = 1313,
-    SPECIES_DOLLIV = 1314,
-    SPECIES_ARBOLIVA = 1315,
+    SPECIES_FO_1437 = 1311, // Fire Opal: retired dormant FIDOUGH.
+    SPECIES_FO_1438 = 1312, // Fire Opal: retired dormant DACHSBUN.
+    SPECIES_FO_1439 = 1313, // Fire Opal: retired dormant SMOLIV.
+    SPECIES_FO_1440 = 1314, // Fire Opal: retired dormant DOLLIV.
+    SPECIES_FO_1441 = 1315, // Fire Opal: retired dormant ARBOLIVA.
     SPECIES_SQUAWKABILLY_GREEN = 1316,
     SPECIES_SQUAWKABILLY = SPECIES_SQUAWKABILLY_GREEN,
     SPECIES_SQUAWKABILLY_BLUE = 1317,
@@ -1421,50 +1421,50 @@ enum __attribute__((packed)) Species
     SPECIES_NACLI = 1320,
     SPECIES_NACLSTACK = 1321,
     SPECIES_GARGANACL = 1322,
-    SPECIES_CHARCADET = 1323,
-    SPECIES_ARMAROUGE = 1324,
-    SPECIES_CERULEDGE = 1325,
-    SPECIES_TADBULB = 1326,
-    SPECIES_BELLIBOLT = 1327,
-    SPECIES_WATTREL = 1328,
-    SPECIES_KILOWATTREL = 1329,
-    SPECIES_MASCHIFF = 1330,
-    SPECIES_MABOSSTIFF = 1331,
-    SPECIES_SHROODLE = 1332,
-    SPECIES_GRAFAIAI = 1333,
-    SPECIES_BRAMBLIN = 1334,
-    SPECIES_BRAMBLEGHAST = 1335,
-    SPECIES_TOEDSCOOL = 1336,
-    SPECIES_TOEDSCRUEL = 1337,
-    SPECIES_KLAWF = 1338,
+    SPECIES_FO_1442 = 1323, // Fire Opal: retired dormant CHARCADET.
+    SPECIES_FO_1443 = 1324, // Fire Opal: retired dormant ARMAROUGE.
+    SPECIES_FO_1444 = 1325, // Fire Opal: retired dormant CERULEDGE.
+    SPECIES_FO_1445 = 1326, // Fire Opal: retired dormant TADBULB.
+    SPECIES_FO_1446 = 1327, // Fire Opal: retired dormant BELLIBOLT.
+    SPECIES_FO_1447 = 1328, // Fire Opal: retired dormant WATTREL.
+    SPECIES_FO_1448 = 1329, // Fire Opal: retired dormant KILOWATTREL.
+    SPECIES_FO_1449 = 1330, // Fire Opal: retired dormant MASCHIFF.
+    SPECIES_FO_1450 = 1331, // Fire Opal: retired dormant MABOSSTIFF.
+    SPECIES_FO_1451 = 1332, // Fire Opal: retired dormant SHROODLE.
+    SPECIES_FO_1452 = 1333, // Fire Opal: retired dormant GRAFAIAI.
+    SPECIES_FO_1453 = 1334, // Fire Opal: retired dormant BRAMBLIN.
+    SPECIES_FO_1454 = 1335, // Fire Opal: retired dormant BRAMBLEGHAST.
+    SPECIES_FO_1455 = 1336, // Fire Opal: retired dormant TOEDSCOOL.
+    SPECIES_FO_1456 = 1337, // Fire Opal: retired dormant TOEDSCRUEL.
+    SPECIES_FO_1247 = 1338, // Fire Opal: retired dormant KLAWF.
     SPECIES_CAPSAKID = 1339,
     SPECIES_SCOVILLAIN = 1340,
-    SPECIES_RELLOR = 1341,
-    SPECIES_RABSCA = 1342,
-    SPECIES_FLITTLE = 1343,
-    SPECIES_ESPATHRA = 1344,
-    SPECIES_TINKATINK = 1345,
-    SPECIES_TINKATUFF = 1346,
-    SPECIES_TINKATON = 1347,
+    SPECIES_FO_1457 = 1341, // Fire Opal: retired dormant RELLOR.
+    SPECIES_FO_1458 = 1342, // Fire Opal: retired dormant RABSCA.
+    SPECIES_FO_1459 = 1343, // Fire Opal: retired dormant FLITTLE.
+    SPECIES_FO_1460 = 1344, // Fire Opal: retired dormant ESPATHRA.
+    SPECIES_FO_1461 = 1345, // Fire Opal: retired dormant TINKATINK.
+    SPECIES_FO_1462 = 1346, // Fire Opal: retired dormant TINKATUFF.
+    SPECIES_FO_1463 = 1347, // Fire Opal: retired dormant TINKATON.
     SPECIES_WIGLETT = 1348,
     SPECIES_WUGTRIO = 1349,
-    SPECIES_BOMBIRDIER = 1350,
+    SPECIES_FO_1248 = 1350, // Fire Opal: retired dormant BOMBIRDIER.
     SPECIES_FINIZEN = 1351,
     SPECIES_PALAFIN_ZERO = 1352,
     SPECIES_PALAFIN = SPECIES_PALAFIN_ZERO,
     SPECIES_PALAFIN_HERO = 1353,
-    SPECIES_VAROOM = 1354,
-    SPECIES_REVAVROOM = 1355,
-    SPECIES_CYCLIZAR = 1356,
-    SPECIES_ORTHWORM = 1357,
+    SPECIES_FO_1464 = 1354, // Fire Opal: retired dormant VAROOM.
+    SPECIES_FO_1465 = 1355, // Fire Opal: retired dormant REVAVROOM.
+    SPECIES_FO_1466 = 1356, // Fire Opal: retired dormant CYCLIZAR.
+    SPECIES_FO_1249 = 1357, // Fire Opal: retired dormant ORTHWORM.
     SPECIES_GLIMMET = 1358,
     SPECIES_GLIMMORA = 1359,
-    SPECIES_GREAVARD = 1360,
-    SPECIES_HOUNDSTONE = 1361,
-    SPECIES_FLAMIGO = 1362,
-    SPECIES_CETODDLE = 1363,
-    SPECIES_CETITAN = 1364,
-    SPECIES_VELUZA = 1365,
+    SPECIES_FO_1467 = 1360, // Fire Opal: retired dormant GREAVARD.
+    SPECIES_FO_1468 = 1361, // Fire Opal: retired dormant HOUNDSTONE.
+    SPECIES_FO_1250 = 1362, // Fire Opal: retired dormant FLAMIGO.
+    SPECIES_FO_1469 = 1363, // Fire Opal: retired dormant CETODDLE.
+    SPECIES_FO_1470 = 1364, // Fire Opal: retired dormant CETITAN.
+    SPECIES_FO_1251 = 1365, // Fire Opal: retired dormant VELUZA.
     SPECIES_DONDOZO = 1366,
     SPECIES_TATSUGIRI_CURLY = 1367,
     SPECIES_TATSUGIRI = SPECIES_TATSUGIRI_CURLY,
@@ -1476,19 +1476,19 @@ enum __attribute__((packed)) Species
     SPECIES_DUDUNSPARCE_TWO_SEGMENT = 1373,
     SPECIES_DUDUNSPARCE = SPECIES_DUDUNSPARCE_TWO_SEGMENT,
     SPECIES_DUDUNSPARCE_THREE_SEGMENT = 1374,
-    SPECIES_KINGAMBIT = 1375,
-    SPECIES_GREAT_TUSK = 1376,
-    SPECIES_SCREAM_TAIL = 1377,
-    SPECIES_BRUTE_BONNET = 1378,
-    SPECIES_FLUTTER_MANE = 1379,
-    SPECIES_SLITHER_WING = 1380,
-    SPECIES_SANDY_SHOCKS = 1381,
-    SPECIES_IRON_TREADS = 1382,
-    SPECIES_IRON_BUNDLE = 1383,
-    SPECIES_IRON_HANDS = 1384,
-    SPECIES_IRON_JUGULIS = 1385,
-    SPECIES_IRON_MOTH = 1386,
-    SPECIES_IRON_THORNS = 1387,
+    SPECIES_FO_1471 = 1375, // Fire Opal: retired dormant KINGAMBIT.
+    SPECIES_FO_1252 = 1376, // Fire Opal: retired dormant GREAT_TUSK.
+    SPECIES_FO_1253 = 1377, // Fire Opal: retired dormant SCREAM_TAIL.
+    SPECIES_FO_TROPIUS_ALEBRIJE = 1378, // Fire Opal: retired dormant BRUTE_BONNET.
+    SPECIES_FO_1289 = 1379, // Fire Opal: retired dormant FLUTTER_MANE.
+    SPECIES_FO_1290 = 1380, // Fire Opal: retired dormant SLITHER_WING.
+    SPECIES_FO_1472 = 1381, // Fire Opal: retired dormant SANDY_SHOCKS.
+    SPECIES_FO_1473 = 1382, // Fire Opal: retired dormant IRON_TREADS.
+    SPECIES_FO_1474 = 1383, // Fire Opal: retired dormant IRON_BUNDLE.
+    SPECIES_FO_1475 = 1384, // Fire Opal: retired dormant IRON_HANDS.
+    SPECIES_FO_1476 = 1385, // Fire Opal: retired dormant IRON_JUGULIS.
+    SPECIES_FO_1477 = 1386, // Fire Opal: retired dormant IRON_MOTH.
+    SPECIES_FO_1478 = 1387, // Fire Opal: retired dormant IRON_THORNS.
     SPECIES_FRIGIBAX = 1388,
     SPECIES_ARCTIBAX = 1389,
     SPECIES_BAXCALIBUR = 1390,
@@ -1496,22 +1496,22 @@ enum __attribute__((packed)) Species
     SPECIES_GIMMIGHOUL = SPECIES_GIMMIGHOUL_CHEST,
     SPECIES_GIMMIGHOUL_ROAMING = 1392,
     SPECIES_GHOLDENGO = 1393,
-    SPECIES_WO_CHIEN = 1394,
-    SPECIES_CHIEN_PAO = 1395,
-    SPECIES_TING_LU = 1396,
-    SPECIES_CHI_YU = 1397,
-    SPECIES_ROARING_MOON = 1398,
-    SPECIES_IRON_VALIANT = 1399,
-    SPECIES_KORAIDON = 1400,
-    SPECIES_MIRAIDON = 1401,
+    SPECIES_FO_1479 = 1394, // Fire Opal: retired dormant WO_CHIEN.
+    SPECIES_FO_1480 = 1395, // Fire Opal: retired dormant CHIEN_PAO.
+    SPECIES_FO_1481 = 1396, // Fire Opal: retired dormant TING_LU.
+    SPECIES_FO_1482 = 1397, // Fire Opal: retired dormant CHI_YU.
+    SPECIES_FO_1483 = 1398, // Fire Opal: retired dormant ROARING_MOON.
+    SPECIES_FO_1484 = 1399, // Fire Opal: retired dormant IRON_VALIANT.
+    SPECIES_FO_1485 = 1400, // Fire Opal: retired dormant KORAIDON.
+    SPECIES_FO_1486 = 1401, // Fire Opal: retired dormant MIRAIDON.
     // Paldean Forms
     SPECIES_TAUROS_PALDEA_COMBAT = 1402,
     SPECIES_TAUROS_PALDEA_BLAZE = 1403,
     SPECIES_TAUROS_PALDEA_AQUA = 1404,
     SPECIES_WOOPER_PALDEA = 1405,
     // Scarlet and Violet 1.2.0
-    SPECIES_WALKING_WAKE = 1406,
-    SPECIES_IRON_LEAVES = 1407,
+    SPECIES_FO_1487 = 1406, // Fire Opal: retired dormant WALKING_WAKE.
+    SPECIES_FO_1488 = 1407, // Fire Opal: retired dormant IRON_LEAVES.
     // Teal Mask
     SPECIES_DIPPLIN = 1408,
     SPECIES_POLTCHAGEIST_COUNTERFEIT = 1409,
@@ -1520,9 +1520,9 @@ enum __attribute__((packed)) Species
     SPECIES_SINISTCHA_UNREMARKABLE = 1411,
     SPECIES_SINISTCHA = SPECIES_SINISTCHA_UNREMARKABLE,
     SPECIES_SINISTCHA_MASTERPIECE = 1412,
-    SPECIES_OKIDOGI = 1413,
-    SPECIES_MUNKIDORI = 1414,
-    SPECIES_FEZANDIPITI = 1415,
+    SPECIES_FO_1489 = 1413, // Fire Opal: retired dormant OKIDOGI.
+    SPECIES_FO_1490 = 1414, // Fire Opal: retired dormant MUNKIDORI.
+    SPECIES_FO_1491 = 1415, // Fire Opal: retired dormant FEZANDIPITI.
     SPECIES_OGERPON_TEAL = 1416,
     SPECIES_OGERPON = SPECIES_OGERPON_TEAL,
     SPECIES_OGERPON_WELLSPRING = 1417,
@@ -1536,16 +1536,16 @@ enum __attribute__((packed)) Species
     // Indigo Disk
     SPECIES_ARCHALUDON = 1425,
     SPECIES_HYDRAPPLE = 1426,
-    SPECIES_GOUGING_FIRE = 1427,
-    SPECIES_RAGING_BOLT = 1428,
-    SPECIES_IRON_BOULDER = 1429,
-    SPECIES_IRON_CROWN = 1430,
+    SPECIES_FO_1492 = 1427, // Fire Opal: retired dormant GOUGING_FIRE.
+    SPECIES_FO_1493 = 1428, // Fire Opal: retired dormant RAGING_BOLT.
+    SPECIES_FO_1494 = 1429, // Fire Opal: retired dormant IRON_BOULDER.
+    SPECIES_FO_1495 = 1430, // Fire Opal: retired dormant IRON_CROWN.
     SPECIES_TERAPAGOS_NORMAL = 1431,
     SPECIES_TERAPAGOS = SPECIES_TERAPAGOS_NORMAL,
     SPECIES_TERAPAGOS_TERASTAL = 1432,
     SPECIES_TERAPAGOS_STELLAR = 1433,
-    SPECIES_PECHARUNT = 1434,
-    SPECIES_LUGIA_SHADOW = 1435,
+    SPECIES_FO_1496 = 1434, // Fire Opal: retired dormant PECHARUNT.
+    SPECIES_FO_ECLIPSE = 1435, // Fire Opal: previously dormant, all-zero LUGIA_SHADOW record.
     SPECIES_MOTHIM_SANDY = 1436,
     SPECIES_MOTHIM_TRASH = 1437,
     SPECIES_SCATTERBUG_POLAR = 1438,
@@ -1691,8 +1691,482 @@ enum __attribute__((packed)) Species
     SPECIES_GLIMMORA_MEGA = 1572,
 
     SPECIES_CUSTOM_START = SPECIES_GLIMMORA_MEGA,
-    // Add any custom species between here and SPECIES_CUSTOM_END
-    SPECIES_CUSTOM_END,
+    // Fire Opal approved art, stable identifiers by original card rank.
+    SPECIES_FO_007,
+    SPECIES_FO_008,
+    SPECIES_FO_009,
+    SPECIES_FO_010,
+    SPECIES_FO_011,
+    SPECIES_FO_012,
+    SPECIES_FO_015,
+    SPECIES_FO_016,
+    SPECIES_FO_017,
+    SPECIES_FO_021,
+    SPECIES_FO_022,
+    SPECIES_FO_023,
+    SPECIES_FO_027,
+    SPECIES_FO_032,
+    SPECIES_FO_033,
+    SPECIES_FO_034,
+    SPECIES_FO_035,
+    SPECIES_FO_036,
+    SPECIES_FO_037,
+    SPECIES_FO_038,
+    SPECIES_FO_039,
+    SPECIES_FO_052,
+    SPECIES_FO_053,
+    SPECIES_FO_054,
+    SPECIES_FO_064,
+    SPECIES_FO_065,
+    SPECIES_FO_066,
+    SPECIES_FO_067,
+    SPECIES_FO_071,
+    SPECIES_FO_082,
+    SPECIES_FO_083,
+    SPECIES_FO_087,
+    SPECIES_FO_088,
+    SPECIES_FO_089,
+    SPECIES_FO_090,
+    SPECIES_FO_091,
+    SPECIES_FO_092,
+    SPECIES_FO_094,
+    SPECIES_FO_098,
+    SPECIES_FO_099,
+    SPECIES_FO_102,
+    SPECIES_FO_103,
+    SPECIES_FO_104,
+    SPECIES_FO_105,
+    SPECIES_FO_106,
+    SPECIES_FO_109,
+    SPECIES_FO_115,
+    SPECIES_FO_118,
+    SPECIES_FO_119,
+    SPECIES_FO_120,
+    SPECIES_FO_128,
+    SPECIES_FO_129,
+    SPECIES_FO_134,
+    SPECIES_FO_135,
+    SPECIES_FO_137,
+    SPECIES_FO_138,
+    SPECIES_FO_139,
+    SPECIES_FO_142,
+    SPECIES_FO_143,
+    SPECIES_FO_144,
+    SPECIES_FO_145,
+    SPECIES_FO_151,
+    SPECIES_FO_152,
+    SPECIES_FO_159,
+    SPECIES_FO_160,
+    SPECIES_FO_170,
+    SPECIES_FO_171,
+    SPECIES_FO_182,
+    SPECIES_FO_183,
+    SPECIES_FO_191,
+    SPECIES_FO_194,
+    SPECIES_FO_195,
+    SPECIES_FO_204,
+    SPECIES_FO_209,
+    SPECIES_FO_210,
+    SPECIES_FO_217,
+    SPECIES_FO_222,
+    SPECIES_FO_232,
+    SPECIES_FO_246,
+    SPECIES_FO_247,
+    SPECIES_FO_248,
+    SPECIES_FO_252,
+    SPECIES_FO_253,
+    SPECIES_FO_258,
+    SPECIES_FO_259,
+    SPECIES_FO_265,
+    SPECIES_FO_267,
+    SPECIES_FO_268,
+    SPECIES_FO_269,
+    SPECIES_FO_274,
+    SPECIES_FO_275,
+    SPECIES_FO_286,
+    SPECIES_FO_287,
+    SPECIES_FO_288,
+    SPECIES_FO_290,
+    SPECIES_FO_291,
+    SPECIES_FO_293,
+    SPECIES_FO_294,
+    SPECIES_FO_295,
+    SPECIES_FO_302,
+    SPECIES_FO_315,
+    SPECIES_FO_316,
+    SPECIES_FO_330,
+    SPECIES_FO_331,
+    SPECIES_FO_338,
+    SPECIES_FO_339,
+    SPECIES_FO_342,
+    SPECIES_FO_348,
+    SPECIES_FO_349,
+    SPECIES_FO_353,
+    SPECIES_FO_356,
+    SPECIES_FO_364,
+    SPECIES_FO_365,
+    SPECIES_FO_369,
+    SPECIES_FO_370,
+    SPECIES_FO_371,
+    SPECIES_FO_382,
+    SPECIES_FO_383,
+    SPECIES_FO_387,
+    SPECIES_FO_388,
+    SPECIES_FO_389,
+    SPECIES_FO_392,
+    SPECIES_FO_393,
+    SPECIES_FO_394,
+    SPECIES_FO_399,
+    SPECIES_FO_401,
+    SPECIES_FO_409,
+    SPECIES_FO_410,
+    SPECIES_FO_411,
+    SPECIES_FO_425,
+    SPECIES_FO_426,
+    SPECIES_FO_431,
+    SPECIES_FO_432,
+    SPECIES_FO_436,
+    SPECIES_FO_442,
+    SPECIES_FO_443,
+    SPECIES_FO_448,
+    SPECIES_FO_449,
+    SPECIES_FO_450,
+    SPECIES_FO_451,
+    SPECIES_FO_480,
+    SPECIES_FO_481,
+    SPECIES_FO_489,
+    SPECIES_FO_490,
+    SPECIES_FO_493,
+    SPECIES_FO_494,
+    SPECIES_FO_496,
+    SPECIES_FO_497,
+    SPECIES_FO_499,
+    SPECIES_FO_500,
+    SPECIES_FO_503,
+    SPECIES_FO_504,
+    SPECIES_FO_512,
+    SPECIES_FO_513,
+    SPECIES_FO_515,
+    SPECIES_FO_518,
+    SPECIES_FO_519,
+    SPECIES_FO_527,
+    SPECIES_FO_528,
+    SPECIES_FO_529,
+    SPECIES_FO_530,
+    SPECIES_FO_538,
+    SPECIES_FO_539,
+    SPECIES_FO_540,
+    SPECIES_FO_542,
+    SPECIES_FO_543,
+    SPECIES_FO_545,
+    SPECIES_FO_550,
+    SPECIES_FO_552,
+    SPECIES_FO_553,
+    SPECIES_FO_555,
+    SPECIES_FO_556,
+    SPECIES_FO_562,
+    SPECIES_FO_563,
+    SPECIES_FO_572,
+    SPECIES_FO_575,
+    SPECIES_FO_583,
+    SPECIES_FO_584,
+    SPECIES_FO_586,
+    SPECIES_FO_587,
+    SPECIES_FO_588,
+    SPECIES_FO_590,
+    SPECIES_FO_594,
+    SPECIES_FO_595,
+    SPECIES_FO_602,
+    SPECIES_FO_604,
+    SPECIES_FO_605,
+    SPECIES_FO_606,
+    SPECIES_FO_612,
+    SPECIES_FO_613,
+    SPECIES_FO_614,
+    SPECIES_FO_621,
+    SPECIES_FO_622,
+    SPECIES_FO_623,
+    SPECIES_FO_628,
+    SPECIES_FO_629,
+    SPECIES_FO_633,
+    SPECIES_FO_643,
+    SPECIES_FO_648,
+    SPECIES_FO_649,
+    SPECIES_FO_652,
+    SPECIES_FO_655,
+    SPECIES_FO_656,
+    SPECIES_FO_664,
+    SPECIES_FO_665,
+    SPECIES_FO_671,
+    SPECIES_FO_672,
+    SPECIES_FO_673,
+    SPECIES_FO_679,
+    SPECIES_FO_680,
+    SPECIES_FO_684,
+    SPECIES_FO_685,
+    SPECIES_FO_701,
+    SPECIES_FO_704,
+    SPECIES_FO_709,
+    SPECIES_FO_710,
+    SPECIES_FO_712,
+    SPECIES_FO_717,
+    SPECIES_FO_732,
+    SPECIES_FO_733,
+    SPECIES_FO_LEGACY_HOF_EGG_293, // Reserved old private 293-preview HOF egg marker; never an obtainable species.
+    SPECIES_FO_961,
+    SPECIES_FO_962,
+    SPECIES_FO_963,
+    SPECIES_FO_964,
+    SPECIES_FO_965,
+    SPECIES_FO_966,
+    SPECIES_FO_967,
+    SPECIES_FO_968,
+    SPECIES_FO_969,
+    SPECIES_FO_970,
+    SPECIES_FO_971,
+    SPECIES_FO_972,
+    SPECIES_FO_973,
+    SPECIES_FO_974,
+    SPECIES_FO_975,
+    SPECIES_FO_976,
+    SPECIES_FO_977,
+    SPECIES_FO_978,
+    SPECIES_FO_979,
+    SPECIES_FO_980,
+    SPECIES_FO_981,
+    SPECIES_FO_982,
+    SPECIES_FO_983,
+    SPECIES_FO_984,
+    SPECIES_FO_985,
+    SPECIES_FO_986,
+    SPECIES_FO_987,
+    SPECIES_FO_988,
+    SPECIES_FO_989,
+    SPECIES_FO_990,
+    SPECIES_FO_991,
+    SPECIES_FO_992,
+    SPECIES_FO_993,
+    SPECIES_FO_994,
+    SPECIES_FO_995,
+    SPECIES_FO_996,
+    SPECIES_FO_997,
+    SPECIES_FO_998,
+    SPECIES_FO_999,
+    SPECIES_FO_1000,
+    SPECIES_FO_1001,
+    SPECIES_FO_1002,
+    SPECIES_FO_1003,
+    SPECIES_FO_1004,
+    SPECIES_FO_1005,
+    SPECIES_FO_1006,
+    SPECIES_FO_1007,
+    SPECIES_FO_1008,
+    SPECIES_FO_1009,
+    SPECIES_FO_1010,
+    SPECIES_FO_1011,
+    SPECIES_FO_1012,
+    SPECIES_FO_1013,
+    SPECIES_FO_1014,
+    SPECIES_FO_1015,
+    SPECIES_FO_1016,
+    SPECIES_FO_1017,
+    SPECIES_FO_1018,
+    SPECIES_FO_1019,
+    SPECIES_FO_1020,
+    SPECIES_FO_1021,
+    SPECIES_FO_1022,
+    SPECIES_FO_1023,
+    SPECIES_FO_1024,
+    SPECIES_FO_1025,
+    SPECIES_FO_1026,
+    SPECIES_FO_1027,
+    SPECIES_FO_1028,
+    SPECIES_FO_1029,
+    SPECIES_FO_1030,
+    SPECIES_FO_1031,
+    SPECIES_FO_1032,
+    SPECIES_FO_1033,
+    SPECIES_FO_1034,
+    SPECIES_FO_1035,
+    SPECIES_FO_1036,
+    SPECIES_FO_1037,
+    SPECIES_FO_1038,
+    SPECIES_FO_1039,
+    SPECIES_FO_1040,
+    SPECIES_FO_1041,
+    SPECIES_FO_1042,
+    SPECIES_FO_1043,
+    SPECIES_FO_1044,
+    SPECIES_FO_1045,
+    SPECIES_FO_1046,
+    SPECIES_FO_1047,
+    SPECIES_FO_1048,
+    SPECIES_FO_1049,
+    SPECIES_FO_1050,
+    SPECIES_FO_1051,
+    SPECIES_FO_1052,
+    SPECIES_FO_1053,
+    SPECIES_FO_1054,
+    SPECIES_FO_1055,
+    SPECIES_FO_1056,
+    SPECIES_FO_1057,
+    SPECIES_FO_1058,
+    SPECIES_FO_1059,
+    SPECIES_FO_1060,
+    SPECIES_FO_1061,
+    SPECIES_FO_1062,
+    SPECIES_FO_1063,
+    SPECIES_FO_1064,
+    SPECIES_FO_1065,
+    SPECIES_FO_1066,
+    SPECIES_FO_1067,
+    SPECIES_FO_1068,
+    SPECIES_FO_1069,
+    SPECIES_FO_1070,
+    SPECIES_FO_1071,
+    SPECIES_FO_1072,
+    SPECIES_FO_1073,
+    SPECIES_FO_1074,
+    SPECIES_FO_1075,
+    SPECIES_FO_1076,
+    SPECIES_FO_1077,
+    SPECIES_FO_1078,
+    SPECIES_FO_1079,
+    SPECIES_FO_1080,
+    SPECIES_FO_1081,
+    SPECIES_FO_1082,
+    SPECIES_FO_1083,
+    SPECIES_FO_1084,
+    SPECIES_FO_1085,
+    SPECIES_FO_1086,
+    SPECIES_FO_1087,
+    SPECIES_FO_1088,
+    SPECIES_FO_1089,
+    SPECIES_FO_1090,
+    SPECIES_FO_1091,
+    SPECIES_FO_1092,
+    SPECIES_FO_1093,
+    SPECIES_FO_1094,
+    SPECIES_FO_1095,
+    SPECIES_FO_1096,
+    SPECIES_FO_1097,
+    SPECIES_FO_1098,
+    SPECIES_FO_1099,
+    SPECIES_FO_1100,
+    SPECIES_FO_1101,
+    SPECIES_FO_1102,
+    SPECIES_FO_1103,
+    SPECIES_FO_1104,
+    SPECIES_FO_1105,
+    SPECIES_FO_1106,
+    SPECIES_FO_1107,
+    SPECIES_FO_1108,
+    SPECIES_FO_1109,
+    SPECIES_FO_1110,
+    SPECIES_FO_1111,
+    SPECIES_FO_1112,
+    SPECIES_FO_1113,
+    SPECIES_FO_1114,
+    SPECIES_FO_1115,
+    SPECIES_FO_1116,
+    SPECIES_FO_1117,
+    SPECIES_FO_1118,
+    SPECIES_FO_1119,
+    SPECIES_FO_1120,
+    SPECIES_FO_1121,
+    SPECIES_FO_1122,
+    SPECIES_FO_1123,
+    SPECIES_FO_1124,
+    SPECIES_FO_1125,
+    SPECIES_FO_1126,
+    SPECIES_FO_1127,
+    SPECIES_FO_1128,
+    SPECIES_FO_1129,
+    SPECIES_FO_1130,
+    SPECIES_FO_1131,
+    SPECIES_FO_1132,
+    SPECIES_FO_1133,
+    SPECIES_FO_1134,
+    SPECIES_FO_1135,
+    SPECIES_FO_1136,
+    SPECIES_FO_1137,
+    SPECIES_FO_1138,
+    SPECIES_FO_1139,
+    SPECIES_FO_1140,
+    SPECIES_FO_1141,
+    SPECIES_FO_1142,
+    SPECIES_FO_1143,
+    SPECIES_FO_1144,
+    SPECIES_FO_1145,
+    SPECIES_FO_1146,
+    SPECIES_FO_1147,
+    SPECIES_FO_1148,
+    SPECIES_FO_1149,
+    SPECIES_FO_1150,
+    SPECIES_FO_1151,
+    SPECIES_FO_1152,
+    SPECIES_FO_1153,
+    SPECIES_FO_1154,
+    SPECIES_FO_1155,
+    SPECIES_FO_1156,
+    SPECIES_FO_1157,
+    SPECIES_FO_1158,
+    SPECIES_FO_1159,
+    SPECIES_FO_1160,
+    SPECIES_FO_1161,
+    SPECIES_FO_1162,
+    SPECIES_FO_1163,
+    SPECIES_FO_1164,
+    SPECIES_FO_1165,
+    SPECIES_FO_1166,
+    SPECIES_FO_1167,
+    SPECIES_FO_1168,
+    SPECIES_FO_1169,
+    SPECIES_FO_1170,
+    SPECIES_FO_1171,
+    SPECIES_FO_1172,
+    SPECIES_FO_1173,
+    SPECIES_FO_1174,
+    SPECIES_FO_1175,
+    SPECIES_FO_1176,
+    SPECIES_FO_1177,
+    SPECIES_FO_1178,
+    SPECIES_FO_1179,
+    SPECIES_FO_1180,
+    SPECIES_FO_1181,
+    SPECIES_FO_1182,
+    SPECIES_FO_1183,
+    SPECIES_FO_1184,
+    SPECIES_FO_1185,
+    SPECIES_FO_1186,
+    SPECIES_FO_1187,
+    SPECIES_FO_1188,
+    SPECIES_FO_1189,
+    SPECIES_FO_1190,
+    SPECIES_FO_1191,
+    SPECIES_FO_1192,
+    SPECIES_FO_1193,
+    SPECIES_FO_1194,
+    SPECIES_FO_1195,
+    SPECIES_FO_1196,
+    SPECIES_FO_1197,
+    SPECIES_FO_1198,
+    SPECIES_FO_1199,
+    SPECIES_FO_1200,
+    SPECIES_FO_1201,
+    SPECIES_FO_1202,
+    SPECIES_FO_1203,
+    SPECIES_FO_1204,
+    SPECIES_FO_1205,
+    SPECIES_FO_1206,
+    SPECIES_FO_1207,
+    SPECIES_FO_1208,
+    SPECIES_FO_1209,
+    SPECIES_FO_1210,
+    SPECIES_FO_1211,
+    SPECIES_FO_GUIDE = 2045,
+    SPECIES_FO_TESTER = 2046,
+    SPECIES_CUSTOM_END = 2047,
 
     SPECIES_EGG = SPECIES_CUSTOM_END,
     NUM_SPECIES = SPECIES_EGG,

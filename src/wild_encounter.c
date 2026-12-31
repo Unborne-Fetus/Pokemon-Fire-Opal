@@ -572,6 +572,10 @@ bool8 TryGenerateWildMon(const struct WildPokemonInfo *wildMonInfo, enum WildPok
         break;
     }
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(wildMonInfo->wildPokemon[wildMonIndex].species))
+        return FALSE;
+#endif
     level = ChooseWildMonLevel(wildMonInfo->wildPokemon, wildMonIndex, area);
     if (flags & WILD_CHECK_REPEL && !IsWildLevelAllowedByRepel(level))
         return FALSE;
@@ -588,6 +592,10 @@ static u16 GenerateFishingWildMon(const struct WildPokemonInfo *wildMonInfo, u8 
     enum Species wildMonSpecies = wildMonInfo->wildPokemon[wildMonIndex].species;
     u8 level = ChooseWildMonLevel(wildMonInfo->wildPokemon, wildMonIndex, WILD_AREA_FISHING);
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (!IsSpeciesEnabled(wildMonSpecies))
+        return SPECIES_NONE;
+#endif
     UpdateChainFishingStreak();
     CreateWildMon(wildMonSpecies, level);
     return wildMonSpecies;
@@ -943,7 +951,7 @@ bool8 DoesCurrentMapHaveFishingMons(void)
         return FALSE;
 }
 
-void FishingWildEncounter(u8 rod)
+bool32 FishingWildEncounter(u8 rod)
 {
     enum Species species;
     u32 headerId;
@@ -957,6 +965,13 @@ void FishingWildEncounter(u8 rod)
         u8 level = ChooseWildMonLevel(&gWildFeebas, 0, WILD_AREA_FISHING);
 
         species = gWildFeebas.species;
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+        if (!IsSpeciesEnabled(species))
+        {
+            gIsFishingEncounter = FALSE;
+            return FALSE;
+        }
+#endif
         CreateWildMon(species, level);
     }
     else
@@ -966,9 +981,17 @@ void FishingWildEncounter(u8 rod)
         species = GenerateFishingWildMon(gWildMonHeaders[headerId].encounterTypes[timeOfDay].fishingMonsInfo, rod);
     }
 
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+    if (species == SPECIES_NONE)
+    {
+        gIsFishingEncounter = FALSE;
+        return FALSE;
+    }
+#endif
     IncrementGameStat(GAME_STAT_FISHING_ENCOUNTERS);
     SetPokemonAnglerSpecies(species);
     BattleSetup_StartWildBattle();
+    return TRUE;
 }
 
 u16 GetLocalWildMon(bool8 *isWaterMon)

@@ -44,8 +44,30 @@ FireOpalRoute207_Explorer_After:
 	.string "Check the roots northwest of\nWindwood Grove. Mushrooms\lsometimes grow there.$"
 
 FireOpalRoute207_Landmark::
-	msgbox FireOpalRoute207_Landmark_Text, MSGBOX_SIGN
-	end
+    goto_if_unset FLAG_FIRE_OPAL_HOF_RECORDED, FireOpalRoute207_Landmark_Stock
+    setvar VAR_0x8004, SPECIES_FO_GUIDE
+    specialvar VAR_RESULT, FireOpalLegendaryCaught
+    goto_if_eq VAR_RESULT, TRUE, FireOpalRoute207_Landmark_Stock
+    lockall
+    msgbox FireOpalRoute207_Landmark_Legendary_Intro, MSGBOX_YESNO
+    goto_if_eq VAR_RESULT, NO, FireOpalRoute207_Landmark_Legendary_End
+    closemessage
+    setwildbattle SPECIES_FO_GUIDE, 65
+    special BattleSetup_StartLegendaryBattle
+    specialvar VAR_RESULT, GetBattleOutcome
+    goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, FireOpalRoute207_Landmark_Legendary_End
+    setvar VAR_0x8004, SPECIES_FO_GUIDE
+    special FireOpalLegendaryRecordCaught
+FireOpalRoute207_Landmark_Legendary_End:
+    releaseall
+    end
+
+FireOpalRoute207_Landmark_Legendary_Intro:
+    .string "A gentle light appears beneath\nthe trees. Lumicharro awaits.\lChallenge Lumicharro?$"
+
+FireOpalRoute207_Landmark_Stock:
+    msgbox FireOpalRoute207_Landmark_Text, MSGBOX_SIGN
+    end
 
 FireOpalRoute207_Landmark_Text:
 	.string "Windwood Grove\nTravelers rest here before\lcontinuing to Puerto Estela.$"

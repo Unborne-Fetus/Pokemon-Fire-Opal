@@ -1,0 +1,327 @@
+{
+  "steel_76": {
+    "names": [
+      "Rustcurl",
+      "Rustcoil",
+      "Rustitan"
+    ],
+    "types": [
+      "STEEL",
+      "WATER"
+    ],
+    "role": "tank",
+    "route": 212,
+    "category": "Metal Serpen",
+    "water": true
+  },
+  "steel_72": {
+    "names": [
+      "Bronzito",
+      "Brassjaw",
+      "Temprador"
+    ],
+    "types": [
+      "STEEL",
+      "WATER"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "River Armor",
+    "water": true
+  },
+  "steel_67": {
+    "names": [
+      "Scalemet",
+      "Metalisk",
+      "Coilsteel"
+    ],
+    "types": [
+      "STEEL"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Metal Cobra",
+    "water": false
+  },
+  "rock_flying_1": {
+    "names": [
+      "Pebblark",
+      "Cragwing",
+      "Lithoraptor"
+    ],
+    "types": [
+      "ROCK",
+      "FLYING"
+    ],
+    "role": "physical",
+    "route": 210,
+    "category": "Stone Bird",
+    "water": false
+  },
+  "steel_ground_4": {
+    "names": [
+      "Ferribuf",
+      "Buftank",
+      "Metabuf"
+    ],
+    "types": [
+      "STEEL",
+      "GROUND"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Burrow Toad",
+    "water": false
+  },
+  "steel_ground_2": {
+    "names": [
+      "Terragolem",
+      "Ironclod",
+      "Obsidion"
+    ],
+    "types": [
+      "STEEL",
+      "GROUND"
+    ],
+    "role": "tank",
+    "route": 208,
+    "category": "Iron Golem",
+    "water": false
+  },
+  "flying_dark_3": {
+    "names": [
+      "Gloomglide",
+      "Shadeflit",
+      "Noctdrift"
+    ],
+    "types": [
+      "FLYING",
+      "DARK"
+    ],
+    "role": "swift",
+    "route": 210,
+    "category": "Shadow Glide",
+    "water": false
+  },
+  "ground_flying_3": {
+    "names": [
+      "Dunelup",
+      "Sandsoar",
+      "Galejack"
+    ],
+    "types": [
+      "GROUND",
+      "FLYING"
+    ],
+    "role": "swift",
+    "route": 204,
+    "category": "Dune Hunter",
+    "water": false
+  },
+  "psychic_water_6": {
+    "names": [
+      "Somniglide",
+      "Tidelume",
+      "Dreampool"
+    ],
+    "types": [
+      "PSYCHIC",
+      "WATER"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Dream Glider",
+    "water": true
+  },
+  "water_38": {
+    "names": [
+      "Coralbell",
+      "Sonocoral",
+      "Echoreef"
+    ],
+    "types": [
+      "WATER"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Sound Coral",
+    "water": true
+  },
+  "water_53": {
+    "names": [
+      "Glidip",
+      "Coralsail",
+      "Reefdrake"
+    ],
+    "types": [
+      "WATER"
+    ],
+    "role": "swift",
+    "route": 212,
+    "category": "Reef Reptile",
+    "water": true
+  },
+  "water_44": {
+    "names": [
+      "Tideweav",
+      "Peaclaw",
+      "Lumiclaw"
+    ],
+    "types": [
+      "WATER",
+      "BUG"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Reef Spider",
+    "water": true
+  },
+  "dark_63": {
+    "names": [
+      "Duskroo",
+      "Nocaroo",
+      "Noctjack"
+    ],
+    "types": [
+      "DARK"
+    ],
+    "role": "swift",
+    "route": 204,
+    "category": "Night Prowle",
+    "water": false
+  },
+  "dark_54": {
+    "names": [
+      "Obsidip",
+      "Mammusk",
+      "Obsimoth"
+    ],
+    "types": [
+      "DARK"
+    ],
+    "role": "tank",
+    "route": 212,
+    "category": "Dark Mammoth",
+    "water": false
+  },
+  "flying_ghost_2": {
+    "names": [
+      "Capywisp",
+      "Capyfloat",
+      "Capyhalo"
+    ],
+    "types": [
+      "FLYING",
+      "GHOST"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Sky Spirit",
+    "water": false
+  },
+  "normal_38": {
+    "names": [
+      "Mirajit",
+      "Mirajinn",
+      "Mirajolt"
+    ],
+    "types": [
+      "NORMAL",
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 204,
+    "category": "Mirage Spiri",
+    "water": false
+  },
+  "normal_41": {
+    "names": [
+      "Pebblot",
+      "Otterroll",
+      "Ottercrest"
+    ],
+    "types": [
+      "NORMAL",
+      "WATER"
+    ],
+    "role": "swift",
+    "route": 206,
+    "category": "River Otter",
+    "water": true
+  },
+  "normal_48": {
+    "names": [
+      "Shellip",
+      "Tortillo",
+      "Tortidora"
+    ],
+    "types": [
+      "NORMAL",
+      "WATER"
+    ],
+    "role": "tank",
+    "route": 206,
+    "category": "Tide Tortois",
+    "water": true
+  },
+  "normal_44": {
+    "names": [
+      "Jadeling",
+      "Jadecutter",
+      "Jadewarden"
+    ],
+    "types": [
+      "NORMAL",
+      "ROCK"
+    ],
+    "role": "physical",
+    "route": 207,
+    "category": "Crystal Guar",
+    "water": false
+  },
+  "fire_fighting_4": {
+    "names": [
+      "Searkid",
+      "Blazaska",
+      "Saigaflare"
+    ],
+    "types": [
+      "FIRE",
+      "FIGHTING"
+    ],
+    "role": "physical",
+    "route": 208,
+    "category": "Fire Warrior",
+    "water": false
+  },
+  "water_flying_4": {
+    "names": [
+      "Tidepup",
+      "Finburrow",
+      "Tidestar"
+    ],
+    "types": [
+      "WATER",
+      "FLYING"
+    ],
+    "role": "swift",
+    "route": 206,
+    "category": "Tide Digger",
+    "water": true
+  },
+  "water_flying_5": {
+    "names": [
+      "Clawfin",
+      "Coraclaw",
+      "Crestaclaw"
+    ],
+    "types": [
+      "WATER",
+      "FLYING"
+    ],
+    "role": "tank",
+    "route": 212,
+    "category": "Reef Claw",
+    "water": true
+  }
+}

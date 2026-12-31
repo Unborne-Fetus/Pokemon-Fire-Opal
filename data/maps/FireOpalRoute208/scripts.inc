@@ -44,8 +44,30 @@ FireOpalRoute208_Explorer_After:
 	.string "Look southwest of the pass\nsign, beside the dark rock.\lRed fragments turn up there.$"
 
 FireOpalRoute208_Landmark::
-	msgbox FireOpalRoute208_Landmark_Text, MSGBOX_SIGN
-	end
+    goto_if_unset FLAG_FIRE_OPAL_HOF_RECORDED, FireOpalRoute208_Landmark_Stock
+    setvar VAR_0x8004, SPECIES_FO_TESTER
+    specialvar VAR_RESULT, FireOpalLegendaryCaught
+    goto_if_eq VAR_RESULT, TRUE, FireOpalRoute208_Landmark_Stock
+    lockall
+    msgbox FireOpalRoute208_Landmark_Legendary_Intro, MSGBOX_YESNO
+    goto_if_eq VAR_RESULT, NO, FireOpalRoute208_Landmark_Legendary_End
+    closemessage
+    setwildbattle SPECIES_FO_TESTER, 65
+    special BattleSetup_StartLegendaryBattle
+    specialvar VAR_RESULT, GetBattleOutcome
+    goto_if_ne VAR_RESULT, B_OUTCOME_CAUGHT, FireOpalRoute208_Landmark_Legendary_End
+    setvar VAR_0x8004, SPECIES_FO_TESTER
+    special FireOpalLegendaryRecordCaught
+FireOpalRoute208_Landmark_Legendary_End:
+    releaseall
+    end
+
+FireOpalRoute208_Landmark_Legendary_Intro:
+    .string "A shadow rises from the pass.\nUmbrarro awaits.\lChallenge Umbrarro?$"
+
+FireOpalRoute208_Landmark_Stock:
+    msgbox FireOpalRoute208_Landmark_Text, MSGBOX_SIGN
+    end
 
 FireOpalRoute208_Landmark_Text:
 	.string "Obsidian Pass\nGlossy obsidian veins here\lhint at the volcanic past.$"

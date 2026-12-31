@@ -1,0 +1,286 @@
+{
+  "psychic_rock_1": {
+    "names": [
+      "Gleeleel",
+      "Cryslure",
+      "Mindcoil"
+    ],
+    "types": [
+      "PSYCHIC",
+      "ROCK"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Crystal Eel",
+    "water": true
+  },
+  "rock_psychic_3": {
+    "names": [
+      "Dustruff",
+      "Gemfluff",
+      "Sentimoth"
+    ],
+    "types": [
+      "ROCK",
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 207,
+    "category": "Quartz Moth",
+    "water": false
+  },
+  "rock_psychic_4": {
+    "names": [
+      "Cosmotort",
+      "Astrotort",
+      "Nebulort"
+    ],
+    "types": [
+      "ROCK",
+      "PSYCHIC"
+    ],
+    "role": "tank",
+    "route": 207,
+    "category": "Star Turtle",
+    "water": false
+  },
+  "fire_psychic_2": {
+    "names": [
+      "Cindergill",
+      "Flaremanta",
+      "Pyromanta"
+    ],
+    "types": [
+      "FIRE",
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 212,
+    "category": "Dream Ray",
+    "water": true
+  },
+  "grass_psychic_2": {
+    "names": [
+      "Coralseed",
+      "Floracoral",
+      "Mindflora"
+    ],
+    "types": [
+      "GRASS",
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 206,
+    "category": "Floral Fish",
+    "water": true
+  },
+  "bug_psychic_3": {
+    "names": [
+      "Snoozebug",
+      "Somnibug",
+      "Somniweav"
+    ],
+    "types": [
+      "BUG",
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 207,
+    "category": "Dream Weaver",
+    "water": false
+  },
+  "bug_psychic_2": {
+    "names": [
+      "Dreamwing",
+      "Oneiroweav",
+      "Oneiroth"
+    ],
+    "types": [
+      "BUG",
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 212,
+    "category": "Dream Phoeni",
+    "water": false
+  },
+  "psychic_ice_3": {
+    "names": [
+      "Chillmind",
+      "Frostmind",
+      "Glaciarmor"
+    ],
+    "types": [
+      "PSYCHIC",
+      "ICE"
+    ],
+    "role": "tank",
+    "route": 203,
+    "category": "Crystal Guar",
+    "water": false
+  },
+  "ground_psychic_6": {
+    "names": [
+      "Dunecan",
+      "Miragebeak",
+      "Solartuc"
+    ],
+    "types": [
+      "GROUND",
+      "PSYCHIC"
+    ],
+    "role": "swift",
+    "route": 204,
+    "category": "Desert Touca",
+    "water": false
+  },
+  "ground_psychic_4": {
+    "names": [
+      "Runeplate",
+      "Runewing",
+      "Runegryph"
+    ],
+    "types": [
+      "GROUND",
+      "PSYCHIC"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Stone Rune",
+    "water": false
+  },
+  "ground_psychic_8": {
+    "names": [
+      "Solbear",
+      "Solursa",
+      "Terrursa"
+    ],
+    "types": [
+      "GROUND",
+      "PSYCHIC"
+    ],
+    "role": "physical",
+    "route": 204,
+    "category": "Sun Bear",
+    "water": false
+  },
+  "fairy_psychic_4": {
+    "names": [
+      "Augurlet",
+      "Augurwing",
+      "Augureal"
+    ],
+    "types": [
+      "FAIRY",
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 210,
+    "category": "Sky Seer",
+    "water": false
+  },
+  "psychic_ground_1": {
+    "names": [
+      "Dreamclod",
+      "Earthdream",
+      "Somnolith"
+    ],
+    "types": [
+      "PSYCHIC",
+      "GROUND"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Earth Guardi",
+    "water": false
+  },
+  "psychic_ground_2": {
+    "names": [
+      "Runeseed",
+      "Dreamboul",
+      "Geomind"
+    ],
+    "types": [
+      "PSYCHIC",
+      "GROUND"
+    ],
+    "role": "tank",
+    "route": 205,
+    "category": "Stone Mind",
+    "water": false
+  },
+  "ice_psychic_4": {
+    "names": [
+      "Glacisnek",
+      "Cryogorgon",
+      "Frostgorg"
+    ],
+    "types": [
+      "ICE",
+      "PSYCHIC"
+    ],
+    "role": "special",
+    "route": 203,
+    "category": "Frost Gorgon",
+    "water": false
+  },
+  "psychic_fire_2": {
+    "names": [
+      "Emberjaw",
+      "Pyroshark",
+      "Ignishark"
+    ],
+    "types": [
+      "PSYCHIC",
+      "FIRE"
+    ],
+    "role": "physical",
+    "route": 206,
+    "category": "Dream Shark",
+    "water": true
+  },
+  "dark_psychic_6": {
+    "names": [
+      "Duskgeck",
+      "Mindgeck",
+      "Noctogeck"
+    ],
+    "types": [
+      "DARK",
+      "PSYCHIC"
+    ],
+    "role": "swift",
+    "route": 209,
+    "category": "Shadow Gecko",
+    "water": false
+  },
+  "psychic_39": {
+    "names": [
+      "Hornseer",
+      "Montseer",
+      "Mysthorn"
+    ],
+    "types": [
+      "PSYCHIC"
+    ],
+    "role": "tank",
+    "route": 203,
+    "category": "Peak Seer",
+    "water": false
+  },
+  "psychic_54": {
+    "names": [
+      "Dreamlume",
+      "Dreamsilk",
+      "Noctylume"
+    ],
+    "types": [
+      "PSYCHIC",
+      "BUG"
+    ],
+    "role": "special",
+    "route": 209,
+    "category": "Night Moth",
+    "water": false
+  }
+}

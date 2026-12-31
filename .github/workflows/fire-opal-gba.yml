@@ -2,7 +2,7 @@ name: Build Fire Opal GBA
 
 on:
   push:
-    branches: [master, fire-opal-regional-badge-fixes, fire-opal-approved-roster, fire-opal-roster-only]
+    branches: [master]
   workflow_dispatch:
 
 permissions:
@@ -26,7 +26,7 @@ jobs:
         run: |
           python3 tools/fire_opal/check_badge_displays.py
           python3 tools/fire_opal/check_region_progression.py
-          python3 tools/fire_opal/check_roster_only.py
+          python3 tools/fire_opal/check_roster_838_source.py
       - name: Verify reproducible learnables
         run: |
           python3 tools/learnset_helpers/make_learnables.py tools/learnset_helpers/porymoves_files "$RUNNER_TEMP/all_learnables.json"
@@ -38,13 +38,14 @@ jobs:
           test -s "Pokemon Fire Opal.gba"
           test "$(stat -c%s 'Pokemon Fire Opal.gba')" -le 33554432
           sha256sum "Pokemon Fire Opal.gba" > "Pokemon Fire Opal.gba.sha256"
-      - name: Upload GBA build
+      - name: Verify linked roster and upload checksum only
+        run: python3 tools/fire_opal/check_linked_fakemon_838.py /usr/bin/arm-none-eabi-gcc
+      - name: Upload build checksum
         if: github.ref == 'refs/heads/master'
         uses: actions/upload-artifact@v4
         with:
-          name: Pokemon-Fire-Opal-GBA
+          name: Pokemon-Fire-Opal-build-proof
           path: |
-            Pokemon Fire Opal.gba
             Pokemon Fire Opal.gba.sha256
           if-no-files-found: error
           retention-days: 14

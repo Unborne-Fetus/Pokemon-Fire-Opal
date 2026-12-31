@@ -74,7 +74,776 @@ static const enum Species sFireOpalRoster[] = {
     SPECIES_EXEGGUTOR_ALOLA,
     SPECIES_DIANCIE,
     SPECIES_VOLCANION,
+    SPECIES_FO_007,
+    SPECIES_FO_008,
+    SPECIES_FO_009,
+    SPECIES_FO_010,
+    SPECIES_FO_011,
+    SPECIES_FO_012,
+    SPECIES_FO_015,
+    SPECIES_FO_016,
+    SPECIES_FO_017,
+    SPECIES_FO_021,
+    SPECIES_FO_022,
+    SPECIES_FO_023,
+    SPECIES_FO_027,
+    SPECIES_FO_032,
+    SPECIES_FO_033,
+    SPECIES_FO_034,
+    SPECIES_FO_035,
+    SPECIES_FO_036,
+    SPECIES_FO_037,
+    SPECIES_FO_038,
+    SPECIES_FO_039,
+    SPECIES_FO_052,
+    SPECIES_FO_053,
+    SPECIES_FO_054,
+    SPECIES_FO_064,
+    SPECIES_FO_065,
+    SPECIES_FO_066,
+    SPECIES_FO_067,
+    SPECIES_FO_071,
+    SPECIES_FO_082,
+    SPECIES_FO_083,
+    SPECIES_FO_087,
+    SPECIES_FO_088,
+    SPECIES_FO_089,
+    SPECIES_FO_090,
+    SPECIES_FO_091,
+    SPECIES_FO_092,
+    SPECIES_FO_094,
+    SPECIES_FO_098,
+    SPECIES_FO_099,
+    SPECIES_FO_102,
+    SPECIES_FO_103,
+    SPECIES_FO_104,
+    SPECIES_FO_105,
+    SPECIES_FO_106,
+    SPECIES_FO_109,
+    SPECIES_FO_115,
+    SPECIES_FO_118,
+    SPECIES_FO_119,
+    SPECIES_FO_120,
+    SPECIES_FO_128,
+    SPECIES_FO_129,
+    SPECIES_FO_134,
+    SPECIES_FO_135,
+    SPECIES_FO_137,
+    SPECIES_FO_138,
+    SPECIES_FO_139,
+    SPECIES_FO_142,
+    SPECIES_FO_143,
+    SPECIES_FO_144,
+    SPECIES_FO_145,
+    SPECIES_FO_151,
+    SPECIES_FO_152,
+    SPECIES_FO_159,
+    SPECIES_FO_160,
+    SPECIES_FO_170,
+    SPECIES_FO_171,
+    SPECIES_FO_182,
+    SPECIES_FO_183,
+    SPECIES_FO_191,
+    SPECIES_FO_194,
+    SPECIES_FO_195,
+    SPECIES_FO_204,
+    SPECIES_FO_209,
+    SPECIES_FO_210,
+    SPECIES_FO_217,
+    SPECIES_FO_222,
+    SPECIES_FO_232,
+    SPECIES_FO_246,
+    SPECIES_FO_247,
+    SPECIES_FO_248,
+    SPECIES_FO_252,
+    SPECIES_FO_253,
+    SPECIES_FO_258,
+    SPECIES_FO_259,
+    SPECIES_FO_265,
+    SPECIES_FO_267,
+    SPECIES_FO_268,
+    SPECIES_FO_269,
+    SPECIES_FO_274,
+    SPECIES_FO_275,
+    SPECIES_FO_286,
+    SPECIES_FO_287,
+    SPECIES_FO_288,
+    SPECIES_FO_290,
+    SPECIES_FO_291,
+    SPECIES_FO_293,
+    SPECIES_FO_294,
+    SPECIES_FO_295,
+    SPECIES_FO_302,
+    SPECIES_FO_315,
+    SPECIES_FO_316,
+    SPECIES_FO_330,
+    SPECIES_FO_331,
+    SPECIES_FO_338,
+    SPECIES_FO_339,
+    SPECIES_FO_342,
+    SPECIES_FO_348,
+    SPECIES_FO_349,
+    SPECIES_FO_353,
+    SPECIES_FO_356,
+    SPECIES_FO_364,
+    SPECIES_FO_365,
+    SPECIES_FO_369,
+    SPECIES_FO_370,
+    SPECIES_FO_371,
+    SPECIES_FO_382,
+    SPECIES_FO_383,
+    SPECIES_FO_387,
+    SPECIES_FO_388,
+    SPECIES_FO_389,
+    SPECIES_FO_392,
+    SPECIES_FO_393,
+    SPECIES_FO_394,
+    SPECIES_FO_399,
+    SPECIES_FO_401,
+    SPECIES_FO_409,
+    SPECIES_FO_410,
+    SPECIES_FO_411,
+    SPECIES_FO_425,
+    SPECIES_FO_426,
+    SPECIES_FO_431,
+    SPECIES_FO_432,
+    SPECIES_FO_436,
+    SPECIES_FO_442,
+    SPECIES_FO_443,
+    SPECIES_FO_448,
+    SPECIES_FO_449,
+    SPECIES_FO_450,
+    SPECIES_FO_451,
+    SPECIES_FO_480,
+    SPECIES_FO_481,
+    SPECIES_FO_489,
+    SPECIES_FO_490,
+    SPECIES_FO_493,
+    SPECIES_FO_494,
+    SPECIES_FO_496,
+    SPECIES_FO_497,
+    SPECIES_FO_499,
+    SPECIES_FO_500,
+    SPECIES_FO_503,
+    SPECIES_FO_504,
+    SPECIES_FO_512,
+    SPECIES_FO_513,
+    SPECIES_FO_515,
+    SPECIES_FO_518,
+    SPECIES_FO_519,
+    SPECIES_FO_527,
+    SPECIES_FO_528,
+    SPECIES_FO_529,
+    SPECIES_FO_530,
+    SPECIES_FO_538,
+    SPECIES_FO_539,
+    SPECIES_FO_540,
+    SPECIES_FO_542,
+    SPECIES_FO_543,
+    SPECIES_FO_545,
+    SPECIES_FO_550,
+    SPECIES_FO_552,
+    SPECIES_FO_553,
+    SPECIES_FO_555,
+    SPECIES_FO_556,
+    SPECIES_FO_562,
+    SPECIES_FO_563,
+    SPECIES_FO_572,
+    SPECIES_FO_575,
+    SPECIES_FO_583,
+    SPECIES_FO_584,
+    SPECIES_FO_586,
+    SPECIES_FO_587,
+    SPECIES_FO_588,
+    SPECIES_FO_590,
+    SPECIES_FO_594,
+    SPECIES_FO_595,
+    SPECIES_FO_602,
+    SPECIES_FO_604,
+    SPECIES_FO_605,
+    SPECIES_FO_606,
+    SPECIES_FO_612,
+    SPECIES_FO_613,
+    SPECIES_FO_614,
+    SPECIES_FO_621,
+    SPECIES_FO_622,
+    SPECIES_FO_623,
+    SPECIES_FO_628,
+    SPECIES_FO_629,
+    SPECIES_FO_633,
+    SPECIES_FO_643,
+    SPECIES_FO_648,
+    SPECIES_FO_649,
+    SPECIES_FO_652,
+    SPECIES_FO_655,
+    SPECIES_FO_656,
+    SPECIES_FO_664,
+    SPECIES_FO_665,
+    SPECIES_FO_671,
+    SPECIES_FO_672,
+    SPECIES_FO_673,
+    SPECIES_FO_679,
+    SPECIES_FO_680,
+    SPECIES_FO_684,
+    SPECIES_FO_685,
+    SPECIES_FO_701,
+    SPECIES_FO_704,
+    SPECIES_FO_709,
+    SPECIES_FO_710,
+    SPECIES_FO_712,
+    SPECIES_FO_717,
+    SPECIES_FO_732,
+    SPECIES_FO_733,
+    SPECIES_HAWLUCHA,
+    SPECIES_MARACTUS,
+    SPECIES_FO_961,
+    SPECIES_FO_962,
+    SPECIES_FO_963,
+    SPECIES_FO_964,
+    SPECIES_FO_965,
+    SPECIES_FO_966,
+    SPECIES_FO_967,
+    SPECIES_FO_968,
+    SPECIES_FO_969,
+    SPECIES_FO_970,
+    SPECIES_FO_971,
+    SPECIES_FO_972,
+    SPECIES_FO_973,
+    SPECIES_FO_974,
+    SPECIES_FO_975,
+    SPECIES_FO_976,
+    SPECIES_FO_977,
+    SPECIES_FO_978,
+    SPECIES_FO_979,
+    SPECIES_FO_980,
+    SPECIES_FO_981,
+    SPECIES_FO_982,
+    SPECIES_FO_983,
+    SPECIES_FO_984,
+    SPECIES_FO_985,
+    SPECIES_FO_986,
+    SPECIES_FO_987,
+    SPECIES_FO_988,
+    SPECIES_FO_989,
+    SPECIES_FO_990,
+    SPECIES_FO_991,
+    SPECIES_FO_992,
+    SPECIES_FO_993,
+    SPECIES_FO_994,
+    SPECIES_FO_995,
+    SPECIES_FO_996,
+    SPECIES_FO_997,
+    SPECIES_FO_998,
+    SPECIES_FO_999,
+    SPECIES_FO_1000,
+    SPECIES_FO_1001,
+    SPECIES_FO_1002,
+    SPECIES_FO_1003,
+    SPECIES_FO_1004,
+    SPECIES_FO_1005,
+    SPECIES_FO_1006,
+    SPECIES_FO_1007,
+    SPECIES_FO_1008,
+    SPECIES_FO_1009,
+    SPECIES_FO_1010,
+    SPECIES_FO_1011,
+    SPECIES_FO_1012,
+    SPECIES_FO_1013,
+    SPECIES_FO_1014,
+    SPECIES_FO_1015,
+    SPECIES_FO_1016,
+    SPECIES_FO_1017,
+    SPECIES_FO_1018,
+    SPECIES_FO_1019,
+    SPECIES_FO_1020,
+    SPECIES_FO_1021,
+    SPECIES_FO_1022,
+    SPECIES_FO_1023,
+    SPECIES_FO_1024,
+    SPECIES_FO_1025,
+    SPECIES_FO_1026,
+    SPECIES_FO_1027,
+    SPECIES_FO_1028,
+    SPECIES_FO_1029,
+    SPECIES_FO_1030,
+    SPECIES_FO_1031,
+    SPECIES_FO_1032,
+    SPECIES_FO_1033,
+    SPECIES_FO_1034,
+    SPECIES_FO_1035,
+    SPECIES_FO_1036,
+    SPECIES_FO_1037,
+    SPECIES_FO_1038,
+    SPECIES_FO_1039,
+    SPECIES_FO_1040,
+    SPECIES_FO_1041,
+    SPECIES_FO_1042,
+    SPECIES_FO_1043,
+    SPECIES_FO_1044,
+    SPECIES_FO_1045,
+    SPECIES_FO_1046,
+    SPECIES_FO_1047,
+    SPECIES_FO_1048,
+    SPECIES_FO_1049,
+    SPECIES_FO_1050,
+    SPECIES_FO_1051,
+    SPECIES_FO_1052,
+    SPECIES_FO_1053,
+    SPECIES_FO_1054,
+    SPECIES_FO_1055,
+    SPECIES_FO_1056,
+    SPECIES_FO_1057,
+    SPECIES_FO_1058,
+    SPECIES_FO_1059,
+    SPECIES_FO_1060,
+    SPECIES_FO_1061,
+    SPECIES_FO_1062,
+    SPECIES_FO_1063,
+    SPECIES_FO_1064,
+    SPECIES_FO_1065,
+    SPECIES_FO_1066,
+    SPECIES_FO_1067,
+    SPECIES_FO_1068,
+    SPECIES_FO_1069,
+    SPECIES_FO_1070,
+    SPECIES_FO_1071,
+    SPECIES_FO_1072,
+    SPECIES_FO_1073,
+    SPECIES_FO_1074,
+    SPECIES_FO_1075,
+    SPECIES_FO_1076,
+    SPECIES_FO_1077,
+    SPECIES_FO_1078,
+    SPECIES_FO_1079,
+    SPECIES_FO_1080,
+    SPECIES_FO_1081,
+    SPECIES_FO_1082,
+    SPECIES_FO_1083,
+    SPECIES_FO_1084,
+    SPECIES_FO_1085,
+    SPECIES_FO_1086,
+    SPECIES_FO_1087,
+    SPECIES_FO_1088,
+    SPECIES_FO_1089,
+    SPECIES_FO_1090,
+    SPECIES_FO_1091,
+    SPECIES_FO_1092,
+    SPECIES_FO_1093,
+    SPECIES_FO_1094,
+    SPECIES_FO_1095,
+    SPECIES_FO_1096,
+    SPECIES_FO_1097,
+    SPECIES_FO_1098,
+    SPECIES_FO_1099,
+    SPECIES_FO_1100,
+    SPECIES_FO_1101,
+    SPECIES_FO_1102,
+    SPECIES_FO_1103,
+    SPECIES_FO_1104,
+    SPECIES_FO_1105,
+    SPECIES_FO_1106,
+    SPECIES_FO_1107,
+    SPECIES_FO_1108,
+    SPECIES_FO_1109,
+    SPECIES_FO_1110,
+    SPECIES_FO_1111,
+    SPECIES_FO_1112,
+    SPECIES_FO_1113,
+    SPECIES_FO_1114,
+    SPECIES_FO_1115,
+    SPECIES_FO_1116,
+    SPECIES_FO_1117,
+    SPECIES_FO_1118,
+    SPECIES_FO_1119,
+    SPECIES_FO_1120,
+    SPECIES_FO_1121,
+    SPECIES_FO_1122,
+    SPECIES_FO_1123,
+    SPECIES_FO_1124,
+    SPECIES_FO_1125,
+    SPECIES_FO_1126,
+    SPECIES_FO_1127,
+    SPECIES_FO_1128,
+    SPECIES_FO_1129,
+    SPECIES_FO_1130,
+    SPECIES_FO_1131,
+    SPECIES_FO_1132,
+    SPECIES_FO_1133,
+    SPECIES_FO_1134,
+    SPECIES_FO_1135,
+    SPECIES_FO_1136,
+    SPECIES_FO_1137,
+    SPECIES_FO_1138,
+    SPECIES_FO_1139,
+    SPECIES_FO_1140,
+    SPECIES_FO_1141,
+    SPECIES_FO_1142,
+    SPECIES_FO_1143,
+    SPECIES_FO_1144,
+    SPECIES_FO_1145,
+    SPECIES_FO_1146,
+    SPECIES_FO_1147,
+    SPECIES_FO_1148,
+    SPECIES_FO_1149,
+    SPECIES_FO_1150,
+    SPECIES_FO_1151,
+    SPECIES_FO_1152,
+    SPECIES_FO_1153,
+    SPECIES_FO_1154,
+    SPECIES_FO_1155,
+    SPECIES_FO_1156,
+    SPECIES_FO_1157,
+    SPECIES_FO_1158,
+    SPECIES_FO_1159,
+    SPECIES_FO_1160,
+    SPECIES_FO_1161,
+    SPECIES_FO_1162,
+    SPECIES_FO_1163,
+    SPECIES_FO_1164,
+    SPECIES_FO_1165,
+    SPECIES_FO_1166,
+    SPECIES_FO_1167,
+    SPECIES_FO_1168,
+    SPECIES_FO_1169,
+    SPECIES_FO_1170,
+    SPECIES_FO_1171,
+    SPECIES_FO_1172,
+    SPECIES_FO_1173,
+    SPECIES_FO_1174,
+    SPECIES_FO_1175,
+    SPECIES_FO_1176,
+    SPECIES_FO_1177,
+    SPECIES_FO_1178,
+    SPECIES_FO_1179,
+    SPECIES_FO_1180,
+    SPECIES_FO_1181,
+    SPECIES_FO_1182,
+    SPECIES_FO_1183,
+    SPECIES_FO_1184,
+    SPECIES_FO_1185,
+    SPECIES_FO_1186,
+    SPECIES_FO_1187,
+    SPECIES_FO_1188,
+    SPECIES_FO_1189,
+    SPECIES_FO_1190,
+    SPECIES_FO_1191,
+    SPECIES_FO_1192,
+    SPECIES_FO_1193,
+    SPECIES_FO_1194,
+    SPECIES_FO_1195,
+    SPECIES_FO_1196,
+    SPECIES_FO_1197,
+    SPECIES_FO_1198,
+    SPECIES_FO_1199,
+    SPECIES_FO_1200,
+    SPECIES_FO_1201,
+    SPECIES_FO_1202,
+    SPECIES_FO_1203,
+    SPECIES_GASTLY,
+    SPECIES_HAUNTER,
+    SPECIES_GENGAR,
+    SPECIES_FO_1204,
+    SPECIES_FO_1205,
+    SPECIES_FO_1206,
+    SPECIES_FO_1207,
+    SPECIES_FO_1208,
+    SPECIES_FO_1209,
+    SPECIES_FO_1210,
+    SPECIES_FO_1211,
+    SPECIES_SUNFLORA,
+    SPECIES_TORKOAL,
+    SPECIES_CACNEA,
+    SPECIES_CACTURNE,
+    SPECIES_FO_GUIDE,
+    SPECIES_FO_TESTER,
+    SPECIES_FO_ECLIPSE,
+    SPECIES_FO_1215,
+    SPECIES_FO_1216,
+    SPECIES_FO_1217,
+    SPECIES_FO_1218,
+    SPECIES_FO_1219,
+    SPECIES_FO_1220,
+    SPECIES_FO_1221,
+    SPECIES_FO_1222,
+    SPECIES_FO_1223,
+    SPECIES_FO_1224,
+    SPECIES_FO_1225,
+    SPECIES_FO_1226,
+    SPECIES_FO_1227,
+    SPECIES_FO_1228,
+    SPECIES_FO_1229,
+    SPECIES_FO_1230,
+    SPECIES_FO_1231,
+    SPECIES_FO_1232,
+    SPECIES_FO_1233,
+    SPECIES_FO_1234,
+    SPECIES_FO_1235,
+    SPECIES_FO_1236,
+    SPECIES_FO_1237,
+    SPECIES_FO_1238,
+    SPECIES_FO_1239,
+    SPECIES_FO_1240,
+    SPECIES_FO_1241,
+    SPECIES_FO_1242,
+    SPECIES_FO_1243,
+    SPECIES_FO_1244,
+    SPECIES_FO_1245,
+    SPECIES_FO_1246,
+    SPECIES_FO_1247,
+    SPECIES_FO_1248,
+    SPECIES_FO_1249,
+    SPECIES_FO_1250,
+    SPECIES_FO_1251,
+    SPECIES_FO_1252,
+    SPECIES_FO_1253,
+    SPECIES_FO_TROPIUS_ALEBRIJE,
+    SPECIES_FO_1255,
+    SPECIES_FO_1256,
+    SPECIES_FO_1257,
+    SPECIES_FO_1258,
+    SPECIES_FO_1259,
+    SPECIES_FO_1260,
+    SPECIES_FO_1261,
+    SPECIES_FO_1262,
+    SPECIES_FO_1263,
+    SPECIES_FO_1264,
+    SPECIES_FO_1265,
+    SPECIES_FO_1266,
+    SPECIES_FO_1267,
+    SPECIES_FO_1268,
+    SPECIES_FO_1269,
+    SPECIES_FO_1270,
+    SPECIES_FO_1271,
+    SPECIES_FO_1272,
+    SPECIES_FO_1273,
+    SPECIES_FO_1274,
+    SPECIES_FO_1275,
+    SPECIES_FO_1276,
+    SPECIES_FO_1277,
+    SPECIES_FO_1278,
+    SPECIES_FO_1279,
+    SPECIES_FO_1280,
+    SPECIES_FO_1281,
+    SPECIES_FO_1282,
+    SPECIES_FO_1283,
+    SPECIES_FO_1284,
+    SPECIES_FO_1285,
+    SPECIES_FO_1286,
+    SPECIES_FO_1287,
+    SPECIES_FO_1288,
+    SPECIES_FO_1289,
+    SPECIES_FO_1290,
+    SPECIES_FO_1291,
+    SPECIES_FO_1292,
+    SPECIES_FO_1293,
+    SPECIES_FO_1294,
+    SPECIES_FO_1295,
+    SPECIES_FO_1296,
+    SPECIES_FO_1297,
+    SPECIES_FO_1298,
+    SPECIES_FO_1299,
+    SPECIES_FO_1300,
+    SPECIES_FO_1301,
+    SPECIES_FO_1302,
+    SPECIES_FO_1303,
+    SPECIES_FO_1304,
+    SPECIES_FO_1305,
+    SPECIES_FO_1306,
+    SPECIES_FO_1307,
+    SPECIES_FO_1308,
+    SPECIES_FO_1309,
+    SPECIES_FO_1310,
+    SPECIES_FO_1311,
+    SPECIES_FO_1312,
+    SPECIES_FO_1313,
+    SPECIES_FO_1314,
+    SPECIES_FO_1315,
+    SPECIES_FO_1316,
+    SPECIES_FO_1317,
+    SPECIES_FO_1318,
+    SPECIES_FO_1319,
+    SPECIES_FO_1320,
+    SPECIES_FO_1321,
+    SPECIES_FO_1322,
+    SPECIES_FO_1323,
+    SPECIES_FO_1324,
+    SPECIES_FO_1325,
+    SPECIES_FO_1326,
+    SPECIES_FO_1327,
+    SPECIES_FO_1328,
+    SPECIES_FO_1329,
+    SPECIES_FO_1330,
+    SPECIES_FO_1331,
+    SPECIES_FO_1332,
+    SPECIES_FO_1333,
+    SPECIES_FO_1334,
+    SPECIES_FO_1335,
+    SPECIES_FO_1336,
+    SPECIES_FO_1337,
+    SPECIES_FO_1338,
+    SPECIES_FO_1339,
+    SPECIES_FO_1340,
+    SPECIES_FO_1341,
+    SPECIES_FO_1342,
+    SPECIES_FO_1343,
+    SPECIES_FO_1344,
+    SPECIES_FO_1345,
+    SPECIES_FO_1346,
+    SPECIES_FO_1347,
+    SPECIES_FO_1348,
+    SPECIES_FO_1349,
+    SPECIES_FO_1350,
+    SPECIES_FO_1351,
+    SPECIES_FO_1352,
+    SPECIES_FO_1353,
+    SPECIES_FO_1354,
+    SPECIES_FO_1355,
+    SPECIES_FO_1356,
+    SPECIES_FO_1357,
+    SPECIES_FO_1358,
+    SPECIES_FO_1359,
+    SPECIES_FO_1360,
+    SPECIES_FO_1361,
+    SPECIES_FO_1362,
+    SPECIES_FO_1363,
+    SPECIES_FO_1364,
+    SPECIES_FO_1365,
+    SPECIES_FO_1366,
+    SPECIES_FO_1367,
+    SPECIES_FO_1368,
+    SPECIES_FO_1369,
+    SPECIES_FO_1370,
+    SPECIES_FO_1371,
+    SPECIES_FO_1372,
+    SPECIES_FO_1373,
+    SPECIES_FO_1374,
+    SPECIES_FO_1375,
+    SPECIES_FO_1376,
+    SPECIES_FO_1377,
+    SPECIES_FO_1378,
+    SPECIES_FO_1379,
+    SPECIES_FO_1380,
+    SPECIES_FO_1381,
+    SPECIES_FO_1382,
+    SPECIES_FO_1383,
+    SPECIES_FO_1384,
+    SPECIES_FO_1385,
+    SPECIES_FO_1386,
+    SPECIES_FO_1387,
+    SPECIES_FO_1388,
+    SPECIES_FO_1389,
+    SPECIES_FO_1390,
+    SPECIES_FO_1391,
+    SPECIES_FO_1392,
+    SPECIES_FO_1393,
+    SPECIES_FO_1394,
+    SPECIES_FO_1395,
+    SPECIES_FO_1396,
+    SPECIES_FO_1397,
+    SPECIES_FO_1398,
+    SPECIES_FO_1399,
+    SPECIES_FO_1400,
+    SPECIES_FO_1401,
+    SPECIES_FO_1402,
+    SPECIES_FO_1403,
+    SPECIES_FO_1404,
+    SPECIES_FO_1405,
+    SPECIES_FO_1406,
+    SPECIES_FO_1407,
+    SPECIES_FO_1408,
+    SPECIES_FO_1409,
+    SPECIES_FO_1410,
+    SPECIES_FO_1411,
+    SPECIES_FO_1412,
+    SPECIES_FO_1413,
+    SPECIES_FO_1414,
+    SPECIES_FO_1415,
+    SPECIES_FO_1416,
+    SPECIES_FO_1417,
+    SPECIES_FO_1418,
+    SPECIES_FO_1419,
+    SPECIES_FO_1420,
+    SPECIES_FO_1421,
+    SPECIES_FO_1422,
+    SPECIES_FO_1423,
+    SPECIES_FO_1424,
+    SPECIES_FO_1425,
+    SPECIES_FO_1426,
+    SPECIES_FO_1427,
+    SPECIES_FO_1428,
+    SPECIES_FO_1429,
+    SPECIES_FO_1430,
+    SPECIES_FO_1431,
+    SPECIES_FO_1432,
+    SPECIES_FO_1433,
+    SPECIES_FO_1434,
+    SPECIES_FO_1435,
+    SPECIES_FO_1436,
+    SPECIES_FO_1437,
+    SPECIES_FO_1438,
+    SPECIES_FO_1439,
+    SPECIES_FO_1440,
+    SPECIES_FO_1441,
+    SPECIES_FO_1442,
+    SPECIES_FO_1443,
+    SPECIES_FO_1444,
+    SPECIES_FO_1445,
+    SPECIES_FO_1446,
+    SPECIES_FO_1447,
+    SPECIES_FO_1448,
+    SPECIES_FO_1449,
+    SPECIES_FO_1450,
+    SPECIES_FO_1451,
+    SPECIES_FO_1452,
+    SPECIES_FO_1453,
+    SPECIES_FO_1454,
+    SPECIES_FO_1455,
+    SPECIES_FO_1456,
+    SPECIES_FO_1457,
+    SPECIES_FO_1458,
+    SPECIES_FO_1459,
+    SPECIES_FO_1460,
+    SPECIES_FO_1461,
+    SPECIES_FO_1462,
+    SPECIES_FO_1463,
+    SPECIES_FO_1464,
+    SPECIES_FO_1465,
+    SPECIES_FO_1466,
+    SPECIES_FO_1467,
+    SPECIES_FO_1468,
+    SPECIES_FO_1469,
+    SPECIES_FO_1470,
+    SPECIES_FO_1471,
+    SPECIES_FO_1472,
+    SPECIES_FO_1473,
+    SPECIES_FO_1474,
+    SPECIES_FO_1475,
+    SPECIES_FO_1476,
+    SPECIES_FO_1477,
+    SPECIES_FO_1478,
+    SPECIES_FO_1479,
+    SPECIES_FO_1480,
+    SPECIES_FO_1481,
+    SPECIES_FO_1482,
+    SPECIES_FO_1483,
+    SPECIES_FO_1484,
+    SPECIES_FO_1485,
+    SPECIES_FO_1486,
+    SPECIES_FO_1487,
+    SPECIES_FO_1488,
+    SPECIES_FO_1489,
+    SPECIES_FO_1490,
+    SPECIES_FO_1491,
+    SPECIES_FO_1492,
+    SPECIES_FO_1493,
+    SPECIES_FO_1494,
+    SPECIES_FO_1495,
+    SPECIES_FO_1496,
+    SPECIES_TRUMBEAK,
+    SPECIES_TOUCANNON,
 };
+
+#include "data/pokemon/fire_opal_roster_index.h"
 
 enum Species FireOpalRosterSpeciesAt(u32 index)
 {
@@ -82,26 +851,173 @@ enum Species FireOpalRosterSpeciesAt(u32 index)
 }
 bool32 FireOpalRosterContains(enum Species species)
 {
-    if (species == SPECIES_MINIOR_CORE_RED || species == SPECIES_MAUSHOLD_FOUR)
-        return TRUE; // Same dex species, native family/Shield Down forms.
-    for (u32 i = 0; i < ARRAY_COUNT(sFireOpalRoster); i++)
-        if (sFireOpalRoster[i] == species)
-            return TRUE;
-    return FALSE;
+    return (u32)species <= NUM_SPECIES && sFireOpalSpeciesToRoster[species] != 0;
+}
+bool32 FireOpalRosterAllowsCapture(enum Species species, enum Species originalSpecies)
+{
+    // Battle forms (e.g. Cramorant gulp/gorge) retain the eligibility of the real original species.
+    return FireOpalRosterContains(originalSpecies != SPECIES_NONE ? originalSpecies : species);
 }
 enum NationalDexOrder FireOpalRosterNationalAt(u32 index)
 {
-    return SpeciesToNationalPokedexNum(FireOpalRosterSpeciesAt(index));
+    return index >= 1 && index <= ARRAY_COUNT(sFireOpalRosterNationals) ? sFireOpalRosterNationals[index - 1] : NATIONAL_DEX_NONE;
 }
 u32 FireOpalRosterIndexFromNational(enum NationalDexOrder nationalNum)
 {
-    if (nationalNum != NATIONAL_DEX_NONE)
-        for (u32 i = 1; i <= ARRAY_COUNT(sFireOpalRoster); i++)
-            if (FireOpalRosterNationalAt(i) == nationalNum)
-                return i;
-    return 0;
+    return (u32)nationalNum <= NATIONAL_DEX_COUNT ? sFireOpalNationalToRoster[nationalNum] : 0;
 }
 enum Species FireOpalRosterSpeciesFromNational(enum NationalDexOrder nationalNum)
 {
     return FireOpalRosterSpeciesAt(FireOpalRosterIndexFromNational(nationalNum));
 }
+
+// The official save layout never expands. Use the retired Pokédex flags in SB2,
+// with versioned marker; older saves with no marker read all custom flags as 0.
+#if FIRE_OPAL_ROSTER_ONLY && defined(EMERALD)
+#define FO_CUSTOM_FLAG_BYTES 48 // Fixed capacity: 384 custom IDs; future additions never move caught flags.
+#define FO_CUSTOM_PREVIEW_FLAG_BYTES 13 // The private 104-source preview used version 1.
+#define FO_CUSTOM_MAGIC_SIZE 8
+#define FO_CUSTOM_EXTRA_FLAG_BYTES 22 // 176 extra IDs in retired SaveBlock1 Dex space.
+#define FO_CUSTOM_TAIL_FLAG_BYTES 32 // 256 additional IDs appended at old SaveBlock1 boundary.
+static const u8 sFakemonDexTailMagic[FO_CUSTOM_MAGIC_SIZE] = {'F','O','D','E','X','T',0x55,0xA7};
+static const u8 sFakemonDexExtraMagic[FO_CUSTOM_MAGIC_SIZE] = {'F','O','D','E','X','E',0x55,0xA7};
+static const u8 sFakemonDexMagic[FO_CUSTOM_MAGIC_SIZE] = {'F','O','D','E','X','2',0x55,0xA7};
+_Static_assert(NUM_DEX_FLAG_BYTES == 129, "official seen/caught arrays must retain native layout");
+_Static_assert(sizeof(((struct Pokedex *)0)->filler) >= FO_CUSTOM_MAGIC_SIZE + FO_CUSTOM_FLAG_BYTES * 2, "custom dex flags exceed retired space");
+_Static_assert(sizeof(((struct SaveBlock1 *)0)->filler1) >= FO_CUSTOM_MAGIC_SIZE + FO_CUSTOM_EXTRA_FLAG_BYTES * 2, "extra custom flags exceed retired SB1 space");
+_Static_assert(sizeof(((struct SaveBlock1 *)0)->fireOpalDexTail) == FO_CUSTOM_MAGIC_SIZE + FO_CUSTOM_TAIL_FLAG_BYTES * 2, "tail flag size");
+_Static_assert(__builtin_offsetof(struct SaveBlock1, fireOpalDexTail) == 0x3CD0, "tail must start at exact legacy SB1 size");
+_Static_assert(sizeof(struct SaveBlock1) == 0x3D18, "append only 72 bytes");
+_Static_assert(FIRE_OPAL_FAKEMON_COUNT <= (FO_CUSTOM_FLAG_BYTES + FO_CUSTOM_EXTRA_FLAG_BYTES + FO_CUSTOM_TAIL_FLAG_BYTES) * 8, "custom dex extension capacity");
+_Static_assert(SPECIES_FO_LEGACY_HOF_EGG_293 == 1793, "preserve old Hall of Fame egg marker");
+_Static_assert(SPECIES_CUSTOM_END <= 2047, "boxed species field is only 11 bits");
+_Static_assert(NATIONAL_DEX_COUNT - NATIONAL_DEX_PECHARUNT == FIRE_OPAL_FAKEMON_COUNT, "custom national IDs must be contiguous");
+static u8 FakemonDexVersion(void)
+{
+    const u8 *flags = gSaveBlock2Ptr->pokedex.filler;
+    for (u32 i = 0; i < FO_CUSTOM_MAGIC_SIZE; i++)
+        if (i != 5 && flags[i] != sFakemonDexMagic[i])
+            return 0;
+    if (flags[5] == '1') return 1;
+    if (flags[5] == '2') return 2;
+    return 0;
+}
+static bool32 FakemonDexExtraReady(void)
+{
+    for (u32 i = 0; i < FO_CUSTOM_MAGIC_SIZE; i++)
+        if (gSaveBlock1Ptr->filler1[i] != sFakemonDexExtraMagic[i])
+            return FALSE;
+    return TRUE;
+}
+static void ResetFakemonDexExtra(void)
+{
+    u8 *flags = gSaveBlock1Ptr->filler1;
+    for (u32 i = 0; i < FO_CUSTOM_MAGIC_SIZE; i++)
+        flags[i] = sFakemonDexExtraMagic[i];
+    for (u32 i = FO_CUSTOM_MAGIC_SIZE; i < FO_CUSTOM_MAGIC_SIZE + FO_CUSTOM_EXTRA_FLAG_BYTES * 2; i++)
+        flags[i] = 0;
+}
+static bool32 FakemonDexTailReady(void)
+{
+    for (u32 i = 0; i < FO_CUSTOM_MAGIC_SIZE; i++)
+        if (gSaveBlock1Ptr->fireOpalDexTail[i] != sFakemonDexTailMagic[i])
+            return FALSE;
+    return TRUE;
+}
+static void ResetFakemonDexTail(void)
+{
+    u8 *flags = gSaveBlock1Ptr->fireOpalDexTail;
+    for (u32 i = 0; i < FO_CUSTOM_MAGIC_SIZE; i++)
+        flags[i] = sFakemonDexTailMagic[i];
+    for (u32 i = FO_CUSTOM_MAGIC_SIZE; i < FO_CUSTOM_MAGIC_SIZE + FO_CUSTOM_TAIL_FLAG_BYTES * 2; i++)
+        flags[i] = 0;
+}
+void FireOpalResetFakemonDexFlags(void)
+{
+    ResetFakemonDexExtra();
+    ResetFakemonDexTail();
+    u8 *flags = gSaveBlock2Ptr->pokedex.filler;
+    for (u32 i = 0; i < FO_CUSTOM_MAGIC_SIZE; i++)
+        flags[i] = sFakemonDexMagic[i];
+    for (u32 i = FO_CUSTOM_MAGIC_SIZE; i < FO_CUSTOM_MAGIC_SIZE + FO_CUSTOM_FLAG_BYTES * 2; i++)
+        flags[i] = 0;
+}
+static void UpgradeFakemonDexFlags(void)
+{
+    u8 *flags = gSaveBlock2Ptr->pokedex.filler;
+    u8 old[FO_CUSTOM_PREVIEW_FLAG_BYTES * 2];
+    for (u32 i = 0; i < sizeof(old); i++)
+        old[i] = flags[FO_CUSTOM_MAGIC_SIZE + i];
+    FireOpalResetFakemonDexFlags();
+    for (u32 i = 0; i < FO_CUSTOM_PREVIEW_FLAG_BYTES; i++)
+    {
+        flags[FO_CUSTOM_MAGIC_SIZE + i] = old[i];
+        flags[FO_CUSTOM_MAGIC_SIZE + FO_CUSTOM_FLAG_BYTES + i] = old[FO_CUSTOM_PREVIEW_FLAG_BYTES + i];
+    }
+}
+s8 FireOpalFakemonDexFlag(enum NationalDexOrder nationalNum, u8 caseID)
+{
+    if (nationalNum <= NATIONAL_DEX_PECHARUNT || nationalNum > NATIONAL_DEX_COUNT)
+        return 0;
+    u32 idx = nationalNum - NATIONAL_DEX_PECHARUNT - 1;
+    u32 mask = 1u << (idx % 8);
+    u8 version = FakemonDexVersion();
+    bool32 write = caseID == FLAG_SET_SEEN || caseID == FLAG_SET_CAUGHT;
+    if (!version)
+    {
+        if (!write)
+            return 0;
+        FireOpalResetFakemonDexFlags();
+        version = 2;
+    }
+    if (version == 1)
+    {
+        if (write)
+        {
+            UpgradeFakemonDexFlags();
+            version = 2;
+        }
+        else if (idx >= FO_CUSTOM_PREVIEW_FLAG_BYTES * 8)
+            return 0;
+    }
+    u8 *seen;
+    u8 *caught;
+    if (idx >= (FO_CUSTOM_FLAG_BYTES + FO_CUSTOM_EXTRA_FLAG_BYTES) * 8)
+    {
+        idx -= (FO_CUSTOM_FLAG_BYTES + FO_CUSTOM_EXTRA_FLAG_BYTES) * 8;
+        if (!FakemonDexTailReady())
+        {
+            if (!write)
+                return 0;
+            ResetFakemonDexTail();
+        }
+        seen = &gSaveBlock1Ptr->fireOpalDexTail[FO_CUSTOM_MAGIC_SIZE + idx / 8];
+        caught = seen + FO_CUSTOM_TAIL_FLAG_BYTES;
+    }
+    else if (idx >= FO_CUSTOM_FLAG_BYTES * 8)
+    {
+        idx -= FO_CUSTOM_FLAG_BYTES * 8;
+        if (!FakemonDexExtraReady())
+        {
+            if (!write)
+                return 0;
+            ResetFakemonDexExtra();
+        }
+        seen = &gSaveBlock1Ptr->filler1[FO_CUSTOM_MAGIC_SIZE + idx / 8];
+        caught = seen + FO_CUSTOM_EXTRA_FLAG_BYTES;
+    }
+    else
+    {
+        seen = &gSaveBlock2Ptr->pokedex.filler[FO_CUSTOM_MAGIC_SIZE + idx / 8];
+        caught = seen + (version == 1 ? FO_CUSTOM_PREVIEW_FLAG_BYTES : FO_CUSTOM_FLAG_BYTES);
+    }
+    switch (caseID)
+    {
+    case FLAG_GET_SEEN: return (*seen & mask) != 0;
+    case FLAG_GET_CAUGHT: return (*caught & mask) != 0;
+    case FLAG_SET_SEEN: *seen |= mask; break;
+    case FLAG_SET_CAUGHT: *caught |= mask; break;
+    }
+    return 0;
+}
+#endif
