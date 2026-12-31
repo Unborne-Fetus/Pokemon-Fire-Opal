@@ -83,22 +83,22 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 41,
-      "y": 7,
+      "x": 40,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUERTO_VIGIA_MART",
       "dest_warp_id": "0"
     },
     {
-      "x": 34,
+      "x": 23,
       "y": 8,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUERTO_VIGIA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 4,
-      "y": 16,
+      "x": 12,
+      "y": 26,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUERTO_VIGIA_RESIDENCE",
       "dest_warp_id": "0"

@@ -41,14 +41,27 @@ const struct Tileset gTileset_General =
     .callback = InitTilesetAnim_General,
 };
 
+// Walking connections keep the primary tiles in VRAM. These biomes share
+// one atlas and metatile table, and vary only their palettes.
+const struct Tileset gTileset_FireOpalPlaza =
+{
+    .isCompressed = TRUE,
+    .isSecondary = FALSE,
+    .tiles = gTilesetTiles_FireOpalPlaza,
+    .palettes = gTilesetPalettes_FireOpalPlaza,
+    .metatiles = gMetatiles_FireOpalPlaza,
+    .metatileAttributes = gMetatileAttributes_FireOpalPlaza,
+    .callback = InitTilesetAnim_General,
+};
+
 const struct Tileset gTileset_FireOpalCoast =
 {
     .isCompressed = TRUE,
     .isSecondary = FALSE,
-    .tiles = gTilesetTiles_FireOpalCoast,
+    .tiles = gTilesetTiles_FireOpalPlaza,
     .palettes = gTilesetPalettes_FireOpalCoast,
-    .metatiles = gMetatiles_FireOpalCoast,
-    .metatileAttributes = gMetatileAttributes_FireOpalCoast,
+    .metatiles = gMetatiles_FireOpalPlaza,
+    .metatileAttributes = gMetatileAttributes_FireOpalPlaza,
     .callback = InitTilesetAnim_General,
 };
 
@@ -56,10 +69,10 @@ const struct Tileset gTileset_FireOpalVolcanic =
 {
     .isCompressed = TRUE,
     .isSecondary = FALSE,
-    .tiles = gTilesetTiles_FireOpalVolcanic,
+    .tiles = gTilesetTiles_FireOpalPlaza,
     .palettes = gTilesetPalettes_FireOpalVolcanic,
-    .metatiles = gMetatiles_FireOpalVolcanic,
-    .metatileAttributes = gMetatileAttributes_FireOpalVolcanic,
+    .metatiles = gMetatiles_FireOpalPlaza,
+    .metatileAttributes = gMetatileAttributes_FireOpalPlaza,
     .callback = InitTilesetAnim_General,
 };
 
@@ -67,10 +80,10 @@ const struct Tileset gTileset_FireOpalCanyon =
 {
     .isCompressed = TRUE,
     .isSecondary = FALSE,
-    .tiles = gTilesetTiles_FireOpalCanyon,
+    .tiles = gTilesetTiles_FireOpalPlaza,
     .palettes = gTilesetPalettes_FireOpalCanyon,
-    .metatiles = gMetatiles_FireOpalCanyon,
-    .metatileAttributes = gMetatileAttributes_FireOpalCanyon,
+    .metatiles = gMetatiles_FireOpalPlaza,
+    .metatileAttributes = gMetatileAttributes_FireOpalPlaza,
     .callback = InitTilesetAnim_General,
 };
 
@@ -78,10 +91,10 @@ const struct Tileset gTileset_FireOpalHighland =
 {
     .isCompressed = TRUE,
     .isSecondary = FALSE,
-    .tiles = gTilesetTiles_FireOpalHighland,
+    .tiles = gTilesetTiles_FireOpalPlaza,
     .palettes = gTilesetPalettes_FireOpalHighland,
-    .metatiles = gMetatiles_FireOpalHighland,
-    .metatileAttributes = gMetatileAttributes_FireOpalHighland,
+    .metatiles = gMetatiles_FireOpalPlaza,
+    .metatileAttributes = gMetatileAttributes_FireOpalPlaza,
     .callback = InitTilesetAnim_General,
 };
 

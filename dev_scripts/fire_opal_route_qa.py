@@ -1,12 +1,12 @@
 """Read-only QA for Fire Opal outdoor routes 201-212."""
 from pathlib import Path
 from collections import deque
-import json,struct,subprocess,importlib.util
+import json,struct,subprocess
+
+from fire_opal_trails import TRAILS, segment
 
 R=Path(__file__).resolve().parents[1]
 L=R/'data/layouts';M=R/'data/maps'
-spec=importlib.util.spec_from_file_location('route_design',R/'dev_scripts/fire_opal_route_redesign.py')
-rd=importlib.util.module_from_spec(spec);spec.loader.exec_module(rd)
 layouts={x['id']:x for x in json.loads((L/'layouts.json').read_bytes())['layouts']}
 all_maps={}
 for p in M.glob('*/map.json'):
@@ -56,9 +56,16 @@ for n in range(201,213):
  gates=boundary(a,w,h);total_gates+=len(gates)
  check(bool(gates),'no walkable boundary gates')
  if gates:
-  reach=flood(a,w,h,{min(gates)})
+  occupied={(o['x'],o['y']) for o in d['object_events']}
+  static=a[:]
+  for x,y in occupied:
+   check(passable(a,w,h,(x,y)),f'object placed on solid ground at {(x,y)}')
+   if 0<=x<w and 0<=y<h:static[y*w+x]|=0x400
+  reach=flood(static,w,h,{min(gates)})
+  isolated={(x,y) for y in range(h) for x in range(w) if passable(static,w,h,(x,y))} - reach
+  check(not isolated,f'{len(isolated)} isolated floor tiles with all objects present')
   check(gates<=reach,f'{len(gates-reach)} boundary gates disconnected')
- design=rd.DESIGNS[n];start,end=design['main'][0],design['main'][-1]
+ main,*branches=TRAILS[n];start,end=main[0],main[-1]
  check(passable(a,w,h,start),f'main path start blocked {start}')
  check(passable(a,w,h,end),f'main path end blocked {end}')
  route_reach=flood(a,w,h,{start}) if passable(a,w,h,start) else set()
@@ -66,10 +73,10 @@ for n in range(201,213):
   check(end in route_reach,f'main route start/end disconnected ({start}->{end})')
  path_cells=set()
  for key in ('main','branches'):
-  lines=[design[key]] if key=='main' else design[key]
+  lines=[main] if key=='main' else branches
   for line_index,line in enumerate(lines):
    cells=set()
-   for p,q in zip(line,line[1:]):cells.update(rd.segment(p,q))
+   for p,q in zip(line,line[1:]):cells.update(segment(p,q))
    path_cells.update(cells)
    blocked=[p for p in cells if not passable(a,w,h,p)]
    check(not blocked,f'{key} path {line_index} has blocked cells {[(p,hex(a[p[1]*w+p[0]])) for p in blocked[:8]]}')
@@ -79,15 +86,19 @@ for n in range(201,213):
  item_balls=0
  for e in d.get('object_events',[])+d.get('bg_events',[]):
   p=(e['x'],e['y'])
-  if route_reach:
-   check(any(q in route_reach for q in neighbors(p)),f'event is not reachable from main route {p} {e.get("script")}')
+  if gates:
+   check(any(q in reach for q in neighbors(p)),f'event is not reachable from main route {p} {e.get("script")}')
+  if e.get('type')=='sign' and 0<=p[0]<w and 0<=p[1]<h:
+   check(a[p[1]*w+p[0]]==0x3403,f'missing or walkable sign at {p}')
   if e.get('graphics_id')=='OBJ_EVENT_GFX_ITEM_BALL':
    item_balls+=1
    check(p not in path_cells,f'item ball blocks a walking trail at {p}')
  grass=sum((v&0x3ff) in (0x00d,0x015) for v in a)
  try:
-  old=struct.unpack('<'+'H'*(len(subprocess.check_output(['git','show',f'HEAD:{l["blockdata_filepath"]}']))//2),
-                    subprocess.check_output(['git','show',f'HEAD:{l["blockdata_filepath"]}']))
+  baseline=subprocess.check_output(['git','show',f'HEAD:{l["blockdata_filepath"]}'],cwd=R)
+  old=struct.unpack(f'<{w*h}H',baseline)
+  check(all(a[i]==old[i] for i in range(len(a)) if i%w in (0,w-1) or i//w in (0,h-1)),
+        'outer map edge differs from HEAD')
   old_grass=sum((v&0x3ff) in (0x00d,0x015) for v in old)
   check(grass==old_grass,f'encounter grass count changed {old_grass}->{grass}')
  except Exception as e:

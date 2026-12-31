@@ -1,7 +1,7 @@
 {
   "id": "MAP_FIRE_OPAL_ISLA_CORONA_LEAGUE",
   "name": "FireOpalIslaCorona_League",
-  "layout": "LAYOUT_EVER_GRANDE_CITY_POKEMON_LEAGUE_1F",
+  "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_LEAGUE",
   "music": "MUS_POKE_CENTER",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_FIRE_OPAL_ISLA_CORONA",

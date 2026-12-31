@@ -1,7 +1,7 @@
 {
   "id": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_POKEMON_CENTER_1F",
   "name": "FireOpalCiudadEspiga_PokemonCenter_1F",
-  "layout": "LAYOUT_POKEMON_CENTER_1F",
+  "layout": "LAYOUT_FIRE_OPAL_CIUDAD_ESPIGA_POKEMON_CENTER_1F",
   "music": "MUS_POKE_CENTER",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_FIRE_OPAL_CIUDAD_ESPIGA",

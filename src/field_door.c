@@ -1227,9 +1227,15 @@ static const struct DoorAnimFrame *GetLastDoorFrame(const struct DoorAnimFrame *
 
 static const struct DoorGraphics *GetDoorGraphics(const struct DoorGraphics *gfx, u16 metatileNum)
 {
+    const struct Tileset *primary = gMapHeader.mapLayout->primaryTileset;
+#if !IS_FRLG
+    // Fire Opal settlement tilesets keep General's animated door metatiles.
+    if (primary == &gTileset_FireOpalPlaza || primary == &gTileset_FireOpalHighland || primary == &gTileset_FireOpalVolcanic)
+        primary = &gTileset_General;
+#endif
     while (gfx->tiles != NULL)
     {
-        if (gfx->metatileNum == metatileNum && (gfx->tileset == gMapHeader.mapLayout->primaryTileset || gfx->tileset == gMapHeader.mapLayout->secondaryTileset))
+        if (gfx->metatileNum == metatileNum && (gfx->tileset == primary || gfx->tileset == gMapHeader.mapLayout->secondaryTileset))
             return gfx;
         gfx++;
     }

@@ -75,15 +75,15 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 15,
-      "y": 7,
+      "x": 14,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUEBLO_CANDELA_RESEARCH_LAB",
       "dest_warp_id": "0"
     },
     {
-      "x": 34,
-      "y": 7,
+      "x": 6,
+      "y": 11,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUEBLO_CANDELA_RESIDENCE",
       "dest_warp_id": "0"
