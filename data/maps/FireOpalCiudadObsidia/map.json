@@ -62,22 +62,22 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 4,
-      "y": 7,
+      "x": 10,
+      "y": 19,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_MART",
       "dest_warp_id": "0"
     },
     {
-      "x": 23,
-      "y": 7,
+      "x": 21,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 48,
-      "y": 8,
+      "x": 45,
+      "y": 18,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_RESIDENCE",
       "dest_warp_id": "0"

@@ -1,7 +1,7 @@
 {
   "id": "MAP_FIRE_OPAL_PUERTO_VIGIA_RESIDENCE",
   "name": "FireOpalPuertoVigia_Residence",
-  "layout": "LAYOUT_HOUSE2",
+  "layout": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA_RESIDENCE",
   "music": "MUS_ROUTE101",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_FIRE_OPAL_PUERTO_VIGIA",

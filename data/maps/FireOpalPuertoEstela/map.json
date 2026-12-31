@@ -89,14 +89,14 @@
     },
     {
       "x": 39,
-      "y": 7,
+      "y": 14,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUERTO_ESTELA_MART",
       "dest_warp_id": "0"
     },
     {
-      "x": 8,
-      "y": 6,
+      "x": 15,
+      "y": 30,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_PUERTO_ESTELA_RESIDENCE",
       "dest_warp_id": "0"

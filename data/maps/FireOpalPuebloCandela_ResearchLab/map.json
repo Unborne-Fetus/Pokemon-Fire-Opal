@@ -1,7 +1,7 @@
 {
   "id": "MAP_FIRE_OPAL_PUEBLO_CANDELA_RESEARCH_LAB",
   "name": "FireOpalPuebloCandela_ResearchLab",
-  "layout": "LAYOUT_LITTLEROOT_TOWN_PROFESSOR_BIRCHS_LAB",
+  "layout": "LAYOUT_FIRE_OPAL_PUEBLO_CANDELA_RESEARCH_LAB",
   "music": "MUS_BIRCH_LAB",
   "region": "REGION_HOENN",
   "region_map_section": "MAPSEC_FIRE_OPAL_PUEBLO_CANDELA",

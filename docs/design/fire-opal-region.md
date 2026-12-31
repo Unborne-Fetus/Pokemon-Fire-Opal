@@ -194,3 +194,25 @@ Routes 201–212 now use region-tinted surface details to break up repeated grou
 ## Route scenery pass
 
 The second environment pass composes terrain around specific landmarks instead of scattering isolated details: dry washes, sheltered forest turnouts, shaded moss around Estela Woodland, brighter snow clearings, and ash-colored volcanic ground. Coastal foam stays on contiguous water tiles rather than creating detached details on the beach. Native edge metatiles soften trail and shoreline seams. The pass leaves collision, exits, encounter patches, objects, scripts, town layouts, and progression unchanged. The Route Overview shows the actual map tile render, not an illustration.
+
+## Current map set
+
+The [outdoor atlas](../../fire-opal-map-previews/RegionOverview.png) covers the 14 settlements and islands plus [Routes 201–212](../../fire-opal-map-previews/RouteOverview.png). The [interior atlas](../../fire-opal-map-previews/Interiors.png) covers 65 rooms. Each of the 91 maps now has its own layout. The 56 rooms that previously borrowed an upstream layout use appended layout IDs so edits to furniture and collision stay local to Fire Opal.
+
+Candela has a sheltered landing below the research station. Espiga has a crop market beside the canal. Cantera has an aqueduct and two fountain courts. Vigia has paired ferry piers. The last three islands have a freight inlet, a guardian clearing between springs, and a ceremonial walk to the League. The five League rooms have south-facing exits across both tiles of their doorways.
+
+The exterior tilesets use the same tile atlas and metatile tables in `data/tilesets/primary/fire_opal_plaza`. Coast, canyon, highland and volcanic maps supply different palettes. The camera keeps primary tiles in VRAM between connected maps. Keep secondary art outside the connection strip when the neighbor uses a different secondary tileset. The dedicated Fire Opal tiles support rose paving, planters, lamps, benches, stalls, fountains, arcades, piers, shoreline foam and flowering trees. Cacti use 0x1E3 and obsidian seams use 0x1E7.
+
+### Checks and previews
+
+Run these from the repository root with Python 3.9 or newer. Rendering also needs Pillow 10.1 or newer.
+
+```sh
+python3 dev_scripts/fire_opal_region_qa.py
+python3 dev_scripts/fire_opal_route_qa.py
+python3 dev_scripts/fire_opal_trails.py
+python3 dev_scripts/fire_opal_render_previews.py
+python3 dev_scripts/fire_opal_interior_previews.py
+```
+
+The trail generator does a dry run unless passed `--apply`. The earlier blockout and polish scripts target historical revisions. The PNGs show the static tile layers and omit sprites, weather and animated frames. The walking checks assume every stationary object is present and ignore story locks. When testing an existing save, enter from outside the region to avoid loading an old position inside new scenery.

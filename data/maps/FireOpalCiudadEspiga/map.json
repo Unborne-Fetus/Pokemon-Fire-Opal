@@ -70,22 +70,22 @@
       "dest_warp_id": "0"
     },
     {
-      "x": 4,
-      "y": 7,
+      "x": 21,
+      "y": 27,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_MART",
       "dest_warp_id": "0"
     },
     {
       "x": 18,
-      "y": 7,
+      "y": 8,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_GYM",
       "dest_warp_id": "0"
     },
     {
-      "x": 37,
-      "y": 7,
+      "x": 38,
+      "y": 22,
       "elevation": 0,
       "dest_map": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_RESIDENCE",
       "dest_warp_id": "0"

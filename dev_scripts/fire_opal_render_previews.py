@@ -1,51 +1,75 @@
-from pathlib import Path
+"""Render all Fire Opal exteriors and two atlas sheets with Pillow 10.1+."""
+import json
+
 from PIL import Image, ImageDraw
-import json,struct
-r=Path(__file__).resolve().parents[1];L=r/"data/layouts";M=r/"data/maps"
-names=json.loads((M/"map_groups.json").read_text(encoding="utf-8"))["gMapGroup_FireOpal"];ls={x["id"]:x for x in json.loads((L/"layouts.json").read_text(encoding="utf-8"))["layouts"]}
-def words(p):
-    b=p.read_bytes();return struct.unpack("<"+"H"*(len(b)//2),b)
-def palettes(d):
-    return [[tuple(map(int,x.split())) for x in (d/"palettes"/f"{i:02}.pal").read_text().splitlines()[3:19]] for i in range(16)]
-def readtiles(d):
-    im=Image.open(d/"tiles.png");assert im.mode=="P",(d,im.mode);w,h=im.size
-    return [list(im.crop((x,y,x+8,y+8)).tobytes()) for y in range(0,h,8) for x in range(0,w,8)]
-general=r/"data/tilesets/primary/general";primary=readtiles(general);pmet=words(general/"metatiles.bin");pp=palettes(general)
-syms={"Petalburg":"petalburg","Lavaridge":"lavaridge","Mauville":"mauville","Fallarbor":"fallarbor","Rustboro":"rustboro","Lilycove":"lilycove","Slateport":"slateport","Fortree":"fortree","EverGrande":"ever_grande"}
-out=r/"fire-opal-map-previews";out.mkdir(exist_ok=True)
-sheet=Image.new("RGB",(5*205,6*195),(27,34,41));draw=ImageDraw.Draw(sheet)
-outdoor_names=['FireOpalBahiaDorada', 'FireOpalCiudadCantera', 'FireOpalCiudadEspiga', 'FireOpalCiudadNeblina', 'FireOpalCiudadObsidia', 'FireOpalIslaCobriza', 'FireOpalIslaCorona', 'FireOpalIslaLaurel', 'FireOpalOasisLucero', 'FireOpalPasoVentoso', 'FireOpalPuebloCandela', 'FireOpalPuertoEstela', 'FireOpalPuertoVigia', 'FireOpalRoute201', 'FireOpalRoute202', 'FireOpalRoute203', 'FireOpalRoute204', 'FireOpalRoute205', 'FireOpalRoute206', 'FireOpalRoute207', 'FireOpalRoute208', 'FireOpalRoute209', 'FireOpalRoute210', 'FireOpalRoute211', 'FireOpalRoute212', 'FireOpalSierraNival']
-assert set(outdoor_names)<=set(names)
-for i,n in enumerate(n for n in names if n in outdoor_names):
-    m=json.loads((M/n/"map.json").read_text(encoding="utf-8"));l=ls[m["layout"]];w,h=l["width"],l["height"];sec=r/"data/tilesets/secondary"/syms[l["secondary_tileset"].removeprefix("gTileset_")]
-    pri_dir=r/"data/tilesets/primary"/{"gTileset_General":"general","gTileset_FireOpalHighland":"fire_opal_highland","gTileset_FireOpalCanyon":"fire_opal_canyon","gTileset_FireOpalCoast":"fire_opal_coast","gTileset_FireOpalVolcanic":"fire_opal_volcanic"}[l["primary_tileset"]]
-    primary=readtiles(pri_dir);pmet=words(pri_dir/"metatiles.bin");pp=palettes(pri_dir)
-    second=readtiles(sec);smet=words(sec/"metatiles.bin");pal=pp[:6]+palettes(sec)[6:];cache={}
-    def render(k):
-        if k in cache:return cache[k]
-        met=pmet[k*8:k*8+8] if k<512 else smet[(k-512)*8:(k-512)*8+8]
-        im=Image.new("RGB",(16,16))
-        for j,t in enumerate(met):
-            tid=t&1023;pixels=(primary[tid] if tid<len(primary) else [0]*64) if tid<512 else (second[tid-512] if tid-512<len(second) else [0]*64);p=pal[(t>>12)&15]
-            for y in range(8):
-                for x in range(8):
-                    v=pixels[(7-y if t&2048 else y)*8+(7-x if t&1024 else x)]
-                    if j<4 or v:im.putpixel(((j%2)*8+x,((j%4)//2)*8+y),p[v&15])
-        cache[k]=im;return im
-    a=words(r/l["blockdata_filepath"]);assert len(a)==w*h
-    im=Image.new("RGB",(w*16,h*16))
-    for j,v in enumerate(a):im.paste(render(v&1023),((j%w)*16,(j//w)*16))
-    im.save(out/(n+".png"))
-    thumb=im.copy();thumb.thumbnail((193,166),Image.Resampling.NEAREST);x=(i%5)*205;y=(i//5)*195
-    sheet.paste(thumb,(x+(205-thumb.width)//2,y+19));draw.text((x+5,y+2),n.removeprefix("FireOpal"),fill="white")
-sheet.save(out/"RegionOverview.png")
-route_sheet=Image.new("RGB",(3*240,4*200),(27,34,41))
-route_draw=ImageDraw.Draw(route_sheet)
-for i,n in enumerate(range(201,213)):
-    im=Image.open(out/f"FireOpalRoute{n}.png")
-    im.thumbnail((225,175),Image.Resampling.NEAREST)
-    x=(i%3)*240;y=(i//3)*200
-    route_sheet.paste(im,(x+(240-im.width)//2,y+20))
-    route_draw.text((x+8,y+3),f"Route {n}",fill="white")
-route_sheet.save(out/"RouteOverview.png")
-print("PREVIEW_OK",len(list(out.glob("FireOpal*.png"))),"outdoor map renders",out)
+from fire_opal_tiles import ROOT, font, render, town_name
+
+OUT = ROOT / "fire-opal-map-previews"
+INK, PAPER, CORAL, JADE = "#101c29", "#fff4de", "#ff9662", "#79dcc8"
+
+
+def sheet(title, sections, maps):
+    width, pad = 2600, 64
+    board = Image.new("RGB", (width, 4800), INK)
+    draw = ImageDraw.Draw(board)
+    total = sum(len(row) for _, rows in sections for row in rows)
+
+    def label(x, y, text, size, color=PAPER, bold=True, anchor="lm"):
+        draw.text((x, y), text, font=font(size, bold), fill=color, anchor=anchor)
+
+    label(pad, 55, "F I R E   O P A L", 26, CORAL)
+    label(pad - 3, 127, title, 68)
+    label(width - pad, 78, f"{total} maps", 34, anchor="rm")
+    label(width - pad, 135, "Baja   /   Mainland Mexico   /   Caribbean", 24, JADE, False, "rm")
+    y = 200
+    for heading, rows in sections:
+        draw.line((pad, y, width-pad, y), fill="#3e5063", width=2)
+        draw.line((pad, y, pad+75, y), fill=CORAL, width=5)
+        label(pad, y+46, heading, 34)
+        y += 99
+        for row in rows:
+            # Use the same scale across each row so relative map sizes are clear.
+            gap = 36
+            ratio = min((width-2*pad-gap*(len(row)-1)) / sum(maps[n].width for n in row),
+                        640 / max(maps[n].height for n in row))
+            images = [maps[n].resize((round(maps[n].width*ratio), round(maps[n].height*ratio)),
+                                     Image.Resampling.NEAREST) for n in row]
+            height = max(im.height for im in images)
+            x = (width - sum(im.width for im in images) - (len(row)-1)*gap)//2
+            for n, im in zip(row, images):
+                board.paste(im, (x, y + (height-im.height)//2))
+                label(x+im.width//2, y+height+31, town_name(n).replace("Route", "Route "), 24, anchor="mm")
+                x += im.width + gap
+            y += height + 93
+    assert y <= board.height
+    return board.crop((0, 0, width, y))
+
+
+def main():
+    OUT.mkdir(exist_ok=True)
+    folder = ROOT / "data/maps"
+    names = json.loads((folder / "map_groups.json").read_bytes())["gMapGroup_FireOpal"]
+    layouts = json.loads((ROOT / "data/layouts/layouts.json").read_bytes())["layouts"]
+    lookup = {layout["id"]: layout for layout in layouts}
+    maps = {}
+    for name in names:
+        info = json.loads((folder / name / "map.json").read_bytes())
+        if info["map_type"] == "MAP_TYPE_INDOOR":
+            continue
+        maps[name] = render(lookup[info["layout"]])
+        maps[name].save(OUT / (name + ".png"))
+
+    towns = [n for n in maps if not n.startswith(("FireOpalRoute", "FireOpalIsla"))]
+    islands = ["FireOpalIsla" + n for n in ("Cobriza", "Laurel", "Corona")]
+    routes = [f"FireOpalRoute{i}" for i in range(201, 213)]
+    assert sorted(towns + islands + routes) == sorted(maps)
+    settlement_rows = [towns[:5], towns[5:10], towns[10:] + islands]
+    route_rows = [routes[i:i+4] for i in range(0, len(routes), 4)]
+    section = ("Routes 201–212", route_rows)
+    sheet("Outdoor atlas", [("Towns, cities and islands", settlement_rows), section], maps).save(OUT / "RegionOverview.png")
+    sheet("Route atlas", [section], maps).save(OUT / "RouteOverview.png")
+    print(f"Rendered {len(maps)} outdoor maps and two sheets in {OUT}")
+
+
+if __name__ == "__main__":
+    main()
