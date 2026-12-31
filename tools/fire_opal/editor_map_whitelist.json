@@ -1,0 +1,886 @@
+{
+  "schema_version": 1,
+  "project": "Pokemon Fire Opal",
+  "purpose": "Editor map list only; never delete source maps or renumber map IDs. Show inherited maps only on explicit request.",
+  "verified_source_commit": "1ac24e5ef68b98a824115040851a9af7d63e151b",
+  "map_groups_sha256": "192621c2085cd345885eafc6cfc9a801890347256dbd70eed6487111bbdf7e61",
+  "default_map_group": "gMapGroup_FireOpal",
+  "default_visible_map_count": 91,
+  "inherited_map_count": 935,
+  "all_authored_graph_reachable": true,
+  "default_visible_maps": [
+    {
+      "name": "FireOpalPuebloCandela",
+      "id": "MAP_FIRE_OPAL_PUEBLO_CANDELA",
+      "group": 75,
+      "index": 0,
+      "map_number": 19200,
+      "layout": "LAYOUT_FIRE_OPAL_PUEBLO_CANDELA"
+    },
+    {
+      "name": "FireOpalRoute201",
+      "id": "MAP_FIRE_OPAL_ROUTE201",
+      "group": 75,
+      "index": 1,
+      "map_number": 19201,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE201"
+    },
+    {
+      "name": "FireOpalOasisLucero",
+      "id": "MAP_FIRE_OPAL_OASIS_LUCERO",
+      "group": 75,
+      "index": 2,
+      "map_number": 19202,
+      "layout": "LAYOUT_FIRE_OPAL_OASIS_LUCERO"
+    },
+    {
+      "name": "FireOpalRoute202",
+      "id": "MAP_FIRE_OPAL_ROUTE202",
+      "group": 75,
+      "index": 3,
+      "map_number": 19203,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE202"
+    },
+    {
+      "name": "FireOpalCiudadEspiga",
+      "id": "MAP_FIRE_OPAL_CIUDAD_ESPIGA",
+      "group": 75,
+      "index": 4,
+      "map_number": 19204,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_ESPIGA"
+    },
+    {
+      "name": "FireOpalRoute203",
+      "id": "MAP_FIRE_OPAL_ROUTE203",
+      "group": 75,
+      "index": 5,
+      "map_number": 19205,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE203"
+    },
+    {
+      "name": "FireOpalSierraNival",
+      "id": "MAP_FIRE_OPAL_SIERRA_NIVAL",
+      "group": 75,
+      "index": 6,
+      "map_number": 19206,
+      "layout": "LAYOUT_FIRE_OPAL_SIERRA_NIVAL"
+    },
+    {
+      "name": "FireOpalRoute204",
+      "id": "MAP_FIRE_OPAL_ROUTE204",
+      "group": 75,
+      "index": 7,
+      "map_number": 19207,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE204"
+    },
+    {
+      "name": "FireOpalCiudadNeblina",
+      "id": "MAP_FIRE_OPAL_CIUDAD_NEBLINA",
+      "group": 75,
+      "index": 8,
+      "map_number": 19208,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_NEBLINA"
+    },
+    {
+      "name": "FireOpalRoute205",
+      "id": "MAP_FIRE_OPAL_ROUTE205",
+      "group": 75,
+      "index": 9,
+      "map_number": 19209,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE205"
+    },
+    {
+      "name": "FireOpalCiudadCantera",
+      "id": "MAP_FIRE_OPAL_CIUDAD_CANTERA",
+      "group": 75,
+      "index": 10,
+      "map_number": 19210,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_CANTERA"
+    },
+    {
+      "name": "FireOpalRoute206",
+      "id": "MAP_FIRE_OPAL_ROUTE206",
+      "group": 75,
+      "index": 11,
+      "map_number": 19211,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE206"
+    },
+    {
+      "name": "FireOpalBahiaDorada",
+      "id": "MAP_FIRE_OPAL_BAHIA_DORADA",
+      "group": 75,
+      "index": 12,
+      "map_number": 19212,
+      "layout": "LAYOUT_FIRE_OPAL_BAHIA_DORADA"
+    },
+    {
+      "name": "FireOpalRoute207",
+      "id": "MAP_FIRE_OPAL_ROUTE207",
+      "group": 75,
+      "index": 13,
+      "map_number": 19213,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE207"
+    },
+    {
+      "name": "FireOpalPasoVentoso",
+      "id": "MAP_FIRE_OPAL_PASO_VENTOSO",
+      "group": 75,
+      "index": 14,
+      "map_number": 19214,
+      "layout": "LAYOUT_FIRE_OPAL_PASO_VENTOSO"
+    },
+    {
+      "name": "FireOpalRoute208",
+      "id": "MAP_FIRE_OPAL_ROUTE208",
+      "group": 75,
+      "index": 15,
+      "map_number": 19215,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE208"
+    },
+    {
+      "name": "FireOpalPuertoEstela",
+      "id": "MAP_FIRE_OPAL_PUERTO_ESTELA",
+      "group": 75,
+      "index": 16,
+      "map_number": 19216,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA"
+    },
+    {
+      "name": "FireOpalRoute209",
+      "id": "MAP_FIRE_OPAL_ROUTE209",
+      "group": 75,
+      "index": 17,
+      "map_number": 19217,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE209"
+    },
+    {
+      "name": "FireOpalRoute210",
+      "id": "MAP_FIRE_OPAL_ROUTE210",
+      "group": 75,
+      "index": 18,
+      "map_number": 19218,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE210"
+    },
+    {
+      "name": "FireOpalRoute211",
+      "id": "MAP_FIRE_OPAL_ROUTE211",
+      "group": 75,
+      "index": 19,
+      "map_number": 19219,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE211"
+    },
+    {
+      "name": "FireOpalIslaCorona",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA",
+      "group": 75,
+      "index": 20,
+      "map_number": 19220,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA"
+    },
+    {
+      "name": "FireOpalPuertoVigia",
+      "id": "MAP_FIRE_OPAL_PUERTO_VIGIA",
+      "group": 75,
+      "index": 21,
+      "map_number": 19221,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA"
+    },
+    {
+      "name": "FireOpalCiudadObsidia",
+      "id": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA",
+      "group": 75,
+      "index": 22,
+      "map_number": 19222,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_OBSIDIA"
+    },
+    {
+      "name": "FireOpalIslaCobriza",
+      "id": "MAP_FIRE_OPAL_ISLA_COBRIZA",
+      "group": 75,
+      "index": 23,
+      "map_number": 19223,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_COBRIZA"
+    },
+    {
+      "name": "FireOpalIslaLaurel",
+      "id": "MAP_FIRE_OPAL_ISLA_LAUREL",
+      "group": 75,
+      "index": 24,
+      "map_number": 19224,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_LAUREL"
+    },
+    {
+      "name": "FireOpalRoute212",
+      "id": "MAP_FIRE_OPAL_ROUTE212",
+      "group": 75,
+      "index": 25,
+      "map_number": 19225,
+      "layout": "LAYOUT_FIRE_OPAL_ROUTE212"
+    },
+    {
+      "name": "FireOpalPuebloCandela_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_PUEBLO_CANDELA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 26,
+      "map_number": 19226,
+      "layout": "LAYOUT_FIRE_OPAL_PUEBLO_CANDELA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalPuebloCandela_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_PUEBLO_CANDELA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 27,
+      "map_number": 19227,
+      "layout": "LAYOUT_FIRE_OPAL_PUEBLO_CANDELA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalOasisLucero_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_OASIS_LUCERO_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 28,
+      "map_number": 19228,
+      "layout": "LAYOUT_FIRE_OPAL_OASIS_LUCERO_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalOasisLucero_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_OASIS_LUCERO_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 29,
+      "map_number": 19229,
+      "layout": "LAYOUT_FIRE_OPAL_OASIS_LUCERO_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalOasisLucero_Mart",
+      "id": "MAP_FIRE_OPAL_OASIS_LUCERO_MART",
+      "group": 75,
+      "index": 30,
+      "map_number": 19230,
+      "layout": "LAYOUT_FIRE_OPAL_OASIS_LUCERO_MART"
+    },
+    {
+      "name": "FireOpalCiudadEspiga_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 31,
+      "map_number": 19231,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_ESPIGA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalCiudadEspiga_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 32,
+      "map_number": 19232,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_ESPIGA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalCiudadEspiga_Mart",
+      "id": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_MART",
+      "group": 75,
+      "index": 33,
+      "map_number": 19233,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_ESPIGA_MART"
+    },
+    {
+      "name": "FireOpalSierraNival_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_SIERRA_NIVAL_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 34,
+      "map_number": 19234,
+      "layout": "LAYOUT_FIRE_OPAL_SIERRA_NIVAL_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalSierraNival_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_SIERRA_NIVAL_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 35,
+      "map_number": 19235,
+      "layout": "LAYOUT_FIRE_OPAL_SIERRA_NIVAL_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalSierraNival_Mart",
+      "id": "MAP_FIRE_OPAL_SIERRA_NIVAL_MART",
+      "group": 75,
+      "index": 36,
+      "map_number": 19236,
+      "layout": "LAYOUT_FIRE_OPAL_SIERRA_NIVAL_MART"
+    },
+    {
+      "name": "FireOpalCiudadNeblina_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_CIUDAD_NEBLINA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 37,
+      "map_number": 19237,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_NEBLINA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalCiudadNeblina_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_CIUDAD_NEBLINA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 38,
+      "map_number": 19238,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_NEBLINA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalCiudadNeblina_Mart",
+      "id": "MAP_FIRE_OPAL_CIUDAD_NEBLINA_MART",
+      "group": 75,
+      "index": 39,
+      "map_number": 19239,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_NEBLINA_MART"
+    },
+    {
+      "name": "FireOpalCiudadCantera_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_CIUDAD_CANTERA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 40,
+      "map_number": 19240,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_CANTERA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalCiudadCantera_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_CIUDAD_CANTERA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 41,
+      "map_number": 19241,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_CANTERA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalCiudadCantera_Mart",
+      "id": "MAP_FIRE_OPAL_CIUDAD_CANTERA_MART",
+      "group": 75,
+      "index": 42,
+      "map_number": 19242,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_CANTERA_MART"
+    },
+    {
+      "name": "FireOpalBahiaDorada_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_BAHIA_DORADA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 43,
+      "map_number": 19243,
+      "layout": "LAYOUT_FIRE_OPAL_BAHIA_DORADA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalBahiaDorada_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_BAHIA_DORADA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 44,
+      "map_number": 19244,
+      "layout": "LAYOUT_FIRE_OPAL_BAHIA_DORADA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalBahiaDorada_Mart",
+      "id": "MAP_FIRE_OPAL_BAHIA_DORADA_MART",
+      "group": 75,
+      "index": 45,
+      "map_number": 19245,
+      "layout": "LAYOUT_FIRE_OPAL_BAHIA_DORADA_MART"
+    },
+    {
+      "name": "FireOpalPasoVentoso_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_PASO_VENTOSO_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 46,
+      "map_number": 19246,
+      "layout": "LAYOUT_FIRE_OPAL_PASO_VENTOSO_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalPasoVentoso_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_PASO_VENTOSO_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 47,
+      "map_number": 19247,
+      "layout": "LAYOUT_FIRE_OPAL_PASO_VENTOSO_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalPuertoEstela_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_PUERTO_ESTELA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 48,
+      "map_number": 19248,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalPuertoEstela_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_PUERTO_ESTELA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 49,
+      "map_number": 19249,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalPuertoEstela_Mart",
+      "id": "MAP_FIRE_OPAL_PUERTO_ESTELA_MART",
+      "group": 75,
+      "index": 50,
+      "map_number": 19250,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA_MART"
+    },
+    {
+      "name": "FireOpalIslaCorona_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 51,
+      "map_number": 19251,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalIslaCorona_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 52,
+      "map_number": 19252,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalPuertoVigia_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_PUERTO_VIGIA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 53,
+      "map_number": 19253,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalPuertoVigia_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_PUERTO_VIGIA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 54,
+      "map_number": 19254,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalPuertoVigia_Mart",
+      "id": "MAP_FIRE_OPAL_PUERTO_VIGIA_MART",
+      "group": 75,
+      "index": 55,
+      "map_number": 19255,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA_MART"
+    },
+    {
+      "name": "FireOpalCiudadObsidia_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 56,
+      "map_number": 19256,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_OBSIDIA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalCiudadObsidia_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 57,
+      "map_number": 19257,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_OBSIDIA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalCiudadObsidia_Mart",
+      "id": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_MART",
+      "group": 75,
+      "index": 58,
+      "map_number": 19258,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_OBSIDIA_MART"
+    },
+    {
+      "name": "FireOpalIslaCobriza_PokemonCenter_1F",
+      "id": "MAP_FIRE_OPAL_ISLA_COBRIZA_POKEMON_CENTER_1F",
+      "group": 75,
+      "index": 59,
+      "map_number": 19259,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_COBRIZA_POKEMON_CENTER_1F"
+    },
+    {
+      "name": "FireOpalIslaCobriza_PokemonCenter_2F",
+      "id": "MAP_FIRE_OPAL_ISLA_COBRIZA_POKEMON_CENTER_2F",
+      "group": 75,
+      "index": 60,
+      "map_number": 19260,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_COBRIZA_POKEMON_CENTER_2F"
+    },
+    {
+      "name": "FireOpalIslaCobriza_Mart",
+      "id": "MAP_FIRE_OPAL_ISLA_COBRIZA_MART",
+      "group": 75,
+      "index": 61,
+      "map_number": 19261,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_COBRIZA_MART"
+    },
+    {
+      "name": "FireOpalOasisLucero_Gym",
+      "id": "MAP_FIRE_OPAL_OASIS_LUCERO_GYM",
+      "group": 75,
+      "index": 62,
+      "map_number": 19262,
+      "layout": "LAYOUT_FIRE_OPAL_OASIS_LUCERO_GYM"
+    },
+    {
+      "name": "FireOpalCiudadEspiga_Gym",
+      "id": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_GYM",
+      "group": 75,
+      "index": 63,
+      "map_number": 19263,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_ESPIGA_GYM"
+    },
+    {
+      "name": "FireOpalSierraNival_Gym",
+      "id": "MAP_FIRE_OPAL_SIERRA_NIVAL_GYM",
+      "group": 75,
+      "index": 64,
+      "map_number": 19264,
+      "layout": "LAYOUT_FIRE_OPAL_SIERRA_NIVAL_GYM"
+    },
+    {
+      "name": "FireOpalCiudadNeblina_Gym",
+      "id": "MAP_FIRE_OPAL_CIUDAD_NEBLINA_GYM",
+      "group": 75,
+      "index": 65,
+      "map_number": 19265,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_NEBLINA_GYM"
+    },
+    {
+      "name": "FireOpalCiudadCantera_Gym",
+      "id": "MAP_FIRE_OPAL_CIUDAD_CANTERA_GYM",
+      "group": 75,
+      "index": 66,
+      "map_number": 19266,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_CANTERA_GYM"
+    },
+    {
+      "name": "FireOpalBahiaDorada_Gym",
+      "id": "MAP_FIRE_OPAL_BAHIA_DORADA_GYM",
+      "group": 75,
+      "index": 67,
+      "map_number": 19267,
+      "layout": "LAYOUT_FIRE_OPAL_BAHIA_DORADA_GYM"
+    },
+    {
+      "name": "FireOpalPuertoVigia_Gym",
+      "id": "MAP_FIRE_OPAL_PUERTO_VIGIA_GYM",
+      "group": 75,
+      "index": 68,
+      "map_number": 19268,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA_GYM"
+    },
+    {
+      "name": "FireOpalCiudadObsidia_Gym",
+      "id": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_GYM",
+      "group": 75,
+      "index": 69,
+      "map_number": 19269,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_OBSIDIA_GYM"
+    },
+    {
+      "name": "FireOpalIslaCorona_League",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA_LEAGUE",
+      "group": 75,
+      "index": 70,
+      "map_number": 19270,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_LEAGUE"
+    },
+    {
+      "name": "FireOpalIslaCorona_LeagueRoom1",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM1",
+      "group": 75,
+      "index": 71,
+      "map_number": 19271,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM1"
+    },
+    {
+      "name": "FireOpalIslaCorona_LeagueRoom2",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM2",
+      "group": 75,
+      "index": 72,
+      "map_number": 19272,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM2"
+    },
+    {
+      "name": "FireOpalIslaCorona_LeagueRoom3",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM3",
+      "group": 75,
+      "index": 73,
+      "map_number": 19273,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM3"
+    },
+    {
+      "name": "FireOpalIslaCorona_LeagueRoom4",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM4",
+      "group": 75,
+      "index": 74,
+      "map_number": 19274,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM4"
+    },
+    {
+      "name": "FireOpalIslaCorona_LeagueRoom5",
+      "id": "MAP_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM5",
+      "group": 75,
+      "index": 75,
+      "map_number": 19275,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_CORONA_LEAGUE_ROOM5"
+    },
+    {
+      "name": "FireOpalPuebloCandela_ResearchLab",
+      "id": "MAP_FIRE_OPAL_PUEBLO_CANDELA_RESEARCH_LAB",
+      "group": 75,
+      "index": 76,
+      "map_number": 19276,
+      "layout": "LAYOUT_FIRE_OPAL_PUEBLO_CANDELA_RESEARCH_LAB"
+    },
+    {
+      "name": "FireOpalPuebloCandela_Residence",
+      "id": "MAP_FIRE_OPAL_PUEBLO_CANDELA_RESIDENCE",
+      "group": 75,
+      "index": 77,
+      "map_number": 19277,
+      "layout": "LAYOUT_FIRE_OPAL_PUEBLO_CANDELA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalOasisLucero_Residence",
+      "id": "MAP_FIRE_OPAL_OASIS_LUCERO_RESIDENCE",
+      "group": 75,
+      "index": 78,
+      "map_number": 19278,
+      "layout": "LAYOUT_FIRE_OPAL_OASIS_LUCERO_RESIDENCE"
+    },
+    {
+      "name": "FireOpalCiudadEspiga_Residence",
+      "id": "MAP_FIRE_OPAL_CIUDAD_ESPIGA_RESIDENCE",
+      "group": 75,
+      "index": 79,
+      "map_number": 19279,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_ESPIGA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalSierraNival_Residence",
+      "id": "MAP_FIRE_OPAL_SIERRA_NIVAL_RESIDENCE",
+      "group": 75,
+      "index": 80,
+      "map_number": 19280,
+      "layout": "LAYOUT_FIRE_OPAL_SIERRA_NIVAL_RESIDENCE"
+    },
+    {
+      "name": "FireOpalCiudadNeblina_Residence",
+      "id": "MAP_FIRE_OPAL_CIUDAD_NEBLINA_RESIDENCE",
+      "group": 75,
+      "index": 81,
+      "map_number": 19281,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_NEBLINA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalCiudadCantera_Residence",
+      "id": "MAP_FIRE_OPAL_CIUDAD_CANTERA_RESIDENCE",
+      "group": 75,
+      "index": 82,
+      "map_number": 19282,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_CANTERA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalBahiaDorada_Residence",
+      "id": "MAP_FIRE_OPAL_BAHIA_DORADA_RESIDENCE",
+      "group": 75,
+      "index": 83,
+      "map_number": 19283,
+      "layout": "LAYOUT_FIRE_OPAL_BAHIA_DORADA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalPasoVentoso_Residence",
+      "id": "MAP_FIRE_OPAL_PASO_VENTOSO_RESIDENCE",
+      "group": 75,
+      "index": 84,
+      "map_number": 19284,
+      "layout": "LAYOUT_FIRE_OPAL_PASO_VENTOSO_RESIDENCE"
+    },
+    {
+      "name": "FireOpalPuertoEstela_Residence",
+      "id": "MAP_FIRE_OPAL_PUERTO_ESTELA_RESIDENCE",
+      "group": 75,
+      "index": 85,
+      "map_number": 19285,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalPuertoVigia_Residence",
+      "id": "MAP_FIRE_OPAL_PUERTO_VIGIA_RESIDENCE",
+      "group": 75,
+      "index": 86,
+      "map_number": 19286,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_VIGIA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalCiudadObsidia_Residence",
+      "id": "MAP_FIRE_OPAL_CIUDAD_OBSIDIA_RESIDENCE",
+      "group": 75,
+      "index": 87,
+      "map_number": 19287,
+      "layout": "LAYOUT_FIRE_OPAL_CIUDAD_OBSIDIA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalIslaCobriza_Residence",
+      "id": "MAP_FIRE_OPAL_ISLA_COBRIZA_RESIDENCE",
+      "group": 75,
+      "index": 88,
+      "map_number": 19288,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_COBRIZA_RESIDENCE"
+    },
+    {
+      "name": "FireOpalPuertoEstela_CipherWarehouse",
+      "id": "MAP_FIRE_OPAL_PUERTO_ESTELA_CIPHER_WAREHOUSE",
+      "group": 75,
+      "index": 89,
+      "map_number": 19289,
+      "layout": "LAYOUT_FIRE_OPAL_PUERTO_ESTELA_CIPHER_WAREHOUSE"
+    },
+    {
+      "name": "FireOpalIslaCobriza_CipherHeadquarters",
+      "id": "MAP_FIRE_OPAL_ISLA_COBRIZA_CIPHER_HEADQUARTERS",
+      "group": 75,
+      "index": 90,
+      "map_number": 19290,
+      "layout": "LAYOUT_FIRE_OPAL_ISLA_COBRIZA_CIPHER_HEADQUARTERS"
+    }
+  ],
+  "known_unused_inherited_maps": [
+    {
+      "name": "LilycoveCity_UnusedMart",
+      "id": "MAP_LILYCOVE_CITY_UNUSED_MART",
+      "group": 13,
+      "index": 8,
+      "map_number": 3336,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "CaveOfOrigin_UnusedRubySapphireMap1",
+      "id": "MAP_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP1",
+      "group": 24,
+      "index": 39,
+      "map_number": 6183,
+      "required_map_define": true,
+      "incoming": [
+        "CaveOfOrigin_UnusedRubySapphireMap2"
+      ]
+    },
+    {
+      "name": "CaveOfOrigin_UnusedRubySapphireMap2",
+      "id": "MAP_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP2",
+      "group": 24,
+      "index": 40,
+      "map_number": 6184,
+      "required_map_define": true,
+      "incoming": [
+        "CaveOfOrigin_UnusedRubySapphireMap1",
+        "CaveOfOrigin_UnusedRubySapphireMap3"
+      ]
+    },
+    {
+      "name": "CaveOfOrigin_UnusedRubySapphireMap3",
+      "id": "MAP_CAVE_OF_ORIGIN_UNUSED_RUBY_SAPPHIRE_MAP3",
+      "group": 24,
+      "index": 41,
+      "map_number": 6185,
+      "required_map_define": true,
+      "incoming": [
+        "CaveOfOrigin_UnusedRubySapphireMap2"
+      ]
+    },
+    {
+      "name": "AquaHideout_UnusedRubyMap1",
+      "id": "MAP_AQUA_HIDEOUT_UNUSED_RUBY_MAP1",
+      "group": 24,
+      "index": 74,
+      "map_number": 6218,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "AquaHideout_UnusedRubyMap2",
+      "id": "MAP_AQUA_HIDEOUT_UNUSED_RUBY_MAP2",
+      "group": 24,
+      "index": 75,
+      "map_number": 6219,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "AquaHideout_UnusedRubyMap3",
+      "id": "MAP_AQUA_HIDEOUT_UNUSED_RUBY_MAP3",
+      "group": 24,
+      "index": 76,
+      "map_number": 6220,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "UnusedContestHall1",
+      "id": "MAP_UNUSED_CONTEST_HALL1",
+      "group": 25,
+      "index": 29,
+      "map_number": 6429,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "UnusedContestHall2",
+      "id": "MAP_UNUSED_CONTEST_HALL2",
+      "group": 25,
+      "index": 30,
+      "map_number": 6430,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "UnusedContestHall3",
+      "id": "MAP_UNUSED_CONTEST_HALL3",
+      "group": 25,
+      "index": 31,
+      "map_number": 6431,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "UnusedContestHall4",
+      "id": "MAP_UNUSED_CONTEST_HALL4",
+      "group": 25,
+      "index": 32,
+      "map_number": 6432,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "UnusedContestHall5",
+      "id": "MAP_UNUSED_CONTEST_HALL5",
+      "group": 25,
+      "index": 33,
+      "map_number": 6433,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "UnusedContestHall6",
+      "id": "MAP_UNUSED_CONTEST_HALL6",
+      "group": 25,
+      "index": 34,
+      "map_number": 6434,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "Route104_Prototype",
+      "id": "MAP_ROUTE104_PROTOTYPE",
+      "group": 27,
+      "index": 0,
+      "map_number": 6912,
+      "required_map_define": true,
+      "incoming": []
+    },
+    {
+      "name": "Route104_PrototypePrettyPetalFlowerShop",
+      "id": "MAP_ROUTE104_PROTOTYPE_PRETTY_PETAL_FLOWER_SHOP",
+      "group": 27,
+      "index": 1,
+      "map_number": 6913,
+      "required_map_define": true,
+      "incoming": []
+    }
+  ],
+  "retention_reason": "All 15 unused/prototype maps are explicitly declared in tools/mapjson/required_map_defines.json; preserve base compiler constants and numeric map slots. All other inherited maps must also remain intact until independently audited."
+}
